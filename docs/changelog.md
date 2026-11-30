@@ -8,6 +8,40 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.69.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.69.0)
+
+Released on November 30, 2026, with OpenRewrite 8.121.0.
+
+#### [rewrite 8.121.0](https://github.com/openrewrite/rewrite/releases/tag/v8.121.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#10201](https://github.com/openrewrite/rewrite/pull/10201)
+* Recognize `apply false` without a version in the GradlePlugin trait by @timtebeek in [#10202](https://github.com/openrewrite/rewrite/pull/10202)
+* Add test for `org.openrewrite.maven.BestPractices` by @sullis in [#10200](https://github.com/openrewrite/rewrite/pull/10200)
+
+#### [rewrite-logging-frameworks 3.63.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.63.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#343](https://github.com/openrewrite/rewrite-logging-frameworks/pull/343)
+
+#### [rewrite-migrate-gradle 0.26.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.26.0)
+
+* Add RemoveDuplicatePlugins and a whole-build GradleBestPracticesTest by @sullis in [#65](https://github.com/openrewrite/rewrite-migrate-gradle/pull/65)
+
+#### [rewrite-migrate-java 3.75.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.75.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#1495](https://github.com/openrewrite/rewrite-migrate-java/pull/1495)
+
+#### [rewrite-spring 6.70.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.70.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#1337](https://github.com/openrewrite/rewrite-spring/pull/1337)
+
+#### [rewrite-testing-frameworks 3.78.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.78.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#1357](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1357)
+
+#### [rewrite-third-party 0.78.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.78.0)
+
+* Use AssertJ assertions and return actual() instead of Pattern/Matcher in after specs by @timtebeek in [#137](https://github.com/openrewrite/rewrite-third-party/pull/137)
+
 ## [rewrite-recipe-bom 3.68.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.68.0)
 
 Released on November 28, 2026, with OpenRewrite 8.120.0.
