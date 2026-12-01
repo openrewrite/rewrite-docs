@@ -8,6 +8,40 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.70.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.70.0)
+
+Released on December 1, 2026, with OpenRewrite 8.122.0.
+
+#### [rewrite 8.122.0](https://github.com/openrewrite/rewrite/releases/tag/v8.122.0)
+
+* Add missing tests for recipes and fix bugs they uncovered by @greg-at-moderne in [#10192](https://github.com/openrewrite/rewrite/pull/10192)
+* Gradle: remove the gradle9 fixtures left behind by #9796 by @greg-at-moderne in [#10206](https://github.com/openrewrite/rewrite/pull/10206)
+* Java: fix `inlineMethodCalls` on `this(...)` delegation and `null` template arguments by @greg-at-moderne in [#10205](https://github.com/openrewrite/rewrite/pull/10205)
+* Kotlin: fix template stubs for `null` and `Unit` parameters by @greg-at-moderne in [#10207](https://github.com/openrewrite/rewrite/pull/10207)
+* JavaScript: store pnpm 10 recording manifests as package.json.fixture by @greg-at-moderne in [#10208](https://github.com/openrewrite/rewrite/pull/10208)
+* JavaScript: fall back to `module.builtinModules` on Node.js without `module.isBuiltin` by @myhau in [#10187](https://github.com/openrewrite/rewrite/pull/10187)
+* Python: attribute a call after a rebound name to the binding that reaches it by @knutwannheden in [#10212](https://github.com/openrewrite/rewrite/pull/10212)
+* Remove repositories and plugins blocks left empty by the remove recipes by @timtebeek in [#10211](https://github.com/openrewrite/rewrite/pull/10211)
+* JavaScript: support pnpm 10.15.0, whose `hoistPeers` takes a workspace root dependency's version by alias by @greg-at-moderne in [#10215](https://github.com/openrewrite/rewrite/pull/10215)
+* JavaScript: support pnpm 10.0.0–10.4.1, 10.5.1–10.30.3, 10.32.0 and 10.34.7–10.34.8 in recipe writes of pnpm-workspace.yaml by @greg-at-moderne in [#10214](https://github.com/openrewrite/rewrite/pull/10214)
+* Java: handle varargs arguments in `InlineMethodCalls` by @greg-at-moderne in [#10209](https://github.com/openrewrite/rewrite/pull/10209)
+* Autodetect: one blank line between import blocks, not two by @timtebeek in [#10216](https://github.com/openrewrite/rewrite/pull/10216)
+* Restrict @Option to fields by @timtebeek in [#10159](https://github.com/openrewrite/rewrite/pull/10159)
+* Recompute the descriptor after Recipe.withOptions sets option values by @timtebeek in [#10156](https://github.com/openrewrite/rewrite/pull/10156)
+
+#### [rewrite-jackson 1.61.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.61.0)
+
+* Fold feature toggles chained onto ObjectMapper.copy() into rebuild() by @edeandrea in [#222](https://github.com/openrewrite/rewrite-jackson/pull/222)
+
+#### [rewrite-static-analysis 2.75.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.75.0)
+
+* Keep casts that give a `var` local its type in RemoveRedundantTypeCast by @timtebeek in [#1292](https://github.com/openrewrite/rewrite-static-analysis/pull/1292)
+
+#### [rewrite-testing-frameworks 3.79.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.79.0)
+
+* Limit JUnit to AssertJ recipes to Java sources by @greg-at-moderne in [#1358](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1358)
+* Remove `public` from test classes that only inherit their test methods by @timtebeek in [#1361](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1361)
+
 ## [rewrite-recipe-bom 3.69.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.69.0)
 
 Released on November 30, 2026, with OpenRewrite 8.121.0.
