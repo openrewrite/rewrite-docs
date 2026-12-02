@@ -8,6 +8,59 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.71.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.71.0)
+
+Released on December 2, 2026, with OpenRewrite 8.123.0.
+
+#### [rewrite 8.123.0](https://github.com/openrewrite/rewrite/releases/tag/v8.123.0)
+
+* A literal's value agrees with its primitive type, in the parsers and over RPC by @knutwannheden in [#10219](https://github.com/openrewrite/rewrite/pull/10219)
+* Javadoc.Attribute's spaceBeforeEqual and value are never null by @knutwannheden in [#10220](https://github.com/openrewrite/rewrite/pull/10220)
+* Type optional members of exported types as the parser does by @knutwannheden in [#10224](https://github.com/openrewrite/rewrite/pull/10224)
+* JavaScript: support pnpm 9.15.0–9.15.9 in lock regeneration by @greg-at-moderne in [#10223](https://github.com/openrewrite/rewrite/pull/10223)
+* Gradle: type the Kotlin DSL support functions scripts import, such as zipTo by @timtebeek in [#10222](https://github.com/openrewrite/rewrite/pull/10222)
+* Keep `AddImport` from importing a type whose simple name the file already uses by @steve-aom-elliott in [#10194](https://github.com/openrewrite/rewrite/pull/10194)
+* Resolve HTML void elements without full-context prediction by @knutwannheden in [#10226](https://github.com/openrewrite/rewrite/pull/10226)
+* JavaScript: upgrade mutative to 2.0.2 by @timtebeek in [#10173](https://github.com/openrewrite/rewrite/pull/10173)
+* Skip metadata lookups for BOMs whose version property no local POM declares by @timtebeek in [#10177](https://github.com/openrewrite/rewrite/pull/10177)
+* Autodetect: tab-indented repositories keep the default tab size by @timtebeek in [#10225](https://github.com/openrewrite/rewrite/pull/10225)
+* Mark generated sources as linguist-generated and consolidate whitespace conventions in one .editorconfig by @timtebeek in [#10204](https://github.com/openrewrite/rewrite/pull/10204)
+* AddImport: use the file's own line endings for added imports by @pdelagrave in [#10195](https://github.com/openrewrite/rewrite/pull/10195)
+* Remove unused subtype imports after replacing constants by @pdelagrave in [#10154](https://github.com/openrewrite/rewrite/pull/10154)
+* Autodetect: test star import thresholds across merge order and serialization by @timtebeek in [#10218](https://github.com/openrewrite/rewrite/pull/10218)
+* Autodetect: extract building an import layout from a block sequence by @timtebeek in [#10230](https://github.com/openrewrite/rewrite/pull/10230)
+* Autodetect: keep java.* and javax.* out of the all-other-imports group by @timtebeek in [#10232](https://github.com/openrewrite/rewrite/pull/10232)
+* Autodetect: fix three bugs in building an import layout by @timtebeek in [#10231](https://github.com/openrewrite/rewrite/pull/10231)
+
+#### [rewrite-mainframe 3.34.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.34.0)
+
+* Make DataDescriptionEntry.clauses non-null by @knutwannheden in [#297](https://github.com/moderneinc/rewrite-mainframe/pull/297)
+
+#### [rewrite-migrate-gradle 0.28.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.28.0)
+
+* Add FindZipToAndUnzipTo to the Gradle upgrade blockers by @sullis in [#66](https://github.com/openrewrite/rewrite-migrate-gradle/pull/66)
+
+#### [rewrite-migrate-java 3.77.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.77.0)
+
+* Drop UseVarForPrimitive from Java best practices by @kmccarp in [#1498](https://github.com/openrewrite/rewrite-migrate-java/pull/1498)
+
+#### [rewrite-static-analysis 2.76.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.76.0)
+
+* Fix uncompilable catches in OnlyCatchDeclaredExceptions by @Jammy-Louie in [#1286](https://github.com/openrewrite/rewrite-static-analysis/pull/1286)
+* Only widen parameters whose uses still compile in DeclarationSiteTypeVariance by @Jammy-Louie in [#1289](https://github.com/openrewrite/rewrite-static-analysis/pull/1289)
+
+#### [rewrite-templating 1.76.0](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.76.0)
+
+* Don't rewrite primitive comparisons into reference comparisons by @timtebeek in [#203](https://github.com/openrewrite/rewrite-templating/pull/203)
+* Compile test fixtures as a source set and run the expected recipes by @timtebeek in [#204](https://github.com/openrewrite/rewrite-templating/pull/204)
+
+#### [rewrite-testing-frameworks 3.80.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.80.0)
+
+* Add AwaitilityUseUntilThrown recipe by @sullis in [#1362](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1362)
+* Keep the JUnit 4 `assertSame` message in place in `AssertionsArgumentOrder` by @Jammy-Louie in [#1356](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1356)
+* Skip base classes and add a marker message in `FindTestClassesWithoutTests` by @Jammy-Louie in [#1363](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1363)
+* Add Mockito StaticImports recipe by @sullis in [#1364](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1364)
+
 ## [rewrite-recipe-bom 3.70.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.70.0)
 
 Released on December 1, 2026, with OpenRewrite 8.122.0.
