@@ -8,6 +8,94 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.72.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.72.0)
+
+Released on December 3, 2026, with OpenRewrite 8.124.0.
+
+#### [rewrite 8.124.0](https://github.com/openrewrite/rewrite/releases/tag/v8.124.0)
+
+* Type Gradle `test { }`, `tasks.test { }` and `tasks.named('test') { }` against `Test` by @timtebeek in [#10221](https://github.com/openrewrite/rewrite/pull/10221)
+* Autodetect: pick the import layout most files already follow by @timtebeek in [#10217](https://github.com/openrewrite/rewrite/pull/10217)
+* Type calls inside Gradle `testing { suites { } }` blocks by @timtebeek in [#10240](https://github.com/openrewrite/rewrite/pull/10240)
+* Keep self-hosted GitLab subgroups in the repository path by @timtebeek in [#10213](https://github.com/openrewrite/rewrite/pull/10213)
+* ShiftFormat: also shift text blocks, multi-line comments and Javadoc margins by @timtebeek in [#10246](https://github.com/openrewrite/rewrite/pull/10246)
+* Make DependencyTypes `path` requests honor pythonVersion, symlinks and enclosing projects by @knutwannheden in [#10249](https://github.com/openrewrite/rewrite/pull/10249)
+* DependencyTypes: valid TOML for the path config, a symlinked dependency env, and a test of ty's version retry by @knutwannheden in [#10250](https://github.com/openrewrite/rewrite/pull/10250)
+* Give `InlineMethodCalls` an instance name naming the inlined method by @timtebeek in [#10252](https://github.com/openrewrite/rewrite/pull/10252)
+* Give recipes often repeated within a composite an instance name suffix by @timtebeek in [#10253](https://github.com/openrewrite/rewrite/pull/10253)
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#10256](https://github.com/openrewrite/rewrite/pull/10256)
+* Use ty-types to extract Python dependency APIs by @knutwannheden in [#10263](https://github.com/openrewrite/rewrite/pull/10263)
+
+#### [rewrite-apache 2.66.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.66.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#205](https://github.com/openrewrite/rewrite-apache/pull/205)
+
+#### [rewrite-cucumber-jvm 2.52.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.52.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#91](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/91)
+
+#### [rewrite-jackson 1.63.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.63.0)
+
+* Give RemoveRedundantFeatureFlags an instance name naming the feature by @timtebeek in [#223](https://github.com/openrewrite/rewrite-jackson/pull/223)
+
+#### [rewrite-java-dependencies 1.96.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.96.0)
+
+* Give RemoveRedundantDependencies and ModuleHasDependency instance names by @timtebeek in [#245](https://github.com/openrewrite/rewrite-java-dependencies/pull/245)
+
+#### [rewrite-logging-frameworks 3.66.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.66.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#344](https://github.com/openrewrite/rewrite-logging-frameworks/pull/344)
+
+#### [rewrite-migrate-gradle 0.29.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.29.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#67](https://github.com/openrewrite/rewrite-migrate-gradle/pull/67)
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#68](https://github.com/openrewrite/rewrite-migrate-gradle/pull/68)
+
+#### [rewrite-migrate-java 3.78.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.78.0)
+
+* Retain javax JAXB API for jjwt 0.9 and earlier in the Jakarta migration by @ds-xdev in [#1499](https://github.com/openrewrite/rewrite-migrate-java/pull/1499)
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#1500](https://github.com/openrewrite/rewrite-migrate-java/pull/1500)
+
+#### [rewrite-openapi 0.67.0](https://github.com/openrewrite/rewrite-openapi/releases/tag/v0.67.0)
+
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#96](https://github.com/openrewrite/rewrite-openapi/pull/96)
+
+#### [rewrite-rewrite 0.67.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.67.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#145](https://github.com/openrewrite/rewrite-rewrite/pull/145)
+* Let `ShiftFormat` shift comments and Javadoc in `InlineNestedVisitorClass` by @timtebeek in [#146](https://github.com/openrewrite/rewrite-rewrite/pull/146)
+* Add `GroupNoChangeTests` to group no-change tests in a `@Nested class NoChange` by @timtebeek in [#142](https://github.com/openrewrite/rewrite-rewrite/pull/142)
+* Add `PrintTrimmedWithCursor` to pass the visitor cursor to `printTrimmed()` by @timtebeek in [#147](https://github.com/openrewrite/rewrite-rewrite/pull/147)
+
+#### [rewrite-spring 6.73.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.73.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#1339](https://github.com/openrewrite/rewrite-spring/pull/1339)
+* Remove @EnableEurekaClient in the Spring Cloud 2022 upgrade by @ds-xdev in [#1340](https://github.com/openrewrite/rewrite-spring/pull/1340)
+* Test `@MockBean` and `@SpyBean` migration through `UpgradeSpringBoot_4_0` by @sullis in [#1338](https://github.com/openrewrite/rewrite-spring/pull/1338)
+* Add `getInstanceNameSuffix()` to recipes with options by @timtebeek in [#1342](https://github.com/openrewrite/rewrite-spring/pull/1342)
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#1343](https://github.com/openrewrite/rewrite-spring/pull/1343)
+
+#### [rewrite-spring-to-quarkus 0.45.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.45.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#116](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/116)
+
+#### [rewrite-static-analysis 2.77.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.77.0)
+
+* Keep `equals(null)` assertions and ignore type arguments in `SillyEqualsCheck` by @Jammy-Louie in [#1293](https://github.com/openrewrite/rewrite-static-analysis/pull/1293)
+* Leave deliberate identity checks alone in `ReferentialEqualityToObjectEquals` by @Jammy-Louie in [#1294](https://github.com/openrewrite/rewrite-static-analysis/pull/1294)
+
+#### [rewrite-testing-frameworks 3.81.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.81.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#1366](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1366)
+* Add RemoveRedundantInlineMockMaker recipe by @sullis in [#1365](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1365)
+* Use JUnit Platform for all Gradle `Test` tasks in `GradleUseJunitJupiter` by @ds-xdev in [#1360](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1360)
+* Give repeated AssertJ, Hamcrest and Testcontainers recipes distinct instance names by @timtebeek in [#1367](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1367)
+* Pass the visitor's cursor to `printTrimmed()` by @timtebeek in [#1368](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1368)
+
+#### [rewrite-third-party 0.81.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.81.0)
+
+* OpenRewrite recipe best practices by @timtebeek in [#140](https://github.com/openrewrite/rewrite-third-party/pull/140)
+
 ## [rewrite-recipe-bom 3.71.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.71.0)
 
 Released on December 2, 2026, with OpenRewrite 8.123.0.
