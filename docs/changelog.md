@@ -8,6 +8,140 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.73.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.73.0)
+
+Released on December 4, 2026, with OpenRewrite 8.125.0.
+
+#### [rewrite 8.125.0](https://github.com/openrewrite/rewrite/releases/tag/v8.125.0)
+
+* MavenRecipeBundleReader - don't keep a partial recipe bundle classpath after a failed dependency download by @greg-at-moderne in [#10285](https://github.com/openrewrite/rewrite/pull/10285)
+* Pass ScalaPrinter to printTrimmed in rewrite-scala by @timtebeek in [#10304](https://github.com/openrewrite/rewrite/pull/10304)
+* Track Go import uses by qualifier and package by @jkschneider in [#10305](https://github.com/openrewrite/rewrite/pull/10305)
+* C#: name generic types with their arity by @knutwannheden in [#10193](https://github.com/openrewrite/rewrite/pull/10193)
+* JavaScript: stop RPC parses from hanging on large pages before Node.js 20 by @bmuschko in [#10306](https://github.com/openrewrite/rewrite/pull/10306)
+* Escape `FindAndReplace` literal replacements only for `Matcher.replaceAll` by @edeandrea in [#10291](https://github.com/openrewrite/rewrite/pull/10291)
+* Match only whole package names in `ChangePackageInStringLiteral` by @edeandrea in [#10293](https://github.com/openrewrite/rewrite/pull/10293)
+* Tell the type factory which input declares each class read from source by @jkschneider in [#10308](https://github.com/openrewrite/rewrite/pull/10308)
+* Find type-use annotations inside J.ParameterizedType in AnnotationService by @timtebeek in [#10310](https://github.com/openrewrite/rewrite/pull/10310)
+* Python: share one JavaType.Method per distinct called method by @knutwannheden in [#10311](https://github.com/openrewrite/rewrite/pull/10311)
+* Python: stream a project's parse file by file by @knutwannheden in [#10312](https://github.com/openrewrite/rewrite/pull/10312)
+
+#### [rewrite 8.124.3](https://github.com/openrewrite/rewrite/releases/tag/v8.124.3)
+
+* Make `FindDeprecatedUses` accurate for constructors, method references and field declarations by @timtebeek in [#10278](https://github.com/openrewrite/rewrite/pull/10278)
+* Get data table rows by class by @timtebeek in [#10284](https://github.com/openrewrite/rewrite/pull/10284)
+* Use `AnnotationService` to get all annotations by @timtebeek in [#10286](https://github.com/openrewrite/rewrite/pull/10286)
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#10287](https://github.com/openrewrite/rewrite/pull/10287)
+* C#: parse a solution in bounded memory by @jkschneider in [#10289](https://github.com/openrewrite/rewrite/pull/10289)
+* Avoid Go template qualifiers that collide with unrelated imports by @jkschneider in [#10279](https://github.com/openrewrite/rewrite/pull/10279)
+* Ruby: Preserve ignored source after lexer terminators by @jkschneider in [#10283](https://github.com/openrewrite/rewrite/pull/10283)
+* Deprecate the `Scope` trait and `ScopeService` by @timtebeek in [#10301](https://github.com/openrewrite/rewrite/pull/10301)
+
+#### [rewrite 8.124.2](https://github.com/openrewrite/rewrite/releases/tag/v8.124.2)
+
+* JavaScript: `RegenerateLockFiles` recipe by @greg-at-moderne in [#10280](https://github.com/openrewrite/rewrite/pull/10280)
+
+#### [rewrite 8.124.1](https://github.com/openrewrite/rewrite/releases/tag/v8.124.1)
+
+* Enumerate a framework's reference assembly named by its path against the assemblies beside it by @jkschneider in [#10270](https://github.com/openrewrite/rewrite/pull/10270)
+* C#: close the type attribution gaps that hide uses from code search by @jkschneider in [#10272](https://github.com/openrewrite/rewrite/pull/10272)
+* Attribute Ruby range and flip-flop result types by @jkschneider in [#10271](https://github.com/openrewrite/rewrite/pull/10271)
+* Attribute Ruby symbol literals and symbol-array elements by @jkschneider in [#10269](https://github.com/openrewrite/rewrite/pull/10269)
+* Attribute Ruby regexp literals as Regexp by @jkschneider in [#10268](https://github.com/openrewrite/rewrite/pull/10268)
+* Preserve Ruby lambda and block-local parameter delimiters by @jkschneider in [#10239](https://github.com/openrewrite/rewrite/pull/10239)
+* Fix empty Python dependency type tables by @knutwannheden in [#10274](https://github.com/openrewrite/rewrite/pull/10274)
+* Parse compound Ruby constant paths and retain empty percent-array whitespace by @jkschneider in [#10235](https://github.com/openrewrite/rewrite/pull/10235)
+* Preserve explicit do and body whitespace in Ruby for loops by @jkschneider in [#10238](https://github.com/openrewrite/rewrite/pull/10238)
+* Parse Ruby conditional modifiers around compound bodies by @jkschneider in [#10265](https://github.com/openrewrite/rewrite/pull/10265)
+* Preserve repeated Ruby regexp option suffixes by @jkschneider in [#10266](https://github.com/openrewrite/rewrite/pull/10266)
+* Attribute Ruby defined? results as a string-or-nil union by @jkschneider in [#10262](https://github.com/openrewrite/rewrite/pull/10262)
+* Preserve quoted Ruby heredoc identifiers and terminators by @jkschneider in [#10257](https://github.com/openrewrite/rewrite/pull/10257)
+* Preserve double-colon Ruby attribute targets by @jkschneider in [#10273](https://github.com/openrewrite/rewrite/pull/10273)
+* Preserve array literals in multiple Ruby return, break and next values by @jkschneider in [#10254](https://github.com/openrewrite/rewrite/pull/10254)
+* Preserve double-colon Ruby singleton method declarations by @jkschneider in [#10258](https://github.com/openrewrite/rewrite/pull/10258)
+* C#: parse every file of the .NET runtime's own sources by @jkschneider in [#10275](https://github.com/openrewrite/rewrite/pull/10275)
+* Retain Go constant bindings and package-level variable flags by @jkschneider in [#10236](https://github.com/openrewrite/rewrite/pull/10236)
+* Preserve Ruby magic encodings and original source bytes by @jkschneider in [#10251](https://github.com/openrewrite/rewrite/pull/10251)
+* Expose Ruby heredoc interpolation to visitors by @jkschneider in [#10245](https://github.com/openrewrite/rewrite/pull/10245)
+* Make Ruby shorthand values traversable and editable by @jkschneider in [#10247](https://github.com/openrewrite/rewrite/pull/10247)
+* Preserve Ruby keyword and bracket call syntax by @jkschneider in [#10260](https://github.com/openrewrite/rewrite/pull/10260)
+* Preserve Ruby attribute separators, defined? parentheses and rescue then by @jkschneider in [#10261](https://github.com/openrewrite/rewrite/pull/10261)
+* Preserve structured Ruby for-loop destructuring targets by @jkschneider in [#10259](https://github.com/openrewrite/rewrite/pull/10259)
+* Declare the constructed class as a template import in InlineMethodCalls by @timtebeek in [#10276](https://github.com/openrewrite/rewrite/pull/10276)
+
+#### [rewrite-apache 2.67.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.67.0)
+
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#211](https://github.com/openrewrite/rewrite-apache/pull/211)
+* Migrate Apache PDFBox 2 to 3 by @krlittle in [#198](https://github.com/openrewrite/rewrite-apache/pull/198)
+* Migrate `HttpEntity` constructors and accessors whose 5.x signatures changed by @krlittle in [#177](https://github.com/openrewrite/rewrite-apache/pull/177)
+* Migrate Commons DBCP 1.x to DBCP 2 by @krlittle in [#179](https://github.com/openrewrite/rewrite-apache/pull/179)
+* Migrate POI `int` type codes to `CellType` and `HyperlinkType` by context by @krlittle in [#178](https://github.com/openrewrite/rewrite-apache/pull/178)
+* Migrate Apache Commons Configuration 1.x to 2.x by @krlittle in [#197](https://github.com/openrewrite/rewrite-apache/pull/197)
+* Migrate Apache Ignite 2 to Ignite 3 by @krlittle in [#183](https://github.com/openrewrite/rewrite-apache/pull/183)
+* Migrate from `org.sonatype.plexus:plexus-cipher` to `org.codehaus.plexus:plexus-cipher` by @krlittle in [#199](https://github.com/openrewrite/rewrite-apache/pull/199)
+* Migrate `HttpClient.execute` calls that return an `HttpResponse` in 5.x to `executeOpen` by @krlittle in [#172](https://github.com/openrewrite/rewrite-apache/pull/172)
+* Migrate `PoolingHttpClientConnectionManager` `closeExpiredConnections` and `closeIdleConnections` by @krlittle in [#175](https://github.com/openrewrite/rewrite-apache/pull/175)
+* Handle the checked `ParseException` of `EntityUtils.toString` where it can be done locally by @krlittle in [#173](https://github.com/openrewrite/rewrite-apache/pull/173)
+
+#### [rewrite-cucumber-jvm 2.53.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.53.0)
+
+* Use `AnnotationService` to get all annotations by @timtebeek in [#92](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/92)
+
+#### [rewrite-jackson 1.64.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.64.0)
+
+* Rename the misspelled MissingInjectableValueExcepion to the Jackson 3.1 name by @sullis in [#224](https://github.com/openrewrite/rewrite-jackson/pull/224)
+
+#### [rewrite-java-dependencies 1.97.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.97.0)
+
+* Use `getBuildscript().getMavenRepositories()` instead of the deprecated `getMavenPluginRepositories()` by @timtebeek in [#250](https://github.com/openrewrite/rewrite-java-dependencies/pull/250)
+
+#### [rewrite-logging-frameworks 3.67.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.67.0)
+
+* Match the Log4j constructor inlines on `<constructor>` by @MBoegers in [#346](https://github.com/openrewrite/rewrite-logging-frameworks/pull/346)
+* Drop the constructed classes from the Log4j constructor inline imports by @timtebeek in [#348](https://github.com/openrewrite/rewrite-logging-frameworks/pull/348)
+* Keep removed Log4j 2.x modules from capping the 2.x upgrade by @MBoegers in [#345](https://github.com/openrewrite/rewrite-logging-frameworks/pull/345)
+* Update inline Log4j API recipes for log4j-api 2.26.1 by @timtebeek in [#349](https://github.com/openrewrite/rewrite-logging-frameworks/pull/349)
+
+#### [rewrite-migrate-gradle 0.30.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.30.0)
+
+* Print import names with the source file's printer in `TaskScope` and `MigrateArchiveClassifier` by @timtebeek in [#69](https://github.com/openrewrite/rewrite-migrate-gradle/pull/69)
+
+#### [rewrite-migrate-java 3.79.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.79.0)
+
+* Update inline Guava recipes for Guava 33.8.0 by @timtebeek in [#1502](https://github.com/openrewrite/rewrite-migrate-java/pull/1502)
+* Use `AnnotationService` to get all annotations by @timtebeek in [#1503](https://github.com/openrewrite/rewrite-migrate-java/pull/1503)
+* Read the imported type name in `AddJakartaXmlBindRuntime` without `printTrimmed()` by @timtebeek in [#1504](https://github.com/openrewrite/rewrite-migrate-java/pull/1504)
+* Upgrade Maven toolchain and enforcer Java versions in UpgradeJavaVersion by @kmccarp in [#1501](https://github.com/openrewrite/rewrite-migrate-java/pull/1501)
+* Use non-deprecated `GradleDependencyConfiguration` and `TypeUtils.isAssignableTo` API by @timtebeek in [#1505](https://github.com/openrewrite/rewrite-migrate-java/pull/1505)
+
+#### [rewrite-rewrite 0.68.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.68.0)
+
+* Let `UseDataTableRowsByClass` replace the deprecated `DataTableStore.getRows(String, String)` by @timtebeek in [#149](https://github.com/openrewrite/rewrite-rewrite/pull/149)
+* Add `UseRecipeQualityValidation` to replace the deprecated `afterTypeValidationOptions(..)` by @timtebeek in [#148](https://github.com/openrewrite/rewrite-rewrite/pull/148)
+* Add `UseAnnotationServiceForAllAnnotations` to replace the deprecated `getAllAnnotations()` by @timtebeek in [#150](https://github.com/openrewrite/rewrite-rewrite/pull/150)
+* Add a `phase-out-deprecations` skill to phase out deprecated OpenRewrite API still in use by @timtebeek in [#151](https://github.com/openrewrite/rewrite-rewrite/pull/151)
+* Add `UseCaseLabels` to replace the deprecated `J.Case.getPattern()` and `getExpressions()` by @timtebeek in [#152](https://github.com/openrewrite/rewrite-rewrite/pull/152)
+* Add `UseBuildscriptMavenRepositories` to replace the deprecated `GradleProject.getMavenPluginRepositories()` by @timtebeek in [#153](https://github.com/openrewrite/rewrite-rewrite/pull/153)
+
+#### [rewrite-spring 6.74.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.74.0)
+
+* Use `AnnotationService` to get all annotations by @timtebeek in [#1345](https://github.com/openrewrite/rewrite-spring/pull/1345)
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#1346](https://github.com/openrewrite/rewrite-spring/pull/1346)
+* Use `TypeUtils.isAssignableTo` instead of the deprecated `JavaType.isAssignableFrom(Pattern)` by @timtebeek in [#1347](https://github.com/openrewrite/rewrite-spring/pull/1347)
+
+#### [rewrite-static-analysis 2.78.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.78.0)
+
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#1297](https://github.com/openrewrite/rewrite-static-analysis/pull/1297)
+* Use `AnnotationService` to get all annotations by @timtebeek in [#1296](https://github.com/openrewrite/rewrite-static-analysis/pull/1296)
+* Keep collection types that a use requires in UseCollectionInterfaces by @Jammy-Louie in [#1287](https://github.com/openrewrite/rewrite-static-analysis/pull/1287)
+* Treat `null` as `false` for negated conditions in `AvoidBoxedBooleanExpressions` by @Jammy-Louie in [#1298](https://github.com/openrewrite/rewrite-static-analysis/pull/1298)
+* Use `getCaseLabels()` instead of the deprecated `J.Case.getPattern()` by @timtebeek in [#1299](https://github.com/openrewrite/rewrite-static-analysis/pull/1299)
+
+#### [rewrite-third-party 0.82.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.82.0)
+
+* Add update-inline-recipes skill to push generated recipes to their targets by @timtebeek in [#141](https://github.com/openrewrite/rewrite-third-party/pull/141)
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#143](https://github.com/openrewrite/rewrite-third-party/pull/143)
+
 ## [rewrite-recipe-bom 3.72.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.72.0)
 
 Released on December 3, 2026, with OpenRewrite 8.124.0.
