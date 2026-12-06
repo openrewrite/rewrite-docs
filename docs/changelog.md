@@ -8,6 +8,106 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.75.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.75.0)
+
+Released on December 6, 2026, with OpenRewrite 8.127.0.
+
+#### [rewrite 8.127.0](https://github.com/openrewrite/rewrite/releases/tag/v8.127.0)
+
+* C#: restore a solution whose nuget.config marks a local source protocolVersion 3 by @jkschneider in [#10345](https://github.com/openrewrite/rewrite/pull/10345)
+
+#### [rewrite 8.126.1](https://github.com/openrewrite/rewrite/releases/tag/v8.126.1)
+
+* C#: parse a project whose target framework evaluates empty by @jkschneider in [#10343](https://github.com/openrewrite/rewrite/pull/10343)
+* C#: restore a solution when one of its projects names a framework NuGet can't read by @jkschneider in [#10344](https://github.com/openrewrite/rewrite/pull/10344)
+
+#### [rewrite-migrate-java 3.81.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.81.0)
+
+* Remove `//noinspection` suppression comments (K3 of #1330) by @Prash-is-alive in [#1494](https://github.com/openrewrite/rewrite-migrate-java/pull/1494)
+* Keep switches `SwitchCaseAssignmentsToSwitchExpression` can't convert safely (C3) by @RojanFrancis in [#1413](https://github.com/openrewrite/rewrite-migrate-java/pull/1413)
+
+#### [rewrite-static-analysis 2.80.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.80.0)
+
+* Remove empty @deprecated Javadoc tags from @Deprecated elements by @Ankit-git801 in [#1304](https://github.com/openrewrite/rewrite-static-analysis/pull/1304)
+
+#### [rewrite-testing-frameworks 3.84.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.84.0)
+
+* Fix the Hamcrest to AssertJ gaps a wider trial on real repositories found by @sambsnyd in [#1347](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1347)
+
+## [rewrite-recipe-bom 3.74.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.74.0)
+
+Released on December 5, 2026, with OpenRewrite 8.126.0.
+
+#### [rewrite 8.126.0](https://github.com/openrewrite/rewrite/releases/tag/v8.126.0)
+
+* Go: guard `MaybeUsesImport` against an empty import name by @greg-at-moderne in [#10321](https://github.com/openrewrite/rewrite/pull/10321)
+* Let `J.VariableDeclarations.getAllAnnotations()` agree with `AnnotationService` by @timtebeek in [#10307](https://github.com/openrewrite/rewrite/pull/10307)
+* Use `AnnotationService` instead of the deprecated `J.VariableDeclarations.getAllAnnotations()` by @timtebeek in [#10328](https://github.com/openrewrite/rewrite/pull/10328)
+* Discard state left by a failed recipe install in the Go, JavaScript and Python RPC servers by @greg-at-moderne in [#10326](https://github.com/openrewrite/rewrite/pull/10326)
+* Python: decode ty-types responses with orjson by @knutwannheden in [#10330](https://github.com/openrewrite/rewrite/pull/10330)
+* Python: keep RECORD entries whose files are symlinks into another directory by @knutwannheden in [#10331](https://github.com/openrewrite/rewrite/pull/10331)
+* Python: let a DependencyTypes path request name where its imports resolve by @knutwannheden in [#10332](https://github.com/openrewrite/rewrite/pull/10332)
+* Use `METHOD_PATTERN_INVOCATIONS_DESCRIPTION` instead of the deprecated `METHOD_PATTERN_DESCRIPTION` by @timtebeek in [#10333](https://github.com/openrewrite/rewrite/pull/10333)
+* TOML: addIfMissing, subtable deletion, FindKey on tables by @zieka in [#9967](https://github.com/openrewrite/rewrite/pull/9967)
+* Use `SourceVersion` for Java keyword checks instead of `JavaKeywordUtils` by @timtebeek in [#10335](https://github.com/openrewrite/rewrite/pull/10335)
+* Don't add a second space before a shorthand array initializer by @timtebeek in [#10336](https://github.com/openrewrite/rewrite/pull/10336)
+* C#: keep the space before the semicolon of an expression-bodied accessor by @jkschneider in [#10339](https://github.com/openrewrite/rewrite/pull/10339)
+* Gradle AddDependency no longer treats a testImplementation or compileOnly declaration as already present in implementation by @krlittle in [#10303](https://github.com/openrewrite/rewrite/pull/10303)
+* C#: parse a file with a /// comment after a trailing comma by @jkschneider in [#10340](https://github.com/openrewrite/rewrite/pull/10340)
+
+#### [rewrite 8.125.2](https://github.com/openrewrite/rewrite/releases/tag/v8.125.2)
+
+* JavaScript: `isObjectLiteral` rejects a body-less `J.NewClass`  by @greg-at-moderne in [#10324](https://github.com/openrewrite/rewrite/pull/10324)
+
+#### [rewrite 8.125.1](https://github.com/openrewrite/rewrite/releases/tag/v8.125.1)
+
+* Python: share one JavaType.Variable per variable by @knutwannheden in [#10313](https://github.com/openrewrite/rewrite/pull/10313)
+* Python: type and share the Variable of a *args or **kwargs declaration by @knutwannheden in [#10314](https://github.com/openrewrite/rewrite/pull/10314)
+* JavaScript: add isStrictCode, isEsModule and isUseStrict helpers by @greg-at-moderne in [#10315](https://github.com/openrewrite/rewrite/pull/10315)
+* Python: give name and parameter Variables the owner that binds them by @knutwannheden in [#10318](https://github.com/openrewrite/rewrite/pull/10318)
+* JavaScript: report dynamic scope resolution for `with` and direct `eval` by @greg-at-moderne in [#10316](https://github.com/openrewrite/rewrite/pull/10316)
+* JavaScript: add ASI statement boundary helpers by @greg-at-moderne in [#10317](https://github.com/openrewrite/rewrite/pull/10317)
+* Python: require ty-types 1.0.3 by @knutwannheden in [#10320](https://github.com/openrewrite/rewrite/pull/10320)
+* Python: keep a streamed parse's refs through each file's Evict by @knutwannheden in [#10322](https://github.com/openrewrite/rewrite/pull/10322)
+* Python: serve Java a file a recipe child generates by @knutwannheden in [#10323](https://github.com/openrewrite/rewrite/pull/10323)
+
+#### [rewrite-jackson 1.65.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.65.0)
+
+* Add @AllArgsConstructor to Lombok @Builder classes in the Jackson 3 upgrade by @ds-xdev in [#225](https://github.com/openrewrite/rewrite-jackson/pull/225)
+
+#### [rewrite-jenkins 0.72.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.72.0)
+
+* Use `onlyIfManagedVersionIs` instead of the deprecated `onlyIfVersionsMatch` by @timtebeek in [#125](https://github.com/openrewrite/rewrite-jenkins/pull/125)
+
+#### [rewrite-migrate-java 3.80.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.80.0)
+
+* Use `AnnotationService` instead of the deprecated `J.VariableDeclarations.getAllAnnotations()` by @timtebeek in [#1506](https://github.com/openrewrite/rewrite-migrate-java/pull/1506)
+
+#### [rewrite-rewrite 0.69.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.69.0)
+
+* Let `UseAnnotationServiceForAllAnnotations` replace the deprecated `J.VariableDeclarations.getAllAnnotations()` by @timtebeek in [#154](https://github.com/openrewrite/rewrite-rewrite/pull/154)
+* Let phase-out-deprecations check text-compiled callers and open deletion drafts by @timtebeek in [#155](https://github.com/openrewrite/rewrite-rewrite/pull/155)
+
+#### [rewrite-spring 6.75.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.75.0)
+
+* Stop stripping the deprecated Kotlin `Modifier` marker in `UnwrapMockAndSpyBeanContainers` by @timtebeek in [#1348](https://github.com/openrewrite/rewrite-spring/pull/1348)
+
+#### [rewrite-static-analysis 2.79.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.79.0)
+
+* Use `AnnotationService` instead of the deprecated `J.VariableDeclarations.getAllAnnotations()` by @timtebeek in [#1301](https://github.com/openrewrite/rewrite-static-analysis/pull/1301)
+
+#### [rewrite-testing-frameworks 3.83.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.83.0)
+
+* Remove the deprecated `cursorAcyclic` type validation opt-out by @timtebeek in [#1369](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1369)
+
+#### [rewrite-third-party 0.82.2](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.82.2)
+
+* Unwrap parenthesized AWS SDK v1 request constructors before v2-migration by @timtebeek in [#145](https://github.com/openrewrite/rewrite-third-party/pull/145)
+
+#### [rewrite-third-party 0.82.1](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.82.1)
+
+* Fix AWS SDK v2 migration output that does not compile by @timtebeek in [#144](https://github.com/openrewrite/rewrite-third-party/pull/144)
+
 ## [rewrite-recipe-bom 3.73.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.73.0)
 
 Released on December 4, 2026, with OpenRewrite 8.125.0.
@@ -10632,221 +10732,3 @@ Released on December 16, 2025, with OpenRewrite 8.69.0.
 #### [rewrite-third-party 0.32.1](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.32.1)
 
 * OpenRewrite v8.69.0: https://github.com/openrewrite/rewrite
-
-## [rewrite-recipe-bom 3.20.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.20.0)
-
-Released on December 5, 2025, with OpenRewrite 8.68.1.
-
-#### [rewrite 8.68.1](https://github.com/openrewrite/rewrite/releases/tag/v8.68.1)
-
-* Fix HttpSender.Response.getBody() InputStream performance and EOF handling by @pstreef in [#6381](https://github.com/openrewrite/rewrite/pull/6381)
-
-#### [rewrite 8.68.0](https://github.com/openrewrite/rewrite/releases/tag/v8.68.0)
-
-* ANTLR-based `XPathMatcher` implementation by @knutwannheden in [#6353](https://github.com/openrewrite/rewrite/pull/6353)
-* Consolidate LLM guidance into CLAUDE.md by @timtebeek in [#6223](https://github.com/openrewrite/rewrite/pull/6223)
-* Miscellaneous Windows bug fixes by @shanman190 in [#6362](https://github.com/openrewrite/rewrite/pull/6362)
-* Fix Groovy/Gradle parsing for GString-s where the interpolation prefix `'$'` is preceded by an even number of backslashes by @akiraly in [#6348](https://github.com/openrewrite/rewrite/pull/6348)
-* JavaScript: `PackageJsonParser` and `NodeResolutionResult` marker by @knutwannheden in [#6308](https://github.com/openrewrite/rewrite/pull/6308)
-* `GradleDependency` only needs to look at first order dependencies by @shanman190 in [#6364](https://github.com/openrewrite/rewrite/pull/6364)
-* Kotlin: Fix type attribution for companion objects by @knutwannheden in [#6365](https://github.com/openrewrite/rewrite/pull/6365)
-* Changing `doAfterVisit(new ChangeTagValueVisitor<>(..)` in Maven `AddProperty` to be direct invocation instead to trigger model update by @steve-aom-elliott in [#6366](https://github.com/openrewrite/rewrite/pull/6366)
-* JavaScript: Fix `AddImport` bug by @knutwannheden in [#6367](https://github.com/openrewrite/rewrite/pull/6367)
-* Fix Java 25 javadoc parsing issue by @Laurens-W in [#6370](https://github.com/openrewrite/rewrite/pull/6370)
-* Rework dependency graph to be more efficient by @shanman190 in [#6360](https://github.com/openrewrite/rewrite/pull/6360)
-* Fix `NoSuchMethodError` during Java 11 parsing when the LST generation is running on an older Java 11 version which doesn't have `JCTree.JCVariableDecl.declaredUsingVar()` by @akiraly in [#6372](https://github.com/openrewrite/rewrite/pull/6372)
-* JavaScript: New `UpgradeDependencyVersion` recipe by @knutwannheden in [#6369](https://github.com/openrewrite/rewrite/pull/6369)
-* feat(maven): `ChangeDependencyGroupIdAndArtifactId` should also update annotation processor paths by @murdos in [#6361](https://github.com/openrewrite/rewrite/pull/6361)
-* Fix RemoteArchive performance by adding bulk read methods by @pstreef in [#6377](https://github.com/openrewrite/rewrite/pull/6377)
-* Track additional Git object information by @shanman190 in [#6347](https://github.com/openrewrite/rewrite/pull/6347)
-* Reduce Version allocations in dependency graph traversal by @pstreef in [#6354](https://github.com/openrewrite/rewrite/pull/6354)
-
-#### [rewrite 8.67.1](https://github.com/openrewrite/rewrite/releases/tag/v8.67.1)
-
-* More marketplace improvements by @jkschneider in [#6326](https://github.com/openrewrite/rewrite/pull/6326)
-* Method Invocation Argument Wrapping and Autoformat Refactoring by @Jenson3210 in [#6283](https://github.com/openrewrite/rewrite/pull/6283)
-* JavaScript - Remove debug console.log statements in `type-mapping.test.ts` by @greg-at-moderne in [#6328](https://github.com/openrewrite/rewrite/pull/6328)
-* JavaScript - Adding `Expression.type` by @greg-at-moderne in [#6327](https://github.com/openrewrite/rewrite/pull/6327)
-* Revert "Refactored autoFormat and added MethodInvocation argument wrapping"  by @Jenson3210 in [#6329](https://github.com/openrewrite/rewrite/pull/6329)
-* JavaScript: Type-attribute imported objects by @knutwannheden in [#6320](https://github.com/openrewrite/rewrite/pull/6320)
-* Fix `XPathMatcher` to support `text()` predicate in XPath expressions by @timtebeek in [#6315](https://github.com/openrewrite/rewrite/pull/6315)
-* Drop `com.sun.tools.javac.code.@Nullable` by @timtebeek in [#6336](https://github.com/openrewrite/rewrite/pull/6336)
-* Add version support for DoesNotIncludeDependency (Gradle and Maven) by @DidierLoiseau in [#6335](https://github.com/openrewrite/rewrite/pull/6335)
-* Reduce GC pressure in dependency graph traversal by @pstreef in [#6333](https://github.com/openrewrite/rewrite/pull/6333)
-* fix(validation): use fully-qualified recipe name in validation errors by @Vishalup29 in [#6340](https://github.com/openrewrite/rewrite/pull/6340)
-* Gradle wrapper 9.2.1 by @timtebeek in [#6341](https://github.com/openrewrite/rewrite/pull/6341)
-* Fixing parsing of YAML tags in sequences by @Vishalup29 in [#6334](https://github.com/openrewrite/rewrite/pull/6334)
-* Reapply "Refactored autoFormat and added MethodInvocation argument wrapping" by @Jenson3210 in [#6337](https://github.com/openrewrite/rewrite/pull/6337)
-* JavaScript - add explicit error when cursor.parentTree is not a function by @greg-at-moderne in [#6343](https://github.com/openrewrite/rewrite/pull/6343)
-* Drop outdated gradlew files following new packaged & templated resources by @timtebeek in [#6342](https://github.com/openrewrite/rewrite/pull/6342)
-* Revert "JavaScript - add explicit error when cursor.parentTree is not a function" by @greg-at-moderne in [#6344](https://github.com/openrewrite/rewrite/pull/6344)
-* JavaScript - adding the Shebang statement by @greg-at-moderne in [#6349](https://github.com/openrewrite/rewrite/pull/6349)
-* Fixed autoformatting of groovy / js / kotlin files by @Jenson3210 in [#6350](https://github.com/openrewrite/rewrite/pull/6350)
-* Add recipe RemoveMethodThrows by @ghusta in [#6332](https://github.com/openrewrite/rewrite/pull/6332)
-* Avoid `String` allocations in `Version` by @knutwannheden in [#6317](https://github.com/openrewrite/rewrite/pull/6317)
-* Ensure proper "because" ordering for multiple Maven dependencies by @bmuschko in [#6352](https://github.com/openrewrite/rewrite/pull/6352)
-
-#### [rewrite-all 1.23.2](https://github.com/openrewrite/rewrite-all/releases/tag/v1.23.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-apache 2.20.2](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.20.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-codemods 0.23.0](https://github.com/moderneinc/rewrite-codemods/releases/tag/v0.23.0)
-
-* chore: update @ui5/linter from 1.19.0 to 1.20.2 by @flovogt in [#53](https://github.com/moderneinc/rewrite-codemods/pull/53)
-
-#### [rewrite-cucumber-jvm 2.11.2](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.11.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-docker 2.14.2](https://github.com/openrewrite/rewrite-docker/releases/tag/v2.14.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-dropwizard 0.8.2](https://github.com/openrewrite/rewrite-dropwizard/releases/tag/v0.8.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-feature-flags 1.16.2](https://github.com/openrewrite/rewrite-feature-flags/releases/tag/v1.16.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-github-actions 3.16.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.16.0)
-
-* Add recipe to configure Dependabot cooldown periods by @sjungling in [#162](https://github.com/openrewrite/rewrite-github-actions/pull/162)
-
-#### [rewrite-gitlab 0.17.2](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.17.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-gradle-plugin 7.22.0](https://github.com/openrewrite/rewrite-gradle-plugin/releases/tag/v7.22.0)
-
-* Make sure that user projects can resolve dependency variants correctly by @wjglerum in [#420](https://github.com/openrewrite/rewrite-gradle-plugin/pull/420)
-* Add Git object information marker to all source files by @shanman190 in [#422](https://github.com/openrewrite/rewrite-gradle-plugin/pull/422)
-
-#### [rewrite-hibernate 2.16.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.16.0)
-
-* feat: initialize migration recipes for Hibernate 6.6, 7.0 and 7.1 by @murdos in [#68](https://github.com/openrewrite/rewrite-hibernate/pull/68)
-
-#### [rewrite-jackson 1.12.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.12.0)
-
-* fix: Do not migrate Jackson dependencies not available in v3 by @ThomasVitale in [#50](https://github.com/openrewrite/rewrite-jackson/pull/50)
-* Also remove variable declarations of matching types by @timtebeek in [#53](https://github.com/openrewrite/rewrite-jackson/pull/53)
-* feat: support removing redundant feature flags on MapperBuilder by @murdos in [#54](https://github.com/openrewrite/rewrite-jackson/pull/54)
-* Fix NPE when type is null in RemoveBuiltInModuleRegistrations by @pstreef in [#55](https://github.com/openrewrite/rewrite-jackson/pull/55)
-
-#### [rewrite-java-dependencies 1.47.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.47.0)
-
-* Fix a possible NPE by @Jenson3210 in [#163](https://github.com/openrewrite/rewrite-java-dependencies/pull/163)
-
-#### [rewrite-jenkins 0.33.1](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.33.1)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-joda 0.5.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.5.0)
-
-* AssertJ best practices by @timtebeek in [#7](https://github.com/openrewrite/rewrite-joda/pull/7)
-
-#### [rewrite-liberty 1.23.2](https://github.com/openrewrite/rewrite-liberty/releases/tag/v1.23.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-logging-frameworks 3.19.1](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.19.1)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-maven-plugin 6.25.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.25.0)
-
-* Duplicate resources by @MBoegers in [#1079](https://github.com/openrewrite/rewrite-maven-plugin/pull/1079)
-* Add Git object information marker to all source files by @shanman190 in [#1081](https://github.com/openrewrite/rewrite-maven-plugin/pull/1081)
-
-#### [rewrite-micrometer 0.27.2](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.27.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-micronaut 2.30.2](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.30.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-migrate-java 3.23.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.23.0)
-
-* Migrate Micronaut Nullability annotations to JSpecify nullability annotations by @lissam1 in [#950](https://github.com/openrewrite/rewrite-migrate-java/pull/950)
-* Prepare formatting refactor by @Jenson3210 in [#951](https://github.com/openrewrite/rewrite-migrate-java/pull/951)
-
-#### [rewrite-netty 0.6.2](https://github.com/openrewrite/rewrite-netty/releases/tag/v0.6.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-okhttp 0.20.2](https://github.com/openrewrite/rewrite-okhttp/releases/tag/v0.20.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-openapi 0.27.2](https://github.com/openrewrite/rewrite-openapi/releases/tag/v0.27.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-polyglot 2.9.0](https://github.com/openrewrite/rewrite-polyglot/releases/tag/v2.9.0)
-
-* AssertJ best practices by @timtebeek in [#48](https://github.com/openrewrite/rewrite-polyglot/pull/48)
-
-#### [rewrite-quarkus 2.28.2](https://github.com/openrewrite/rewrite-quarkus/releases/tag/v2.28.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-rewrite 0.16.1](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.16.1)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-spring 6.20.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.20.0)
-
-* Spring batch 6.0 - handle core listener package change by @ielatif in [#839](https://github.com/openrewrite/rewrite-spring/pull/839)
-* Spring batch 6.0 - handle core job package change by @ielatif in [#841](https://github.com/openrewrite/rewrite-spring/pull/841)
-* Prepare formatting refactor by addressing a test expectation difference by @Jenson3210 in [#844](https://github.com/openrewrite/rewrite-spring/pull/844)
-* Spring batch 6.0 - handle core step package change by @ielatif in [#842](https://github.com/openrewrite/rewrite-spring/pull/842)
-* Spring batch 6.0 - handle job parameters package change by @ielatif in [#843](https://github.com/openrewrite/rewrite-spring/pull/843)
-* simpleclient_pushgateway to prometheus-metrics-exporter-pushgateway by @sruffatti in [#796](https://github.com/openrewrite/rewrite-spring/pull/796)
-* Fix java.lang.ClassCastException in  by @Jenson3210 in [#846](https://github.com/openrewrite/rewrite-spring/pull/846)
-* Spring batch 6.0 - Rename ChunkHandler to ChunkRequestHandler by @ielatif in [#847](https://github.com/openrewrite/rewrite-spring/pull/847)
-* Spring batch 6.0 - rename JobRepositoryFactoryBean to JdbcJobRepositoryFactoryBean by @ielatif in [#848](https://github.com/openrewrite/rewrite-spring/pull/848)
-* Spring batch 6.0 - Rename JobExplorerFactoryBean to JdbcJobExplorerFactoryBean by @ielatif in [#849](https://github.com/openrewrite/rewrite-spring/pull/849)
-* Remove throws exception in SecurityConfigurer methods by @ghusta in [#851](https://github.com/openrewrite/rewrite-spring/pull/851)
-* Add upgrade rules for Spring Boot 4.0 dependencies by @wac84s in [#855](https://github.com/openrewrite/rewrite-spring/pull/855)
-* feat: add `MigrateToHibernate71` recipe to `UpgradeSpringBoot_4_0` by @murdos in [#861](https://github.com/openrewrite/rewrite-spring/pull/861)
-* Replace deprecated starters with their new names by @wac84s in [#856](https://github.com/openrewrite/rewrite-spring/pull/856)
-* Add `SwaggerToOpenAPI` to SpringDoc 2 upgrade so that not only the dependencies are changed, but also the associated Swagger classes. by @steve-aom-elliott in [#859](https://github.com/openrewrite/rewrite-spring/pull/859)
-* Extends ChangeSpringPropertyKey to handle properties in @SpringBootTest annotations by @murdos in [#862](https://github.com/openrewrite/rewrite-spring/pull/862)
-
-#### [rewrite-spring-to-quarkus 0.4.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.4.0)
-
-* Add Quarkus Maven plugin extensions and executions by @timtebeek in [#61](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/61)
-
-#### [rewrite-static-analysis 2.23.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.23.0)
-
-* Prepare formatting refactor by @Jenson3210 in [#790](https://github.com/openrewrite/rewrite-static-analysis/pull/790)
-* Fix `AnnotateRequiredParameters` to handle `Objects.requireNonNull` in assignments by @timtebeek in [#793](https://github.com/openrewrite/rewrite-static-analysis/pull/793)
-* `AnnotateRequiredParameters` should not remove nested if blocks by @timtebeek in [#794](https://github.com/openrewrite/rewrite-static-analysis/pull/794)
-* Fix RemoveUnusedLocalVariables to delete unused local variables inside method invocation argument blocks by @Jenson3210 in [#795](https://github.com/openrewrite/rewrite-static-analysis/pull/795)
-
-#### [rewrite-templating 1.38.2](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.38.2)
-
-* OpenRewrite v8.68.1: https://github.com/openrewrite/rewrite
-
-#### [rewrite-testing-frameworks 3.23.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.23.0)
-
-* Add `@ExtendWith(MockitoExtension.class)` Test using Mockito Annotations by @MBoegers in [#848](https://github.com/openrewrite/rewrite-testing-frameworks/pull/848)
-* Add troubleshooting context info when ParseError encountered in `GradleUseJunitJupiter` by @greg-at-moderne in [#852](https://github.com/openrewrite/rewrite-testing-frameworks/pull/852)
-* Fix/850 testcontainers2 migration only springboot4 by @Thomas-Iapichino in [#854](https://github.com/openrewrite/rewrite-testing-frameworks/pull/854)
-* Fixed the expectation to be correctly spaced + formatted args by @Jenson3210 in [#855](https://github.com/openrewrite/rewrite-testing-frameworks/pull/855)
-* Simplify redundant AssertJ chains of `hasSize` and `containsExactly` by @timtebeek in [#857](https://github.com/openrewrite/rewrite-testing-frameworks/pull/857)
-* Simplify AssertJ `stream().map(Function)` to `extracting(Function)` by @timtebeek in [#856](https://github.com/openrewrite/rewrite-testing-frameworks/pull/856)
-* `AssertThrowsOnLastStatement`: Support calls with lambda parameters by @knutwannheden in [#859](https://github.com/openrewrite/rewrite-testing-frameworks/pull/859)
-* Fix bugs in `HamcrestMatcherToAssertJ` and `HamcrestIsMatcherToAssertJ` by @knutwannheden in [#863](https://github.com/openrewrite/rewrite-testing-frameworks/pull/863)
-* `HamcrestMatcherToAssertJ`: `isNull()` and `isNotNull()` take no args by @knutwannheden in [#864](https://github.com/openrewrite/rewrite-testing-frameworks/pull/864)
-* Fix variable name conflict in JMockit to Mockito migration by @knutwannheden in [#865](https://github.com/openrewrite/rewrite-testing-frameworks/pull/865)
-
-#### [rewrite-third-party 0.32.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.32.0)
-
-* Update suppressions by @Laurens-W in [#53](https://github.com/openrewrite/rewrite-third-party/pull/53)
