@@ -8,6 +8,19 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.76.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.76.0)
+
+Released on December 7, 2026, with OpenRewrite 8.128.0.
+
+#### [rewrite 8.128.0](https://github.com/openrewrite/rewrite/releases/tag/v8.128.0)
+
+* C#: end each restore graph build's in-proc node thread by @jkschneider in [#10346](https://github.com/openrewrite/rewrite/pull/10346)
+
+#### [rewrite-testing-frameworks 3.85.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.85.0)
+
+* Generate Hamcrest adapters only for the matchers of the assertions that call them by @sambsnyd in [#1370](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1370)
+* Migrate the Hamcrest matchers of MockMvc's jsonPath, header and content expectations to AssertJ by @sambsnyd in [#1371](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1371)
+
 ## [rewrite-recipe-bom 3.75.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.75.0)
 
 Released on December 6, 2026, with OpenRewrite 8.127.0.
