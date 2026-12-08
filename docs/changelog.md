@@ -8,6 +8,99 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.77.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.77.0)
+
+Released on December 8, 2026, with OpenRewrite 8.129.0.
+
+#### [rewrite 8.129.0](https://github.com/openrewrite/rewrite/releases/tag/v8.129.0)
+
+* Remove deprecated API that nothing calls any more, deprecated before 2026 by @timtebeek in [#10288](https://github.com/openrewrite/rewrite/pull/10288)
+* JavaScript: support pnpm 9.12.0–9.13.0 and 9.13.2–9.14.4 in lock regeneration by @greg-at-moderne in [#10347](https://github.com/openrewrite/rewrite/pull/10347)
+* JavaScript: support pnpm 9.5.0–9.11.0 in lock regeneration by @greg-at-moderne in [#10349](https://github.com/openrewrite/rewrite/pull/10349)
+* JavaScript: regenerate the Yarn Classic root lock for workspace members listed with a leading `./` by @greg-at-moderne in [#10350](https://github.com/openrewrite/rewrite/pull/10350)
+* JavaScript: support pnpm 9.2.0–9.4.0 in lock regeneration by @greg-at-moderne in [#10351](https://github.com/openrewrite/rewrite/pull/10351)
+* JavaScript: support pnpm 9.0.0–9.1.4 in lock regeneration by @greg-at-moderne in [#10352](https://github.com/openrewrite/rewrite/pull/10352)
+* C#: Keep what code in the server writes to Console.Out off the RPC stream by @jkschneider in [#10354](https://github.com/openrewrite/rewrite/pull/10354)
+* Skip imperative recipes with required options in assertRecipesConfigure by @steve-aom-elliott in [#10355](https://github.com/openrewrite/rewrite/pull/10355)
+* Restore `JavaType.isAssignableFrom(Pattern)` that the AWS SDK v2 migration recipes still call by @timtebeek in [#10358](https://github.com/openrewrite/rewrite/pull/10358)
+* Make the GradleProject marker the same for the same build by @sambsnyd in [#10359](https://github.com/openrewrite/rewrite/pull/10359)
+* Add Gradle wrapper scripts for 9.8.2, 9.9.0 to 9.9.3 and 8.14.7 to 8.14.8 by @timtebeek in [#10360](https://github.com/openrewrite/rewrite/pull/10360)
+* Refresh end-of-life Docker image data by @timtebeek in [#10361](https://github.com/openrewrite/rewrite/pull/10361)
+* Name the dependency that blocks a coordinated npm upgrade by @natedanner in [#10005](https://github.com/openrewrite/rewrite/pull/10005)
+* Keep javac's bookkeeping out of a class type's flags by @sambsnyd in [#10362](https://github.com/openrewrite/rewrite/pull/10362)
+* Parse a multi-targeted C# project for the first framework it targets that names a runtime by @jkschneider in [#10366](https://github.com/openrewrite/rewrite/pull/10366)
+* Keep the member a C# call invokes a delegate through as its name's field type by @jkschneider in [#10367](https://github.com/openrewrite/rewrite/pull/10367)
+* Python: require ty-types 1.3 by @knutwannheden in [#10364](https://github.com/openrewrite/rewrite/pull/10364)
+* Type a C# type that qualifies a nested type's name, and a method group inside nameof by @jkschneider in [#10368](https://github.com/openrewrite/rewrite/pull/10368)
+* Parse C# 14's compound assignment operator declarations by @jkschneider in [#10369](https://github.com/openrewrite/rewrite/pull/10369)
+* Restore a C# project's PackageReferences, not a packages.config left beside it, as NuGet does by @jkschneider in [#10370](https://github.com/openrewrite/rewrite/pull/10370)
+* Write the resolved version of a dependency added to a JVM test suite by @sambsnyd in [#10363](https://github.com/openrewrite/rewrite/pull/10363)
+* Gradle: give a direct dependency its declared version even when reached transitively first (`RemoveRedundantDependencies`) by @greg-at-moderne in [#10374](https://github.com/openrewrite/rewrite/pull/10374)
+
+#### [rewrite-apache 2.71.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.71.0)
+
+* Add recipe PR review skill by @MBoegers in [#215](https://github.com/openrewrite/rewrite-apache/pull/215)
+* Migrate to Apache XMLBeans 5 by @MBoegers in [#213](https://github.com/openrewrite/rewrite-apache/pull/213)
+* Map HttpClient 4 types and constants that HttpClient 5 renamed by @krlittle in [#170](https://github.com/openrewrite/rewrite-apache/pull/170)
+* Replace HttpClient 4 `Consts` and `HTTP` constants that HttpClient 5 does not have by @krlittle in [#171](https://github.com/openrewrite/rewrite-apache/pull/171)
+* Rename `getAllHeaders` where `HttpMessage` has already moved to its 5.x package by @krlittle in [#176](https://github.com/openrewrite/rewrite-apache/pull/176)
+* Add UpgradeApachePoi_6 recipe by @sullis in [#214](https://github.com/openrewrite/rewrite-apache/pull/214)
+* Keep commons-codec where HttpClient 4 brought it along by @krlittle in [#174](https://github.com/openrewrite/rewrite-apache/pull/174)
+
+#### [rewrite-github-actions 3.70.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.70.0)
+
+* Update known action SHAs by @timtebeek in [#245](https://github.com/openrewrite/rewrite-github-actions/pull/245)
+
+#### [rewrite-jackson 1.68.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.68.0)
+
+* Keep feature flags set on mappers and builders received as parameters by @omatheusmesmo in [#227](https://github.com/openrewrite/rewrite-jackson/pull/227)
+* Rebuild ObjectMapper fields and locals of a known class instead of leaving a TODO by @sambsnyd in [#228](https://github.com/openrewrite/rewrite-jackson/pull/228)
+
+#### [rewrite-joda 0.49.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.49.0)
+
+* Only migrate Joda-Time where the result compiles against java.time by @timtebeek in [#25](https://github.com/openrewrite/rewrite-joda/pull/25)
+
+#### [rewrite-logging-frameworks 3.71.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.71.0)
+
+* Make `UpgradeLog4j2` the Log4j entry point for projects on Log4j 1.x and 2.x by @MBoegers in [#347](https://github.com/openrewrite/rewrite-logging-frameworks/pull/347)
+* Remove unused Log4j 1.x imports before moving the Log4j 1.x package by @MBoegers in [#350](https://github.com/openrewrite/rewrite-logging-frameworks/pull/350)
+* Migrate Log4j 1.x code on `log4j-over-slf4j` in `Log4j1ToSlf4j1` by @MBoegers in [#351](https://github.com/openrewrite/rewrite-logging-frameworks/pull/351)
+* Move code off the Log4j 1.x bridge in `Log4j2BestPractices` by @MBoegers in [#352](https://github.com/openrewrite/rewrite-logging-frameworks/pull/352)
+
+#### [rewrite-migrate-java 3.83.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.83.0)
+
+* Upgrade Java container images in Helm values files by @timtebeek in [#1507](https://github.com/openrewrite/rewrite-migrate-java/pull/1507)
+* Upgrade Java Lambda runtimes in CloudFormation, SAM and Serverless files by @timtebeek in [#1508](https://github.com/openrewrite/rewrite-migrate-java/pull/1508)
+* Support field receivers for `getLast()` and `removeLast()` in `ListFirstAndLast` by @timtebeek in [#1511](https://github.com/openrewrite/rewrite-migrate-java/pull/1511)
+* Refresh SDKMAN! Java candidates and match their new version format by @timtebeek in [#1512](https://github.com/openrewrite/rewrite-migrate-java/pull/1512)
+
+#### [rewrite-rewrite 0.72.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.72.0)
+
+* Drop the `J.Case.getPattern()` migration from `UseCaseLabels` by @greg-at-moderne in [#157](https://github.com/openrewrite/rewrite-rewrite/pull/157)
+
+#### [rewrite-spring 6.78.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.78.0)
+
+* Migrate super calls to `HandlerInterceptorAdapter` declared before Spring 5.3 by @ds-xdev in [#1349](https://github.com/openrewrite/rewrite-spring/pull/1349)
+* Implement `AsyncHandlerInterceptor` when migrating interceptors that override `afterConcurrentHandlingStarted` by @timtebeek in [#1350](https://github.com/openrewrite/rewrite-spring/pull/1350)
+
+#### [rewrite-static-analysis 2.82.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.82.0)
+
+* Make accidentally invalid Java test snippets compile by @greg-at-moderne in [#1309](https://github.com/openrewrite/rewrite-static-analysis/pull/1309)
+* `UseTryWithResources` - keep resource initializers outside try when finally statements remain by @greg-at-moderne in [#1310](https://github.com/openrewrite/rewrite-static-analysis/pull/1310)
+
+#### [rewrite-testing-frameworks 3.86.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.86.0)
+
+* Migrate the sameInstant and sameNumber matchers JHipster generates to AssertJ by @sambsnyd in [#1372](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1372)
+* Migrate the Hamcrest matchers passed to Mockito's MockitoHamcrest.argThat to Mockito's own matchers or AssertJ requirements by @sambsnyd in [#1373](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1373)
+* Migrate the Hamcrest matchers of RestAssured's checks to AssertJ by @sambsnyd in [#1375](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1375)
+* Migrate the Hamcrest matchers of RestAssured's checks declared before the request to AssertJ by @sambsnyd in [#1376](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1376)
+* Migrate the Hamcrest matchers that tests declare themselves to AssertJ requirements by @sambsnyd in [#1377](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1377)
+* Migrate Hamcrest matchers that tests build from other matchers to AssertJ requirements by @sambsnyd in [#1378](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1378)
+
+#### [rewrite-third-party 0.86.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.86.0)
+
+* Migrate the AWS SDK v1 uses left in Kotlin builders, mutated v2 models and zipkin-aws SQS tracing by @sambsnyd in [#125](https://github.com/openrewrite/rewrite-third-party/pull/125)
+
 ## [rewrite-recipe-bom 3.76.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.76.0)
 
 Released on December 7, 2026, with OpenRewrite 8.128.0.
