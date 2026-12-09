@@ -8,6 +8,145 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.78.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.78.0)
+
+Released on December 9, 2026, with OpenRewrite 8.130.0.
+
+#### [rewrite 8.130.0](https://github.com/openrewrite/rewrite/releases/tag/v8.130.0)
+
+* Add RSPEC-S2260 tag to FindParseFailures by @Jammy-Louie in [#10400](https://github.com/openrewrite/rewrite/pull/10400)
+* Skip an endpoint a jar download could not reach for the rest of the run by @timtebeek in [#10397](https://github.com/openrewrite/rewrite/pull/10397)
+* YAML: keep flow collections well formed when DeleteKey or DeleteProperty removes an entry by @steve-aom-elliott in [#10197](https://github.com/openrewrite/rewrite/pull/10197)
+* Keep `AddImport` from relying on an implicit import that something else hides by @steve-aom-elliott in [#10392](https://github.com/openrewrite/rewrite/pull/10392)
+* Enable the test for a ChangeType that only changes type attribution by @timtebeek in [#10402](https://github.com/openrewrite/rewrite/pull/10402)
+* JavaScript: support pnpm 11.27.0 in lock regeneration by @greg-at-moderne in [#10396](https://github.com/openrewrite/rewrite/pull/10396)
+* Count an import as used when `RemoveUnusedImports` keeps an equal one by @steve-aom-elliott in [#10403](https://github.com/openrewrite/rewrite/pull/10403)
+* Keep a DotNetCliToolReference restore from replacing its project's lock file by @macsux in [#10255](https://github.com/openrewrite/rewrite/pull/10255)
+* C#: type .NET Framework projects that MSBuild can't build by @jkschneider in [#10405](https://github.com/openrewrite/rewrite/pull/10405)
+* C#: find .NET Framework for a solution in a folder beside its projects by @jkschneider in [#10406](https://github.com/openrewrite/rewrite/pull/10406)
+* C#: keep what is between empty parentheses, as in Foo( ) by @jkschneider in [#10407](https://github.com/openrewrite/rewrite/pull/10407)
+* C#: keep the spaces of a constructor constraint, as in new () by @jkschneider in [#10408](https://github.com/openrewrite/rewrite/pull/10408)
+
+#### [rewrite 8.129.2](https://github.com/openrewrite/rewrite/releases/tag/v8.129.2)
+
+* JavaScript: support pnpm 11.21.0 in lock regeneration by @greg-at-moderne in [#10378](https://github.com/openrewrite/rewrite/pull/10378)
+* Parse a generic name in a qualified C# type name as a parameterized type by @jkschneider in [#10380](https://github.com/openrewrite/rewrite/pull/10380)
+* Type a C# method group with type arguments as the method it names by @jkschneider in [#10382](https://github.com/openrewrite/rewrite/pull/10382)
+* Type C#'s dynamic as System.Object, as metadata does by @jkschneider in [#10383](https://github.com/openrewrite/rewrite/pull/10383)
+* JavaScript: support pnpm 11.22.0 in lock regeneration by @greg-at-moderne in [#10384](https://github.com/openrewrite/rewrite/pull/10384)
+* Java: give a shadowing type variable its own cached type by @greg-at-moderne in [#10237](https://github.com/openrewrite/rewrite/pull/10237)
+* JavaScript: support pnpm 11.23.0 in lock regeneration by @greg-at-moderne in [#10386](https://github.com/openrewrite/rewrite/pull/10386)
+* C#: name an explicit implementation's interface as types are named by @jkschneider in [#10387](https://github.com/openrewrite/rewrite/pull/10387)
+* Add Gradle wrapper scripts for 9.10.0-20261208014900+0000 by @timtebeek in [#10390](https://github.com/openrewrite/rewrite/pull/10390)
+* JavaScript: skip npm-installing InstallRecipes tests when dist is not built by @greg-at-moderne in [#10389](https://github.com/openrewrite/rewrite/pull/10389)
+* Java: stop `TypeUtils.isAssignableTo` from mutating the cached types it resolves by @greg-at-moderne in [#10172](https://github.com/openrewrite/rewrite/pull/10172)
+* Ship the standard Moderne Source Available License text in the language modules by @timtebeek in [#10381](https://github.com/openrewrite/rewrite/pull/10381)
+* JavaScript: support pnpm 11.24.0 and 11.25.0 in lock regeneration by @greg-at-moderne in [#10388](https://github.com/openrewrite/rewrite/pull/10388)
+* JavaScript: support pnpm 11.26.0 in lock regeneration by @greg-at-moderne in [#10393](https://github.com/openrewrite/rewrite/pull/10393)
+* Route JavaScript lock regeneration through the configured proxy by @shanman190 in [#10353](https://github.com/openrewrite/rewrite/pull/10353)
+* C#: parse with .NET 11's SDK by @jkschneider in [#10395](https://github.com/openrewrite/rewrite/pull/10395)
+* C#: parse C# 15's unions, closed classes and collection arguments by @jkschneider in [#10394](https://github.com/openrewrite/rewrite/pull/10394)
+
+#### [rewrite 8.129.1](https://github.com/openrewrite/rewrite/releases/tag/v8.129.1)
+
+* JavaScript: support pnpm 11.17.0 in lock regeneration by @greg-at-moderne in [#10372](https://github.com/openrewrite/rewrite/pull/10372)
+* JavaScript: support pnpm 11.18.0 in lock regeneration by @greg-at-moderne in [#10375](https://github.com/openrewrite/rewrite/pull/10375)
+* JavaScript: support pnpm 11.19.0 in lock regeneration by @greg-at-moderne in [#10376](https://github.com/openrewrite/rewrite/pull/10376)
+* Place an explicit import next to a star import of its own package by @pdelagrave in [#10166](https://github.com/openrewrite/rewrite/pull/10166)
+* JavaScript: support pnpm 11.20.0 in lock regeneration by @greg-at-moderne in [#10377](https://github.com/openrewrite/rewrite/pull/10377)
+* Mark a C# attribute with the constructor its arguments choose by @jkschneider in [#10373](https://github.com/openrewrite/rewrite/pull/10373)
+* JavaScript: add `Expression.unwrapWithSpace` to unwrap parentheses and keep their whitespace and comments by @greg-at-moderne in [#10379](https://github.com/openrewrite/rewrite/pull/10379)
+
+#### [rewrite-apache 2.72.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.72.0)
+
+* Migrate `DefaultHttpRequestRetryHandler` and `evictIdleConnections(long, TimeUnit)` for HttpClient 5 by @ds-xdev in [#216](https://github.com/openrewrite/rewrite-apache/pull/216)
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#217](https://github.com/openrewrite/rewrite-apache/pull/217)
+
+#### [rewrite-cucumber-jvm 2.58.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.58.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#93](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/93)
+
+#### [rewrite-github-actions 3.71.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.71.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#246](https://github.com/openrewrite/rewrite-github-actions/pull/246)
+
+#### [rewrite-gitlab 0.63.0](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.63.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#67](https://github.com/openrewrite/rewrite-gitlab/pull/67)
+
+#### [rewrite-hibernate 2.65.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.65.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#129](https://github.com/openrewrite/rewrite-hibernate/pull/129)
+
+#### [rewrite-jenkins 0.76.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.76.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#126](https://github.com/openrewrite/rewrite-jenkins/pull/126)
+
+#### [rewrite-logging-frameworks 3.72.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.72.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#356](https://github.com/openrewrite/rewrite-logging-frameworks/pull/356)
+
+#### [rewrite-mainframe 3.41.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.41.0)
+
+* Ship the standard Moderne Source Available License text by @timtebeek in [#298](https://github.com/moderneinc/rewrite-mainframe/pull/298)
+
+#### [rewrite-micrometer 0.69.0](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.69.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#51](https://github.com/openrewrite/rewrite-micrometer/pull/51)
+
+#### [rewrite-migrate-gradle 0.35.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.35.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#70](https://github.com/openrewrite/rewrite-migrate-gradle/pull/70)
+
+#### [rewrite-migrate-java 3.84.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.84.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#1513](https://github.com/openrewrite/rewrite-migrate-java/pull/1513)
+
+#### [rewrite-okhttp 0.63.0](https://github.com/openrewrite/rewrite-okhttp/releases/tag/v0.63.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#37](https://github.com/openrewrite/rewrite-okhttp/pull/37)
+
+#### [rewrite-openapi 0.73.0](https://github.com/openrewrite/rewrite-openapi/releases/tag/v0.73.0)
+
+* Skip `UseJakartaSwaggerArtifacts` on Swagger Core 3 by @timtebeek in [#98](https://github.com/openrewrite/rewrite-openapi/pull/98)
+
+#### [rewrite-prethink 1.44.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.44.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#46](https://github.com/openrewrite/rewrite-prethink/pull/46)
+
+#### [rewrite-rewrite 0.73.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.73.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#158](https://github.com/openrewrite/rewrite-rewrite/pull/158)
+
+#### [rewrite-spring 6.79.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.79.0)
+
+* Keep @EnableGlobalMethodSecurity on GlobalMethodSecurityConfiguration subclasses by @ds-xdev in [#1351](https://github.com/openrewrite/rewrite-spring/pull/1351)
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#1353](https://github.com/openrewrite/rewrite-spring/pull/1353)
+* Fix DeleteSpringProperty parent key deletion by @Chandu0501 in [#1058](https://github.com/openrewrite/rewrite-spring/pull/1058)
+
+#### [rewrite-spring-to-quarkus 0.51.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.51.0)
+
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#117](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/117)
+
+#### [rewrite-static-analysis 2.83.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.83.0)
+
+* Remove JavaApiBestPractices composite by @sullis in [#1295](https://github.com/openrewrite/rewrite-static-analysis/pull/1295)
+* `ReplaceWeekYearWithYear` - fix escapes handling by @greg-at-moderne in [#1312](https://github.com/openrewrite/rewrite-static-analysis/pull/1312)
+* `ReplaceWeekYearWithYearTest` - fix test code snippets for date formats by @greg-at-moderne in [#1311](https://github.com/openrewrite/rewrite-static-analysis/pull/1311)
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#1315](https://github.com/openrewrite/rewrite-static-analysis/pull/1315)
+* Stop using the deprecated `ScopeService` by @timtebeek in [#1303](https://github.com/openrewrite/rewrite-static-analysis/pull/1303)
+
+#### [rewrite-testing-frameworks 3.87.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.87.0)
+
+* Migrate assertions that a project's own matcher doesn't match to AssertJ by @sambsnyd in [#1379](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1379)
+* Fix "AS IS," in Moderne Source Available License text by @timtebeek in [#1380](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1380)
+* Stop the migration of a project's own Hamcrest matchers failing on types that refer to themselves and on non-Java sources by @sambsnyd in [#1381](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1381)
+* Migrate Hamcrest map matchers whose keys or values aren't of the map's types by @sambsnyd in [#1382](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1382)
+
+#### [rewrite-third-party 0.87.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.87.0)
+
+* Add recipes to migrate AllegroGraph Java client 3.x to 5.0 by @zieka in [#146](https://github.com/openrewrite/rewrite-third-party/pull/146)
+
 ## [rewrite-recipe-bom 3.77.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.77.0)
 
 Released on December 8, 2026, with OpenRewrite 8.129.0.
