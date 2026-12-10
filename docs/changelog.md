@@ -8,6 +8,70 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.79.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.79.0)
+
+Released on December 10, 2026, with OpenRewrite 8.131.0.
+
+#### [rewrite 8.131.0](https://github.com/openrewrite/rewrite/releases/tag/v8.131.0)
+
+* JavaScript: support pnpm 11.28.0 override and hook changes in lock regeneration by @greg-at-moderne in [#10414](https://github.com/openrewrite/rewrite/pull/10414)
+* JavaScript: support pnpm 8.15.2 to 8.15.9 in lock regeneration by @greg-at-moderne in [#10417](https://github.com/openrewrite/rewrite/pull/10417)
+* JavaScript: support pnpm 8.11.0 to 8.15.1 in lock regeneration by @greg-at-moderne in [#10418](https://github.com/openrewrite/rewrite/pull/10418)
+* Reduce allocations in JSON indentation autodetection by @neil-mushell in [#10391](https://github.com/openrewrite/rewrite/pull/10391)
+* Inline calls to deprecated OpenRewrite methods by @timtebeek in [#10420](https://github.com/openrewrite/rewrite/pull/10420)
+* Parse JSON Lines files as a Json.Document with a Json.Lines value by @knutwannheden in [#10277](https://github.com/openrewrite/rewrite/pull/10277)
+* Fix Java parser for annotated varargs by adding marker on `J.ArrayType`, as opposed to field on `J.VariableDeclarations` by @knutwannheden in [#6098](https://github.com/openrewrite/rewrite/pull/6098)
+* Keep the caller's formatting of arguments and select in `InlineMethodCalls` by @timtebeek in [#10421](https://github.com/openrewrite/rewrite/pull/10421)
+* JavaScript: support pnpm 8.7.0 to 8.10.5 in lock regeneration by @greg-at-moderne in [#10422](https://github.com/openrewrite/rewrite/pull/10422)
+* Kotlin, Scala: give a shadowing type variable its own cached type by @greg-at-moderne in [#10424](https://github.com/openrewrite/rewrite/pull/10424)
+* JavaScript: support pnpm 11.28.0 version picking changes in lock regeneration by @greg-at-moderne in [#10419](https://github.com/openrewrite/rewrite/pull/10419)
+* MergeYaml: indent multiline scalars nested in added entries by @steve-aom-elliott in [#10426](https://github.com/openrewrite/rewrite/pull/10426)
+* AppendToSequence: start the new item on its own line after a block scalar by @steve-aom-elliott in [#10430](https://github.com/openrewrite/rewrite/pull/10430)
+* Record IsPackable on the MSBuildProject marker by @macsux in [#10432](https://github.com/openrewrite/rewrite/pull/10432)
+
+#### [rewrite 8.130.1](https://github.com/openrewrite/rewrite/releases/tag/v8.130.1)
+
+* JavaScript: support pnpm 11.27.1 in lock regeneration by @greg-at-moderne in [#10409](https://github.com/openrewrite/rewrite/pull/10409)
+* JavaScript: make `RegenerateLockFiles` refresh stale locks after override changes by @greg-at-moderne in [#10412](https://github.com/openrewrite/rewrite/pull/10412)
+* Gradle: upgrade version variables used by Spring dependency management entries by @myhau in [#10228](https://github.com/openrewrite/rewrite/pull/10228)
+* Groovy: type a use of a type variable as the type variable by @greg-at-moderne in [#10411](https://github.com/openrewrite/rewrite/pull/10411)
+* JavaScript: add runProgram and opt-in preservesBehavior to rewriteRun by @greg-at-moderne in [#10410](https://github.com/openrewrite/rewrite/pull/10410)
+
+#### [rewrite-jackson 1.70.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.70.0)
+
+* Map `JsonMappingException.Reference` to `JacksonException.Reference` by @ds-xdev in [#229](https://github.com/openrewrite/rewrite-jackson/pull/229)
+
+#### [rewrite-maven-plugin 6.89.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.89.0)
+
+* Exclude transitive dependencies from the typetable goal by @timtebeek in [#1240](https://github.com/openrewrite/rewrite-maven-plugin/pull/1240)
+
+#### [rewrite-polyglot 2.52.0](https://github.com/openrewrite/rewrite-polyglot/releases/tag/v2.52.0)
+
+* Walk into tracked directories on OmniParser's default skip list by @steve-aom-elliott in [#63](https://github.com/openrewrite/rewrite-polyglot/pull/63)
+
+#### [rewrite-prethink 1.45.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.45.0)
+
+* Mark `.moderne/context/` as `linguist-generated` in `.gitattributes` by @timtebeek in [#47](https://github.com/openrewrite/rewrite-prethink/pull/47)
+
+#### [rewrite-rewrite 0.74.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.74.0)
+
+* Refresh inline steps for deprecated OpenRewrite methods by @timtebeek in [#159](https://github.com/openrewrite/rewrite-rewrite/pull/159)
+* Mark generated recipes.csv as linguist-generated in .gitattributes by @timtebeek in [#160](https://github.com/openrewrite/rewrite-rewrite/pull/160)
+
+#### [rewrite-spring 6.80.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.80.0)
+
+* Migrate `HttpSecurity#requestMatcher(RequestMatcher)` and `requestMatchers().requestMatchers(..)` to `securityMatcher` by @ds-xdev in [#1352](https://github.com/openrewrite/rewrite-spring/pull/1352)
+
+#### [rewrite-static-analysis 2.84.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.84.0)
+
+* `DeclarationSiteTypeVariance` - widen arguments whose shared type variable another argument fixes by @timtebeek in [#1314](https://github.com/openrewrite/rewrite-static-analysis/pull/1314)
+
+#### [rewrite-third-party 0.88.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.88.0)
+
+* Refresh type tables for the generated inline recipes by @timtebeek in [#147](https://github.com/openrewrite/rewrite-third-party/pull/147)
+* Open the type table PR only alongside a recipe change by @timtebeek in [#148](https://github.com/openrewrite/rewrite-third-party/pull/148)
+* Pin quarkus-update-recipes to 1.16.1 as 1.16.3 is incompatible with rewrite-java-dependencies by @greg-at-moderne in [#149](https://github.com/openrewrite/rewrite-third-party/pull/149)
+
 ## [rewrite-recipe-bom 3.78.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.78.0)
 
 Released on December 9, 2026, with OpenRewrite 8.130.0.
