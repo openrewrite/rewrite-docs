@@ -8,6 +8,182 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.80.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.80.0)
+
+Released on December 11, 2026, with OpenRewrite 8.132.0.
+
+#### [rewrite 8.132.0](https://github.com/openrewrite/rewrite/releases/tag/v8.132.0)
+
+* JavaScript: support pnpm 11.28.0 in lock regeneration by @greg-at-moderne in [#10453](https://github.com/openrewrite/rewrite/pull/10453)
+* Regenerate the C# XML parser from main's grammar by @timtebeek in [#10423](https://github.com/openrewrite/rewrite/pull/10423)
+* Remove `ScopeService` and the per-language scope rules by @timtebeek in [#10334](https://github.com/openrewrite/rewrite/pull/10334)
+* C#: model preprocessor directives inside trivia as DirectiveComment by @macsux in [#10435](https://github.com/openrewrite/rewrite/pull/10435)
+* C#: keep a literal's value type when it is received over RPC by @macsux in [#10434](https://github.com/openrewrite/rewrite/pull/10434)
+* Render Gradle 9.4+ wrapper scripts the way the wrapper task does by @timtebeek in [#10455](https://github.com/openrewrite/rewrite/pull/10455)
+* Follow Java type and package references into JSPs, tag files and TLDs by @timtebeek in [#10456](https://github.com/openrewrite/rewrite/pull/10456)
+* C#: let recipes leave generated code alone by @macsux in [#10138](https://github.com/openrewrite/rewrite/pull/10138)
+* C#: AddUsing keeps new namespace usings ahead of alias and static directives by @macsux in [#10433](https://github.com/openrewrite/rewrite/pull/10433)
+* C#: give lines a recipe adds the line ending of the file by @macsux in [#10229](https://github.com/openrewrite/rewrite/pull/10229)
+* Treat frame, basefont, bgsound and keygen as HTML void elements by @timtebeek in [#10460](https://github.com/openrewrite/rewrite/pull/10460)
+* Parse poms whose parent relativePath is not a valid path on Windows by @steve-aom-elliott in [#10431](https://github.com/openrewrite/rewrite/pull/10431)
+
+#### [rewrite 8.131.1](https://github.com/openrewrite/rewrite/releases/tag/v8.131.1)
+
+* Read Gradle module metadata for POMs in file-based repositories by @timtebeek in [#10437](https://github.com/openrewrite/rewrite/pull/10437)
+* JavaScript: support pnpm 8.6.2 to 8.6.12 in lock regeneration by @greg-at-moderne in [#10438](https://github.com/openrewrite/rewrite/pull/10438)
+* JavaScript: support pnpm 8.6.0 to 8.6.1 in lock regeneration by @greg-at-moderne in [#10440](https://github.com/openrewrite/rewrite/pull/10440)
+* Recognise `property(..)` version references in Kotlin DSL dependency management by @ds-xdev in [#10439](https://github.com/openrewrite/rewrite/pull/10439)
+* Stop using the deprecated five-argument SpacesVisitor constructor by @timtebeek in [#10441](https://github.com/openrewrite/rewrite/pull/10441)
+* JavaScript: support pnpm 8.0.0 to 8.5.1 in lock regeneration by @greg-at-moderne in [#10443](https://github.com/openrewrite/rewrite/pull/10443)
+* JavaScript: support pnpm 11.28.0 workspace and up-to-date check changes in lock regeneration by @greg-at-moderne in [#10442](https://github.com/openrewrite/rewrite/pull/10442)
+* Name the declaring types in Gradle plugins and constraint matchers by @knutwannheden in [#10445](https://github.com/openrewrite/rewrite/pull/10445)
+* JavaScript: attribute constructor calls to the class's &lt;constructor> by @timtebeek in [#10444](https://github.com/openrewrite/rewrite/pull/10444)
+* Parse everyday HTML and JSP with XmlParser by @timtebeek in [#9792](https://github.com/openrewrite/rewrite/pull/9792)
+* Read HTML script and style content in a RAW_TEXT lexer mode by @timtebeek in [#10415](https://github.com/openrewrite/rewrite/pull/10415)
+* Read stray &lt; and & in HTML content in the grammar, as the HTML tokenizer does by @timtebeek in [#10428](https://github.com/openrewrite/rewrite/pull/10428)
+* Scala: map type aliases to a structured LST instead of source text by @greg-at-moderne in [#10451](https://github.com/openrewrite/rewrite/pull/10451)
+* JavaScript: support pnpm 11.28.0 config and runtime changes in lock regeneration by @greg-at-moderne in [#10450](https://github.com/openrewrite/rewrite/pull/10450)
+* Scala: fix mapping of wildcard types by @greg-at-moderne in [#10449](https://github.com/openrewrite/rewrite/pull/10449)
+
+#### [rewrite-all 1.70.0](https://github.com/openrewrite/rewrite-all/releases/tag/v1.70.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#56](https://github.com/openrewrite/rewrite-all/pull/56)
+
+#### [rewrite-apache 2.74.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.74.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#218](https://github.com/openrewrite/rewrite-apache/pull/218)
+
+#### [rewrite-cucumber-jvm 2.60.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.60.0)
+
+* Use `AnnotationService` instead of the deprecated `getAllAnnotations()` by @timtebeek in [#94](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/94)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#95](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/95)
+
+#### [rewrite-github-actions 3.73.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.73.0)
+
+* Update known action SHAs by @timtebeek in [#247](https://github.com/openrewrite/rewrite-github-actions/pull/247)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#248](https://github.com/openrewrite/rewrite-github-actions/pull/248)
+
+#### [rewrite-gitlab 0.65.0](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.65.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#68](https://github.com/openrewrite/rewrite-gitlab/pull/68)
+
+#### [rewrite-hibernate 2.67.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.67.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#130](https://github.com/openrewrite/rewrite-hibernate/pull/130)
+
+#### [rewrite-jackson 1.71.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.71.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#230](https://github.com/openrewrite/rewrite-jackson/pull/230)
+
+#### [rewrite-java-dependencies 1.104.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.104.0)
+
+* Restore the 5-arg `ModuleHasDependency` constructor for binary compat by @greg-at-moderne in [#251](https://github.com/openrewrite/rewrite-java-dependencies/pull/251)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#252](https://github.com/openrewrite/rewrite-java-dependencies/pull/252)
+
+#### [rewrite-jenkins 0.78.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.78.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#127](https://github.com/openrewrite/rewrite-jenkins/pull/127)
+
+#### [rewrite-joda 0.52.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.52.0)
+
+* Name each Joda property class that declares the migrated methods by @knutwannheden in [#36](https://github.com/openrewrite/rewrite-joda/pull/36)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#37](https://github.com/openrewrite/rewrite-joda/pull/37)
+
+#### [rewrite-liberty 1.68.0](https://github.com/openrewrite/rewrite-liberty/releases/tag/v1.68.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#51](https://github.com/openrewrite/rewrite-liberty/pull/51)
+
+#### [rewrite-logging-frameworks 3.74.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.74.0)
+
+* Find loggers declared in Kotlin companion objects without the Kotlin scope rules by @timtebeek in [#358](https://github.com/openrewrite/rewrite-logging-frameworks/pull/358)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#357](https://github.com/openrewrite/rewrite-logging-frameworks/pull/357)
+
+#### [rewrite-mainframe 3.43.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.43.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#299](https://github.com/moderneinc/rewrite-mainframe/pull/299)
+
+#### [rewrite-micrometer 0.71.0](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.71.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#52](https://github.com/openrewrite/rewrite-micrometer/pull/52)
+
+#### [rewrite-micronaut 2.79.0](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.79.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#174](https://github.com/openrewrite/rewrite-micronaut/pull/174)
+
+#### [rewrite-migrate-gradle 0.37.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.37.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#71](https://github.com/openrewrite/rewrite-migrate-gradle/pull/71)
+
+#### [rewrite-migrate-java 3.86.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.86.0)
+
+* Find and remove JVM options that are obsolete at the target Java version by @timtebeek in [#1514](https://github.com/openrewrite/rewrite-migrate-java/pull/1514)
+* Keep calls without arguments in Kotlin DSL scripts when removing obsolete JVM options by @timtebeek in [#1515](https://github.com/openrewrite/rewrite-migrate-java/pull/1515)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#1516](https://github.com/openrewrite/rewrite-migrate-java/pull/1516)
+* Add RSPEC-S6126 tag to UseTextBlocks by @Jammy-Louie in [#1517](https://github.com/openrewrite/rewrite-migrate-java/pull/1517)
+
+#### [rewrite-netty 0.53.0](https://github.com/openrewrite/rewrite-netty/releases/tag/v0.53.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#30](https://github.com/openrewrite/rewrite-netty/pull/30)
+
+#### [rewrite-okhttp 0.65.0](https://github.com/openrewrite/rewrite-okhttp/releases/tag/v0.65.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#38](https://github.com/openrewrite/rewrite-okhttp/pull/38)
+
+#### [rewrite-openapi 0.75.0](https://github.com/openrewrite/rewrite-openapi/releases/tag/v0.75.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#99](https://github.com/openrewrite/rewrite-openapi/pull/99)
+
+#### [rewrite-pmd 0.41.0](https://github.com/openrewrite/rewrite-pmd/releases/tag/v0.41.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#13](https://github.com/openrewrite/rewrite-pmd/pull/13)
+
+#### [rewrite-polyglot 2.53.0](https://github.com/openrewrite/rewrite-polyglot/releases/tag/v2.53.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#64](https://github.com/openrewrite/rewrite-polyglot/pull/64)
+
+#### [rewrite-prethink 1.46.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.46.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#48](https://github.com/openrewrite/rewrite-prethink/pull/48)
+
+#### [rewrite-quarkus 2.76.0](https://github.com/openrewrite/rewrite-quarkus/releases/tag/v2.76.0)
+
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#135](https://github.com/openrewrite/rewrite-quarkus/pull/135)
+
+#### [rewrite-rewrite 0.75.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.75.0)
+
+* Refresh stale examples in the phase-out-deprecations skill by @timtebeek in [#161](https://github.com/openrewrite/rewrite-rewrite/pull/161)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#162](https://github.com/openrewrite/rewrite-rewrite/pull/162)
+
+#### [rewrite-spring 6.81.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.81.0)
+
+* Rename `HealthIndicator#getHealth` before the actuator health package move by @knutwannheden in [#1355](https://github.com/openrewrite/rewrite-spring/pull/1355)
+* Use `AnnotationService` instead of the deprecated `getAllAnnotations()` by @timtebeek in [#1354](https://github.com/openrewrite/rewrite-spring/pull/1354)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#1356](https://github.com/openrewrite/rewrite-spring/pull/1356)
+
+#### [rewrite-spring-to-quarkus 0.53.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.53.0)
+
+* Use `AnnotationService` instead of the deprecated `getAllAnnotations()` by @timtebeek in [#118](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/118)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#119](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/119)
+
+#### [rewrite-static-analysis 2.85.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.85.0)
+
+* TypecastParenPad: construct SpacesVisitor from NamedStyles by @timtebeek in [#1316](https://github.com/openrewrite/rewrite-static-analysis/pull/1316)
+* Stop relying on `MethodMatcher` matching a supertype that lacks the method by @knutwannheden in [#1317](https://github.com/openrewrite/rewrite-static-analysis/pull/1317)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#1318](https://github.com/openrewrite/rewrite-static-analysis/pull/1318)
+
+#### [rewrite-testing-frameworks 3.89.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.89.0)
+
+* Map Hamcrest `equalToIgnoringWhiteSpace` to AssertJ `isEqualToNormalizingWhitespace` by @sullis in [#1384](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1384)
+* Use `recipeQualityValidation` instead of the deprecated `afterTypeValidationOptions` by @timtebeek in [#1385](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1385)
+* Use `AnnotationService` instead of the deprecated `getAllAnnotations()` by @timtebeek in [#1386](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1386)
+* Match `Collection.size()` instead of `Iterable.size()` in `hasSize` simplifications by @knutwannheden in [#1387](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1387)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#1388](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1388)
+
+#### [rewrite-third-party 0.89.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.89.0)
+
+* Flag AWS SDK v1 client builder getters by declaring type by @knutwannheden in [#150](https://github.com/openrewrite/rewrite-third-party/pull/150)
+* Regenerate Gradle wrapper scripts with Gradle 9.9.4 by @timtebeek in [#151](https://github.com/openrewrite/rewrite-third-party/pull/151)
+
 ## [rewrite-recipe-bom 3.79.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.79.0)
 
 Released on December 10, 2026, with OpenRewrite 8.131.0.
