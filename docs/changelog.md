@@ -8,6 +8,163 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.81.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.81.0)
+
+Released on December 14, 2026, with OpenRewrite 8.133.0.
+
+#### [rewrite 8.133.0](https://github.com/openrewrite/rewrite/releases/tag/v8.133.0)
+
+* Keep a compilation unit's types in use when only its markers change by @sambsnyd in [#10510](https://github.com/openrewrite/rewrite/pull/10510)
+* JavaScript: support pnpm 11.28.7 in lock regeneration by @greg-at-moderne in [#10512](https://github.com/openrewrite/rewrite/pull/10512)
+
+#### [rewrite 8.132.6](https://github.com/openrewrite/rewrite/releases/tag/v8.132.6)
+
+* Give Lombok's handlers the parser's javac classes in JavaUnrestrictedClassLoader by @sambsnyd in [#10496](https://github.com/openrewrite/rewrite/pull/10496)
+* Skip text beside child elements when printing plugin configuration by @timtebeek in [#10489](https://github.com/openrewrite/rewrite/pull/10489)
+* Drop a removed property from the re-resolved Maven model by @timtebeek in [#10491](https://github.com/openrewrite/rewrite/pull/10491)
+* Trace a module's inherited managed dependencies to its local parent's declarations by @timtebeek in [#10492](https://github.com/openrewrite/rewrite/pull/10492)
+* Python: own a call on an optional receiver as on its type by @timtebeek in [#10503](https://github.com/openrewrite/rewrite/pull/10503)
+* Keep a transitive dependency's declared scope and exclusions in its requested dependency by @timtebeek in [#10502](https://github.com/openrewrite/rewrite/pull/10502)
+* Python: require ty-types 1.4 by @knutwannheden in [#10504](https://github.com/openrewrite/rewrite/pull/10504)
+* Keep Maven resolution results and reactor state consistent across recipe edits by @jkschneider in [#10509](https://github.com/openrewrite/rewrite/pull/10509)
+
+#### [rewrite 8.132.5](https://github.com/openrewrite/rewrite/releases/tag/v8.132.5)
+
+* Change a relocated dependency where the pom declares it by @jkschneider in [#10494](https://github.com/openrewrite/rewrite/pull/10494)
+* Keep the repository and timestamped build of a snapshot dependency by @jkschneider in [#10495](https://github.com/openrewrite/rewrite/pull/10495)
+
+#### [rewrite 8.132.4](https://github.com/openrewrite/rewrite/releases/tag/v8.132.4)
+
+* Keep MavenParser's three-argument constructor by @jkschneider in [#10488](https://github.com/openrewrite/rewrite/pull/10488)
+* Remember a refused metadata request for the rest of the run by @jkschneider in [#10490](https://github.com/openrewrite/rewrite/pull/10490)
+* Keep a mirror's releases when a parent's snapshots repository maps to it by @jkschneider in [#10493](https://github.com/openrewrite/rewrite/pull/10493)
+* Find local parent poms the way Maven does by @shanman190 in [#10461](https://github.com/openrewrite/rewrite/pull/10461)
+
+#### [rewrite 8.132.3](https://github.com/openrewrite/rewrite/releases/tag/v8.132.3)
+
+* Report the status of a failed metadata request when RELEASE or LATEST cannot be resolved by @jkschneider in [#10486](https://github.com/openrewrite/rewrite/pull/10486)
+
+#### [rewrite 8.132.2](https://github.com/openrewrite/rewrite/releases/tag/v8.132.2)
+
+* Report a recipe module that fails to resolve as unresolved again by @jkschneider in [#10485](https://github.com/openrewrite/rewrite/pull/10485)
+
+#### [rewrite 8.132.1](https://github.com/openrewrite/rewrite/releases/tag/v8.132.1)
+
+* JavaScript: support pnpm 11.28.1 resolver changes in lock regeneration by @greg-at-moderne in [#10462](https://github.com/openrewrite/rewrite/pull/10462)
+* Mark fully qualified parameterized types once in `FindTypes` by @greg-at-moderne in [#10452](https://github.com/openrewrite/rewrite/pull/10452)
+* JavaScript: support pnpm 11.28.1–11.28.6 setting validation in lock regeneration by @greg-at-moderne in [#10464](https://github.com/openrewrite/rewrite/pull/10464)
+* Scala: keep whitespace of spliced trees and replaced statements in ScalaTemplate by @greg-at-moderne in [#10466](https://github.com/openrewrite/rewrite/pull/10466)
+* JavaScript: support pnpm 11.28.3–11.28.6 resolver changes in lock regeneration by @greg-at-moderne in [#10465](https://github.com/openrewrite/rewrite/pull/10465)
+* Keep sealed and non-sealed flags on copied class types by @knutwannheden in [#10470](https://github.com/openrewrite/rewrite/pull/10470)
+* JavaScript: support pnpm 11.28.6 in lock regeneration by @greg-at-moderne in [#10469](https://github.com/openrewrite/rewrite/pull/10469)
+* JavaScript: support pnpm 11.28.7 settings, registry and peer changes in lock regeneration by @greg-at-moderne in [#10471](https://github.com/openrewrite/rewrite/pull/10471)
+* Scala: map `()` to a unit J.Literal instead of S.TuplePattern by @greg-at-moderne in [#10467](https://github.com/openrewrite/rewrite/pull/10467)
+* Scala: preserve variance on higher-kinded wildcard type parameters by @greg-at-moderne in [#10468](https://github.com/openrewrite/rewrite/pull/10468)
+* Scala: add Scala-specific AutoFormat visitors by @greg-at-moderne in [#10472](https://github.com/openrewrite/rewrite/pull/10472)
+* JavaScript: support pnpm 11.28.7 preferred-version tiers, config-dependency reconciliation and directory checks in lock regeneration by @greg-at-moderne in [#10473](https://github.com/openrewrite/rewrite/pull/10473)
+* Scala: map bounds on higher-kinded type parameters by @greg-at-moderne in [#10476](https://github.com/openrewrite/rewrite/pull/10476)
+* Scala: make types in type-parameter bounds visible to recipes by @greg-at-moderne in [#10463](https://github.com/openrewrite/rewrite/pull/10463)
+* Python: remove unneeded `TypeValidation.none()` opt-outs from integration tests by @greg-at-moderne in [#10478](https://github.com/openrewrite/rewrite/pull/10478)
+* JavaScript: pick hoisted optional peers by pnpm 11.28.7's lockfile tiers in lock regeneration by @greg-at-moderne in [#10477](https://github.com/openrewrite/rewrite/pull/10477)
+* Scala: add `ScalaVersion` marker and `UsesScalaVersion` precondition by @greg-at-moderne in [#10480](https://github.com/openrewrite/rewrite/pull/10480)
+* Kotlin: look classpath roots up in a set when building the package part provider by @knutwannheden in [#10479](https://github.com/openrewrite/rewrite/pull/10479)
+* JavaScript: support pnpm 11.28.7 stale peer pins, injected workspace links and unshared-workspace patch checks in lock regeneration by @greg-at-moderne in [#10481](https://github.com/openrewrite/rewrite/pull/10481)
+* Python: resolve calls on partly-known receivers, never by their spelling by @timtebeek in [#10457](https://github.com/openrewrite/rewrite/pull/10457)
+* Support Kotlin 2.5.0 in rewrite-kotlin by @timtebeek in [#10448](https://github.com/openrewrite/rewrite/pull/10448)
+* JavaScript: support pnpm 11.28.7 local directory up-to-date rules and named-registry reuse in lock regeneration by @greg-at-moderne in [#10484](https://github.com/openrewrite/rewrite/pull/10484)
+* Maven dependency resolution on real Maven APIs by @jkschneider in [#8240](https://github.com/openrewrite/rewrite/pull/8240)
+* JavaScript: read JSDoc type information when type checking by @timtebeek in [#10483](https://github.com/openrewrite/rewrite/pull/10483)
+
+#### [rewrite-apache 2.75.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.75.0)
+
+* Migrate Commons HttpClient 3.x to HttpClient 4.5.x and on to 5.x by @krlittle in [#212](https://github.com/openrewrite/rewrite-apache/pull/212)
+* Give the parent POM in migrateTransitiveParent pom packaging by @knutwannheden in [#219](https://github.com/openrewrite/rewrite-apache/pull/219)
+* Read current Maven resolution models during recipe runs by @jkschneider in [#220](https://github.com/openrewrite/rewrite-apache/pull/220)
+
+#### [rewrite-cucumber-jvm 2.61.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.61.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#96](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/96)
+
+#### [rewrite-jackson 1.72.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.72.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#231](https://github.com/openrewrite/rewrite-jackson/pull/231)
+
+#### [rewrite-java-dependencies 1.105.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.105.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#253](https://github.com/openrewrite/rewrite-java-dependencies/pull/253)
+
+#### [rewrite-jenkins 0.79.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.79.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#128](https://github.com/openrewrite/rewrite-jenkins/pull/128)
+
+#### [rewrite-liberty 1.69.0](https://github.com/openrewrite/rewrite-liberty/releases/tag/v1.69.0)
+
+* Declare pom packaging on aggregator in AddOpenLibertyPluginTest by @knutwannheden in [#52](https://github.com/openrewrite/rewrite-liberty/pull/52)
+
+#### [rewrite-logging-frameworks 3.75.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.75.0)
+
+* Treat a relocated SLF4J binding as declared in the slf4j-fluent migration by @timtebeek in [#359](https://github.com/openrewrite/rewrite-logging-frameworks/pull/359)
+* Read current Maven resolution models during recipe runs by @jkschneider in [#360](https://github.com/openrewrite/rewrite-logging-frameworks/pull/360)
+
+#### [rewrite-maven-plugin 6.91.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.91.0)
+
+* Pass the running Maven's version to MavenParser by @jkschneider in [#1241](https://github.com/openrewrite/rewrite-maven-plugin/pull/1241)
+
+#### [rewrite-migrate-java 3.86.3](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.86.3)
+
+* Ship the proofs of NoGuavaStringsIsNullOrEmpty and ListFirstAndLast as laws with their evidence by @jkschneider in [#1523](https://github.com/openrewrite/rewrite-migrate-java/pull/1523)
+
+#### [rewrite-migrate-java 3.86.2](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.86.2)
+
+* Adapt test fixtures to Maven's POM validation and relocations by @timtebeek in [#1519](https://github.com/openrewrite/rewrite-migrate-java/pull/1519)
+* Read current Maven resolution models during recipe runs by @jkschneider in [#1521](https://github.com/openrewrite/rewrite-migrate-java/pull/1521)
+* Reissue the proof conclusions of `NoGuavaStringsIsNullOrEmpty` and `ListFirstAndLast` on forms edition 2 in the caller form by @jkschneider in [#1522](https://github.com/openrewrite/rewrite-migrate-java/pull/1522)
+
+#### [rewrite-migrate-java 3.86.1](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.86.1)
+
+* Add proof conclusions for `NoGuavaStringsIsNullOrEmpty` and `ListFirstAndLast` by @jkschneider in [#1518](https://github.com/openrewrite/rewrite-migrate-java/pull/1518)
+
+#### [rewrite-rewrite 0.76.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.76.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#163](https://github.com/openrewrite/rewrite-rewrite/pull/163)
+
+#### [rewrite-spring 6.82.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.82.0)
+
+* Stop holding every source set config path in each property recipe's accumulator by @sambsnyd in [#1357](https://github.com/openrewrite/rewrite-spring/pull/1357)
+* Read current Maven resolution models during recipe runs by @jkschneider in [#1360](https://github.com/openrewrite/rewrite-spring/pull/1360)
+* Rename request and security matchers in Kotlin instead of templating them by @sambsnyd in [#1361](https://github.com/openrewrite/rewrite-spring/pull/1361)
+* Migrate Kotlin `WebSecurityConfigurerAdapter` subclasses to compilable Kotlin by @mtthwcmpbll in [#1344](https://github.com/openrewrite/rewrite-spring/pull/1344)
+* Upgrade Java to 17 again after Kotlin 2.2 in the Spring Boot 4 upgrade by @sambsnyd in [#1359](https://github.com/openrewrite/rewrite-spring/pull/1359)
+
+#### [rewrite-spring-to-quarkus 0.54.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.54.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#120](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/120)
+
+#### [rewrite-static-analysis 2.85.3](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.85.3)
+
+* Ship EqualsAvoidsNull's proof as a law with its evidence: blueprint and unsigned in-toto statement by @jkschneider in [#1324](https://github.com/openrewrite/rewrite-static-analysis/pull/1324)
+
+#### [rewrite-static-analysis 2.85.2](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.85.2)
+
+* Reissue the proof conclusion of `EqualsAvoidsNull` on forms edition 2 in the caller form by @jkschneider in [#1323](https://github.com/openrewrite/rewrite-static-analysis/pull/1323)
+
+#### [rewrite-static-analysis 2.85.1](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.85.1)
+
+* Expect Scala's own indentation in mergeNestedIfsScala by @jkschneider in [#1320](https://github.com/openrewrite/rewrite-static-analysis/pull/1320)
+* Add proof conclusion for `EqualsAvoidsNull` by @jkschneider in [#1319](https://github.com/openrewrite/rewrite-static-analysis/pull/1319)
+
+#### [rewrite-testing-frameworks 3.90.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.90.0)
+
+* Adapt to Maven resolution on maven-resolver APIs by @timtebeek in [#1390](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1390)
+* Keep the `Assertions` qualifier when migrating a qualified `assertTrue(x instanceof Y)` by @timtebeek in [#1389](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1389)
+* Read current Maven resolution models during recipe runs by @jkschneider in [#1393](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1393)
+* Let composite recipes that upgrade to Java 17 run the JUnit 6 migration in the same run by @sambsnyd in [#1391](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1391)
+* Compile JUnitAssertEqualsToAssertThat's template with context only when it adds types by @sambsnyd in [#1394](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1394)
+
+#### [rewrite-third-party 0.90.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.90.0)
+
+* Read current Maven resolution models during recipe runs by @jkschneider in [#152](https://github.com/openrewrite/rewrite-third-party/pull/152)
+
 ## [rewrite-recipe-bom 3.80.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.80.0)
 
 Released on December 11, 2026, with OpenRewrite 8.132.0.
