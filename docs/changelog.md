@@ -8,6 +8,49 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.82.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.82.0)
+
+Released on December 15, 2026, with OpenRewrite 8.134.0.
+
+#### [rewrite 8.134.0](https://github.com/openrewrite/rewrite/releases/tag/v8.134.0)
+
+* JavaScript: key pnpm lock packages by the registry they resolve from by @greg-at-moderne in [#10513](https://github.com/openrewrite/rewrite/pull/10513)
+* Add TypeUtils.isFieldOf and findOverriddenMethods; keep method types in sync on rename by @sambsnyd in [#10511](https://github.com/openrewrite/rewrite/pull/10511)
+* Find overrides through type arguments bound over several levels by @sambsnyd in [#10514](https://github.com/openrewrite/rewrite/pull/10514)
+* JavaScript: follow pnpm 11.28.9–11.28.12 for local and workspace dependencies in lock regeneration by @greg-at-moderne in [#10515](https://github.com/openrewrite/rewrite/pull/10515)
+* Upgrade version variables read through fields, map entries and project by @ds-xdev in [#10475](https://github.com/openrewrite/rewrite/pull/10475)
+* JavaScript: port the pnpm 11.28.9–11.28.13 changes to runtimes, engines and settings in lock regeneration by @greg-at-moderne in [#10516](https://github.com/openrewrite/rewrite/pull/10516)
+* Keep the C# RPC client open until ConsoleOutputTest cancels the server by @martinfrancois in [#10506](https://github.com/openrewrite/rewrite/pull/10506)
+* Parse extensionless Kustomization files as YAML by @timtebeek in [#10520](https://github.com/openrewrite/rewrite/pull/10520)
+* JavaScript: port the pnpm 11.28.11–11.28.13 changes to optional and hoisted peers in lock regeneration by @greg-at-moderne in [#10517](https://github.com/openrewrite/rewrite/pull/10517)
+* Match constants statically imported through a subtype by @pdelagrave in [#10522](https://github.com/openrewrite/rewrite/pull/10522)
+
+#### [rewrite-jackson 1.73.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.73.0)
+
+* Migrate Kotlin registerKotlinModule() calls to Jackson 3 by @sambsnyd in [#232](https://github.com/openrewrite/rewrite-jackson/pull/232)
+
+#### [rewrite-migrate-java 3.87.1](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.87.1)
+
+* Refresh SDKMAN! Java candidates by @timtebeek in [#1529](https://github.com/openrewrite/rewrite-migrate-java/pull/1529)
+* Recognise Java images pulled through a registry mirror or proxy by @timtebeek in [#1525](https://github.com/openrewrite/rewrite-migrate-java/pull/1525)
+* Upgrade Java images from Microsoft, ECR Public, distroless and Red Hat UBI where published by @timtebeek in [#1528](https://github.com/openrewrite/rewrite-migrate-java/pull/1528)
+* Upgrade Java images in Compose files, Kustomize, ephemeral containers, Tekton and Argo by @timtebeek in [#1526](https://github.com/openrewrite/rewrite-migrate-java/pull/1526)
+* Upgrade Java images under any Helm values key and keep the digest key by @timtebeek in [#1524](https://github.com/openrewrite/rewrite-migrate-java/pull/1524)
+* Upgrade a JavaVersion constant Kotlin jvmTarget by @sambsnyd in [#1520](https://github.com/openrewrite/rewrite-migrate-java/pull/1520)
+* Ship the laws of NoGuavaStringsIsNullOrEmpty and ListFirstAndLast as statements without version numbers, with the witnesses' code by @jkschneider in [#1530](https://github.com/openrewrite/rewrite-migrate-java/pull/1530)
+
+#### [rewrite-spring 6.83.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.83.0)
+
+* Migrate to JUnit 6 when upgrading to Spring Boot 4 from below Java 17 by @sambsnyd in [#1358](https://github.com/openrewrite/rewrite-spring/pull/1358)
+
+#### [rewrite-static-analysis 2.86.1](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.86.1)
+
+* Ship EqualsAvoidsNull's law as one statement without version numbers, with the witnesses' code by @jkschneider in [#1325](https://github.com/openrewrite/rewrite-static-analysis/pull/1325)
+
+#### [rewrite-testing-frameworks 3.91.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.91.0)
+
+* Add missing Testcontainers 2.x class moves and migration tests by @sullis in [#1395](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1395)
+
 ## [rewrite-recipe-bom 3.81.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.81.0)
 
 Released on December 14, 2026, with OpenRewrite 8.133.0.
