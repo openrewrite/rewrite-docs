@@ -8,6 +8,52 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.83.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.83.0)
+
+Released on December 16, 2026, with OpenRewrite 8.135.0.
+
+#### [rewrite 8.135.0](https://github.com/openrewrite/rewrite/releases/tag/v8.135.0)
+
+* JavaScript: port the pnpm 11.29.0 changes to settings validation and YAML reading in lock regeneration by @greg-at-moderne in [#10527](https://github.com/openrewrite/rewrite/pull/10527)
+* Keep `ChangeType` from creating a loop of inheritance by @greg-at-moderne in [#10528](https://github.com/openrewrite/rewrite/pull/10528)
+* JavaScript: port the pnpm 11.29.0 changes to catalog peers, local children and overrides in lock regeneration by @greg-at-moderne in [#10529](https://github.com/openrewrite/rewrite/pull/10529)
+* JavaScript: port the pnpm 11.29.0 check of a lock's exotic subdependencies to lock regeneration by @greg-at-moderne in [#10531](https://github.com/openrewrite/rewrite/pull/10531)
+* Maven: fix `NullPointerException` on an exclusion without an artifactId by @greg-at-moderne in [#10530](https://github.com/openrewrite/rewrite/pull/10530)
+* Maven: match exclusions only by exact name or a bare `*` by @greg-at-moderne in [#10532](https://github.com/openrewrite/rewrite/pull/10532)
+* Add Gradle wrapper scripts for 9.10.0-milestone-1 and 9.10.0-milestone-2 by @timtebeek in [#10533](https://github.com/openrewrite/rewrite/pull/10533)
+* JavaScript: port the pnpm 11.29.0 check of a non-local package's local dependencies to lock regeneration by @greg-at-moderne in [#10534](https://github.com/openrewrite/rewrite/pull/10534)
+* Groovy: parse a call without parentheses as the argument of another call by @kmccarp in [#10535](https://github.com/openrewrite/rewrite/pull/10535)
+
+#### [rewrite 8.134.1](https://github.com/openrewrite/rewrite/releases/tag/v8.134.1)
+
+* JavaScript: port the pnpm 11.28.12 changes to peer pins, self-peers and cyclic peers in lock regeneration by @greg-at-moderne in [#10524](https://github.com/openrewrite/rewrite/pull/10524)
+* JavaScript: port the pnpm 11.28.12–11.28.13 changes to overrides, local paths and catalog peers in lock regeneration by @greg-at-moderne in [#10526](https://github.com/openrewrite/rewrite/pull/10526)
+* Maven: drop stale effective models after each pom edit by @greg-at-moderne in [#10525](https://github.com/openrewrite/rewrite/pull/10525)
+
+#### [rewrite-hibernate 2.70.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.70.0)
+
+* Parse EmptyInterceptorToInterface tests against Hibernate 5 types by @knutwannheden in [#131](https://github.com/openrewrite/rewrite-hibernate/pull/131)
+
+#### [rewrite-joda 0.55.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.55.0)
+
+* Allow existing DateTimeFormatterBuilder in NoJodaTime by @neil-mushell in [#38](https://github.com/openrewrite/rewrite-joda/pull/38)
+
+#### [rewrite-migrate-gradle 0.40.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.40.0)
+
+* Use Gradle-generated accessors in MigrateDependenciesToVersionCatalog by @bmuschko in [#73](https://github.com/openrewrite/rewrite-migrate-gradle/pull/73)
+
+#### [rewrite-rewrite 0.78.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.78.0)
+
+* Recipes that drop redundant withMethodType calls and adopt TypeUtils.isFieldDeclaredBy by @sambsnyd in [#164](https://github.com/openrewrite/rewrite-rewrite/pull/164)
+
+#### [rewrite-spring-to-quarkus 0.56.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.56.0)
+
+* Disable migrateGradleBuild for now by @greg-at-moderne in [#121](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/121)
+
+#### [rewrite-third-party 0.92.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.92.0)
+
+* Drop withMethodType calls that repeat the type withName already set by @sambsnyd in [#153](https://github.com/openrewrite/rewrite-third-party/pull/153)
+
 ## [rewrite-recipe-bom 3.82.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.82.0)
 
 Released on December 15, 2026, with OpenRewrite 8.134.0.
