@@ -8,6 +8,49 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.85.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.85.0)
+
+Released on December 18, 2026, with OpenRewrite 8.137.0.
+
+#### [rewrite 8.137.0](https://github.com/openrewrite/rewrite/releases/tag/v8.137.0)
+
+* Maven: remove passwords from repository URLs in messages and data tables by @timtebeek in [#10569](https://github.com/openrewrite/rewrite/pull/10569)
+* Split comma-separated option values for Set, Collection and array options by @jkschneider in [#10572](https://github.com/openrewrite/rewrite/pull/10572)
+
+#### [rewrite 8.136.1](https://github.com/openrewrite/rewrite/releases/tag/v8.136.1)
+
+* Maven: keep repository passwords out of error messages and `FindMavenSettings` by @greg-at-moderne in [#10568](https://github.com/openrewrite/rewrite/pull/10568)
+
+#### [rewrite-github-actions 3.78.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.78.0)
+
+* Update known action SHAs by @timtebeek in [#250](https://github.com/openrewrite/rewrite-github-actions/pull/250)
+* Look up actions missing from the known SHAs through the GitHub API again by @pdelagrave in [#251](https://github.com/openrewrite/rewrite-github-actions/pull/251)
+
+#### [rewrite-java-dependencies 1.109.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.109.0)
+
+* `DependencyList`: fix NPE on Maven modules without the requested scope by @greg-at-moderne in [#255](https://github.com/openrewrite/rewrite-java-dependencies/pull/255)
+
+#### [rewrite-joda 0.57.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.57.0)
+
+* Migrate mixed Joda-Time instant comparisons and method references by @neil-mushell in [#40](https://github.com/openrewrite/rewrite-joda/pull/40)
+
+#### [rewrite-migrate-java 3.91.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.91.0)
+
+* Retain null literals and null-only conditionals in StringFormatted by @jkschneider in [#1541](https://github.com/openrewrite/rewrite-migrate-java/pull/1541)
+* Respect package types in Guava equality qualifiers by @jkschneider in [#1539](https://github.com/openrewrite/rewrite-migrate-java/pull/1539)
+
+#### [rewrite-prethink 1.51.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.51.0)
+
+* Tell agents to search for existing code before writing new code by @sjungling in [#50](https://github.com/openrewrite/rewrite-prethink/pull/50)
+
+#### [rewrite-spring-to-quarkus 0.58.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.58.0)
+
+* Revert "Disable migrateGradleBuild for now (#121)" by @greg-at-moderne in [#122](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/122)
+
+#### [rewrite-static-analysis 2.90.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.90.0)
+
+* Restore String conversion rewrites involving final parameters by @jkschneider in [#1336](https://github.com/openrewrite/rewrite-static-analysis/pull/1336)
+
 ## [rewrite-recipe-bom 3.84.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.84.0)
 
 Released on December 17, 2026, with OpenRewrite 8.136.0.
