@@ -8,6 +8,148 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.86.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.86.0)
+
+Released on December 19, 2026, with OpenRewrite 8.138.0.
+
+#### [rewrite 8.138.0](https://github.com/openrewrite/rewrite/releases/tag/v8.138.0)
+
+* Keep a static import of a nested type still in use when removing its outer type by @pdelagrave in [#10571](https://github.com/openrewrite/rewrite/pull/10571)
+
+#### [rewrite 8.137.1](https://github.com/openrewrite/rewrite/releases/tag/v8.137.1)
+
+* Keep the margin of `///` doc comment lines when formatting by @timtebeek in [#10576](https://github.com/openrewrite/rewrite/pull/10576)
+* Look inside soft references and other JDK wrappers when checking accumulators by @timtebeek in [#10575](https://github.com/openrewrite/rewrite/pull/10575)
+* Maven: keep the nearest version when exact version ranges conflict by @timtebeek in [#10579](https://github.com/openrewrite/rewrite/pull/10579)
+* Check accumulators only of recipes from the module under test by @timtebeek in [#10580](https://github.com/openrewrite/rewrite/pull/10580)
+* Keep comments after a commented-out last property in `CommentOutProperty` by @timtebeek in [#10581](https://github.com/openrewrite/rewrite/pull/10581)
+* Comment out the parent keys that `CommentOutProperty` leaves empty by @timtebeek in [#10582](https://github.com/openrewrite/rewrite/pull/10582)
+* Put the `CommentOutProperty` comment where the commented-out entry was by @timtebeek in [#10583](https://github.com/openrewrite/rewrite/pull/10583)
+* Resolve `RELEASE` and `LATEST` on transitive Maven dependencies by @kwcarpenter in [#10585](https://github.com/openrewrite/rewrite/pull/10585)
+
+#### [rewrite-all 1.76.0](https://github.com/openrewrite/rewrite-all/releases/tag/v1.76.0)
+
+* Regenerate recipes.csv by @timtebeek in [#58](https://github.com/openrewrite/rewrite-all/pull/58)
+
+#### [rewrite-apache 2.80.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.80.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#224](https://github.com/openrewrite/rewrite-apache/pull/224)
+
+#### [rewrite-cucumber-jvm 2.66.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.66.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#97](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/97)
+
+#### [rewrite-gitlab 0.71.0](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.71.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#69](https://github.com/openrewrite/rewrite-gitlab/pull/69)
+
+#### [rewrite-hibernate 2.73.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.73.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#133](https://github.com/openrewrite/rewrite-hibernate/pull/133)
+
+#### [rewrite-jackson 1.77.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.77.0)
+
+* Keep `JavaTimeModule` mappers writing dates and durations as timestamps by @ds-xdev in [#233](https://github.com/openrewrite/rewrite-jackson/pull/233)
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#234](https://github.com/openrewrite/rewrite-jackson/pull/234)
+* Add `@JsonCreator` only in modules still on Jackson 2 by @ds-xdev in [#235](https://github.com/openrewrite/rewrite-jackson/pull/235)
+
+#### [rewrite-java-dependencies 1.110.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.110.0)
+
+* Regenerate recipes.csv by @timtebeek in [#256](https://github.com/openrewrite/rewrite-java-dependencies/pull/256)
+
+#### [rewrite-jenkins 0.84.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.84.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#129](https://github.com/openrewrite/rewrite-jenkins/pull/129)
+* Regenerate recipes.csv by @timtebeek in [#130](https://github.com/openrewrite/rewrite-jenkins/pull/130)
+
+#### [rewrite-joda 0.58.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.58.0)
+
+* Drop the soft-referenced tree cache from the `NoJodaTime` accumulator by @timtebeek in [#43](https://github.com/openrewrite/rewrite-joda/pull/43)
+
+#### [rewrite-liberty 1.74.0](https://github.com/openrewrite/rewrite-liberty/releases/tag/v1.74.0)
+
+* Regenerate recipes.csv by @timtebeek in [#53](https://github.com/openrewrite/rewrite-liberty/pull/53)
+
+#### [rewrite-logging-frameworks 3.80.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.80.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#362](https://github.com/openrewrite/rewrite-logging-frameworks/pull/362)
+
+#### [rewrite-mainframe 3.49.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.49.0)
+
+* Regenerate recipes.csv by @timtebeek in [#301](https://github.com/moderneinc/rewrite-mainframe/pull/301)
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#300](https://github.com/moderneinc/rewrite-mainframe/pull/300)
+
+#### [rewrite-micrometer 0.77.0](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.77.0)
+
+* Regenerate recipes.csv by @timtebeek in [#53](https://github.com/openrewrite/rewrite-micrometer/pull/53)
+
+#### [rewrite-micronaut 2.85.0](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.85.0)
+
+* Regenerate recipes.csv by @timtebeek in [#176](https://github.com/openrewrite/rewrite-micronaut/pull/176)
+
+#### [rewrite-migrate-gradle 0.43.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.43.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#77](https://github.com/openrewrite/rewrite-migrate-gradle/pull/77)
+* Regenerate recipes.csv by @timtebeek in [#78](https://github.com/openrewrite/rewrite-migrate-gradle/pull/78)
+
+#### [rewrite-migrate-java 3.92.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.92.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#1542](https://github.com/openrewrite/rewrite-migrate-java/pull/1542)
+* Regenerate recipes.csv by @timtebeek in [#1543](https://github.com/openrewrite/rewrite-migrate-java/pull/1543)
+
+#### [rewrite-okhttp 0.71.0](https://github.com/openrewrite/rewrite-okhttp/releases/tag/v0.71.0)
+
+* Regenerate recipes.csv by @timtebeek in [#39](https://github.com/openrewrite/rewrite-okhttp/pull/39)
+
+#### [rewrite-openapi 0.81.0](https://github.com/openrewrite/rewrite-openapi/releases/tag/v0.81.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#100](https://github.com/openrewrite/rewrite-openapi/pull/100)
+* Regenerate recipes.csv by @timtebeek in [#101](https://github.com/openrewrite/rewrite-openapi/pull/101)
+
+#### [rewrite-pmd 0.47.0](https://github.com/openrewrite/rewrite-pmd/releases/tag/v0.47.0)
+
+* Regenerate recipes.csv by @timtebeek in [#14](https://github.com/openrewrite/rewrite-pmd/pull/14)
+
+#### [rewrite-prethink 1.52.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.52.0)
+
+* CALM: describe the root project and give file routes distinct ids by @sjungling in [#51](https://github.com/openrewrite/rewrite-prethink/pull/51)
+* Name only context files that exist, and record the source commit by @sjungling in [#52](https://github.com/openrewrite/rewrite-prethink/pull/52)
+
+#### [rewrite-quarkus 2.82.0](https://github.com/openrewrite/rewrite-quarkus/releases/tag/v2.82.0)
+
+* Regenerate recipes.csv by @timtebeek in [#136](https://github.com/openrewrite/rewrite-quarkus/pull/136)
+
+#### [rewrite-rewrite 0.81.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.81.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#169](https://github.com/openrewrite/rewrite-rewrite/pull/169)
+* Regenerate recipes.csv by @timtebeek in [#170](https://github.com/openrewrite/rewrite-rewrite/pull/170)
+
+#### [rewrite-spring 6.87.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.87.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#1368](https://github.com/openrewrite/rewrite-spring/pull/1368)
+* Regenerate recipes.csv by @timtebeek in [#1370](https://github.com/openrewrite/rewrite-spring/pull/1370)
+* Add @AutoConfigureTestRestTemplate when a helper or base class uses TestRestTemplate by @ds-xdev in [#1369](https://github.com/openrewrite/rewrite-spring/pull/1369)
+* Update `CommentOutSpringPropertyKeyTest` for upstream comment placement fix by @timtebeek in [#1372](https://github.com/openrewrite/rewrite-spring/pull/1372)
+
+#### [rewrite-spring-to-quarkus 0.59.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.59.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#123](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/123)
+* Regenerate recipes.csv by @timtebeek in [#124](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/124)
+
+#### [rewrite-static-analysis 2.91.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.91.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#1337](https://github.com/openrewrite/rewrite-static-analysis/pull/1337)
+* Regenerate recipes.csv by @timtebeek in [#1338](https://github.com/openrewrite/rewrite-static-analysis/pull/1338)
+
+#### [rewrite-testing-frameworks 3.95.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.95.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#1399](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1399)
+* Regenerate recipes.csv by @timtebeek in [#1400](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1400)
+
+#### [rewrite-third-party 0.95.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.95.0)
+
+* Fold five or more imports from one package into a wildcard import by @timtebeek in [#157](https://github.com/openrewrite/rewrite-third-party/pull/157)
+
 ## [rewrite-recipe-bom 3.85.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.85.0)
 
 Released on December 18, 2026, with OpenRewrite 8.137.0.
