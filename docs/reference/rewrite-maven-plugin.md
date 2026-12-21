@@ -18,6 +18,7 @@ The OpenRewrite Maven plugin offers these goals:
 * `mvn rewrite:dryRunNoFork` - Generate warnings to the console for any recipe that would make changes and write them to a patch file in the `target/rewrite` folder of the top-level project, or of each module with `runPerSubmodule`. This variant does not fork the Maven life cycle and can be a more efficient choice when using Rewrite within a CI workflow when combined with other Maven goals.
 * `mvn rewrite:discover` - Generate a report of available recipes found on the classpath.
 * `mvn rewrite:typetable` - [Generate a type table](/authoring-recipes/multiple-versions#typetable-generation-for-maven-projects) to support multiple versions of a single library.
+* `mvn rewrite:testTypetable` - [Generate a type table](/authoring-recipes/multiple-versions#typetable-generation-for-maven-projects) in `src/test/resources`, for types that only your recipe tests need.
 
 :::info
 _`rewrite`_ name-spaced properties can be used for substituting plugin properties:
@@ -129,6 +130,8 @@ To find out what recipes a rewrite module provides, see its documentation and th
 ## The "TypeTable" goal
 
 Execute `mvn rewrite:typetable` to [generate a type table](/authoring-recipes/multiple-versions#typetable-generation-for-maven-projects) to support multiple versions of a single library.
+
+Execute `mvn rewrite:testTypetable` to write the type table to `src/test/resources` instead, when only your recipe tests need those types. That keeps the type table out of your recipe JAR.
 
 ## The "Run" goal
 

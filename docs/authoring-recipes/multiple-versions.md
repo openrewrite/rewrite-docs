@@ -60,6 +60,14 @@ That file is a [TypeTable](https://github.com/openrewrite/rewrite/blob/main/rewr
 
 The benefit of a TypeTable is that you don't need to pull down the entire JAR to be able to compile specific types. As this TypeTable is not a class, and it can't be re-hydrated into anything executable, it does not trigger security vulnerability scanners ([which was a concern with the previous recipeDependencies task](../reference/faq.md#why-do-artifact-scanners-detect-vulnerabilities-in-recipe-artifactsjars) – more on that below). Furthermore, it greatly reduces the size of your dependencies (by roughly 90%), which makes releases significantly smaller.
 
+If only your tests need the types, and not the recipe itself at runtime, declare them with `testParserClasspath` instead, and run the `createTestTypeTable` task. This writes the TypeTable to `src/test/resources/META-INF/rewrite`, which keeps it out of your recipe JAR:
+
+```groovy
+recipeDependencies {
+    testParserClasspath("org.mockito:mockito-core:2.16.0")
+}
+```
+
 ### `downloadRecipeDependencies` task
 
 Similar to the above `createTypeTable` task, there is also a `downloadRecipeDependencies` task available. This will download the corresponding JAR for _every_ dependency specified in `recipeDependencies` and put them in the `src/main/resources/META-INF/rewrite` directory. From there, you could use the `classpathFromResources` function.
@@ -79,8 +87,8 @@ For Maven projects, we've updated the [rewrite-maven-plugin](https://github.com/
 ```xml title="pom.xml"
 <profiles>
     <!--
-        When you want to generate a TypeTable for use in JavaParser for JavaTemplate, run the following command:
-        ./mvnw generate-resources -Ptypetable
+        When you want to generate TypeTables for use in JavaParser for JavaTemplate and in your tests, run the following command:
+        ./mvnw generate-test-resources -Ptypetable
     -->
     <profile>
         <id>typetable</id>
@@ -92,16 +100,28 @@ For Maven projects, we've updated the [rewrite-maven-plugin](https://github.com/
                     <version>{{VERSION_REWRITE_MAVEN_PLUGIN}}</version>
                     <executions>
                         <execution>
+                            <id>typetable</id>
                             <goals>
                                 <goal>typetable</goal>
                             </goals>
                             <phase>generate-resources</phase>
                             <configuration>
                                 <recipeArtifactCoordinates>
-                                    junit:junit:3.8.1,
                                     junit:junit:4.13.2,
-                                    org.mockito:mockito-core:2.16.0,
                                     org.mockito:mockito-core:3.12.4
+                                </recipeArtifactCoordinates>
+                            </configuration>
+                        </execution>
+                        <execution>
+                            <id>test-typetable</id>
+                            <goals>
+                                <goal>testTypetable</goal>
+                            </goals>
+                            <phase>generate-test-resources</phase>
+                            <configuration>
+                                <recipeArtifactCoordinates>
+                                    junit:junit:3.8.1,
+                                    org.mockito:mockito-core:2.16.0
                                 </recipeArtifactCoordinates>
                             </configuration>
                         </execution>
@@ -113,13 +133,18 @@ For Maven projects, we've updated the [rewrite-maven-plugin](https://github.com/
 </profiles>
 ```
 
-With this profile defined, you can generate a TypeTable by running:
+Each execution has its own `recipeArtifactCoordinates`:
+
+* The `typetable` goal writes a TypeTable to `src/main/resources/META-INF/rewrite`. It ships in your recipe JAR, so use it for types your recipe needs at runtime, such as in a `JavaTemplate`.
+* The `testTypetable` goal writes a TypeTable to `src/test/resources/META-INF/rewrite`. Use it for types that only your tests need, such as the older library versions in your "before" sources. This keeps them out of your recipe JAR.
+
+You can drop whichever execution you don't need. With this profile defined, you can generate both TypeTables by running:
 
 ```bash
-./mvnw generate-resources -Ptypetable
+./mvnw generate-test-resources -Ptypetable
 ```
 
-This will create a TypeTable in the `src/main/resources/META-INF/rewrite` directory, which you can then use in your tests with the `classpathFromResources` function, similar to how it's used in Gradle projects.
+Your tests can then load either TypeTable with the `classpathFromResources` function, similar to how it's used in Gradle projects.
 
 ## Manually copying JARs and using the `classpathFromResources` function
 
