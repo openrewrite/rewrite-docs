@@ -8,6 +8,115 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.88.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.88.0)
+
+Released on December 22, 2026, with OpenRewrite 8.140.0.
+
+#### [rewrite 8.140.0](https://github.com/openrewrite/rewrite/releases/tag/v8.140.0)
+
+* Replace a statically imported constant used in a local variable in `ReplaceConstant` by @tommyquak in [#10593](https://github.com/openrewrite/rewrite/pull/10593)
+* Add the new parameter before a varargs parameter in `AddMethodParameter` by @tommyquak in [#10592](https://github.com/openrewrite/rewrite/pull/10592)
+* Upgrade vitest to 4.1.12 to fix reported vulnerabilities in its dependencies by @timtebeek in [#10595](https://github.com/openrewrite/rewrite/pull/10595)
+* Move test dependencies off versions with reported vulnerabilities by @timtebeek in [#10596](https://github.com/openrewrite/rewrite/pull/10596)
+* C#: format files with conditional directives whichever branch the build compiles by @macsux in [#10556](https://github.com/openrewrite/rewrite/pull/10556)
+* C#: add regression tests for type attribution under null-conditional access by @macsux in [#10600](https://github.com/openrewrite/rewrite/pull/10600)
+* Fix race on cached maven-metadata.xml during concurrent range resolution by @timtebeek in [#10598](https://github.com/openrewrite/rewrite/pull/10598)
+
+#### [rewrite-apache 2.82.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.82.0)
+
+* Add DataStax to Apache Cassandra Java driver migration recipe by @sullis in [#225](https://github.com/openrewrite/rewrite-apache/pull/225)
+* Follow up on the Cassandra Java driver migration review by @timtebeek in [#227](https://github.com/openrewrite/rewrite-apache/pull/227)
+
+#### [rewrite-maven-plugin 6.98.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.98.0)
+
+* Compile against Maven 3.10.3, which brings Guava 33.8.0-jre by @timtebeek in [#1244](https://github.com/openrewrite/rewrite-maven-plugin/pull/1244)
+
+#### [rewrite-maven-plugin 6.97.1](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.97.1)
+
+* Add testTypetable goal to write TypeTables to test resources by @timtebeek in [#1243](https://github.com/openrewrite/rewrite-maven-plugin/pull/1243)
+
+#### [rewrite-micrometer 0.79.0](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.79.0)
+
+* Drop micrometer-core 1.12.x, flagged for CVE-2026-40984 and CVE-2026-40983 by @timtebeek in [#54](https://github.com/openrewrite/rewrite-micrometer/pull/54)
+
+#### [rewrite-migrate-gradle 0.45.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.45.0)
+
+* Keep version catalog aliases unique and preserve declared versions by @bmuschko in [#76](https://github.com/openrewrite/rewrite-migrate-gradle/pull/76)
+
+#### [rewrite-migrate-java 3.94.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.94.0)
+
+* Refresh SDKMAN! Java candidates by @timtebeek in [#1547](https://github.com/openrewrite/rewrite-migrate-java/pull/1547)
+
+#### [rewrite-third-party 0.97.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.97.0)
+
+* Raise commons-codec to 1.23.0 for CVE-2026-119078 by @timtebeek in [#160](https://github.com/openrewrite/rewrite-third-party/pull/160)
+
+## [rewrite-recipe-bom 3.87.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.87.0)
+
+Released on December 21, 2026, with OpenRewrite 8.139.0.
+
+#### [rewrite-apache 2.81.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.81.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#226](https://github.com/openrewrite/rewrite-apache/pull/226)
+
+#### [rewrite-java-dependencies 1.111.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.111.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#258](https://github.com/openrewrite/rewrite-java-dependencies/pull/258)
+
+#### [rewrite-joda 0.59.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.59.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#44](https://github.com/openrewrite/rewrite-joda/pull/44)
+
+#### [rewrite-logging-frameworks 3.81.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.81.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#363](https://github.com/openrewrite/rewrite-logging-frameworks/pull/363)
+
+#### [rewrite-mainframe 3.50.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.50.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#302](https://github.com/moderneinc/rewrite-mainframe/pull/302)
+
+#### [rewrite-maven-plugin 6.97.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.97.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1242](https://github.com/openrewrite/rewrite-maven-plugin/pull/1242)
+
+#### [rewrite-migrate-java 3.93.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.93.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1546](https://github.com/openrewrite/rewrite-migrate-java/pull/1546)
+
+#### [rewrite-prethink 1.53.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.53.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#54](https://github.com/openrewrite/rewrite-prethink/pull/54)
+
+#### [rewrite-rewrite 0.82.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.82.0)
+
+* Keep recipe best practices off test fixtures and Kotlin recipe DSL patterns by @timtebeek in [#171](https://github.com/openrewrite/rewrite-rewrite/pull/171)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#172](https://github.com/openrewrite/rewrite-rewrite/pull/172)
+* Find parameter counts taken from JavaType.Method parameter names by @timtebeek in [#174](https://github.com/openrewrite/rewrite-rewrite/pull/174)
+
+#### [rewrite-static-analysis 2.92.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.92.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1339](https://github.com/openrewrite/rewrite-static-analysis/pull/1339)
+* Keep casts that pick an overload when the LST has no parameter names for declared methods by @timtebeek in [#1340](https://github.com/openrewrite/rewrite-static-analysis/pull/1340)
+* Count constructor parameters by type in ExternalizableHasNoArgsConstructor by @timtebeek in [#1341](https://github.com/openrewrite/rewrite-static-analysis/pull/1341)
+
+#### [rewrite-templating 1.92.0](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.92.0)
+
+* Guard Refaster method invocation templates with shared MethodMatchers by @timtebeek in [#207](https://github.com/openrewrite/rewrite-templating/pull/207)
+* Check fixed arguments before matching Refaster method and constructor call templates by @timtebeek in [#208](https://github.com/openrewrite/rewrite-templating/pull/208)
+* Remove imports that replaced Refaster code no longer references by @timtebeek in [#210](https://github.com/openrewrite/rewrite-templating/pull/210)
+* Visit method references, array accesses, casts, instanceof, array creations and literals directly in Refaster recipes by @timtebeek in [#211](https://github.com/openrewrite/rewrite-templating/pull/211)
+* Check operators and operands before matching Refaster binary, unary and ternary templates by @timtebeek in [#212](https://github.com/openrewrite/rewrite-templating/pull/212)
+
+#### [rewrite-testing-frameworks 3.96.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.96.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1401](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1401)
+* Pick the assertThat form and its Assertions import in one if statement by @timtebeek in [#1402](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1402)
+* Find the assertSame overload by parameter types in UseAssertSame by @timtebeek in [#1404](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1404)
+
+#### [rewrite-third-party 0.96.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.96.0)
+
+* Add the parser classpath artifacts that shipped recipes ask for, and a skill to keep them in sync by @timtebeek in [#158](https://github.com/openrewrite/rewrite-third-party/pull/158)
+
 ## [rewrite-recipe-bom 3.86.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.86.0)
 
 Released on December 19, 2026, with OpenRewrite 8.138.0.
