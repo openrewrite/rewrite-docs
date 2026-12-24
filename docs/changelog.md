@@ -8,6 +8,139 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.89.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.89.0)
+
+Released on December 23, 2026, with OpenRewrite 8.141.0.
+
+#### [rewrite 8.141.0](https://github.com/openrewrite/rewrite/releases/tag/v8.141.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#10639](https://github.com/openrewrite/rewrite/pull/10639)
+* Maven: update the model after `ChangeDependencyClassifier` changes a dependency by @greg-at-moderne in [#10640](https://github.com/openrewrite/rewrite/pull/10640)
+* JavaScript: export path, manifest, syntax and quote helpers for recipe packages by @greg-at-moderne in [#10641](https://github.com/openrewrite/rewrite/pull/10641)
+* Maven: remove versions the BOM manages after `UpgradeDependencyVersion` upgrades it through a property by @timtebeek in [#10642](https://github.com/openrewrite/rewrite/pull/10642)
+
+#### [rewrite 8.140.1](https://github.com/openrewrite/rewrite/releases/tag/v8.140.1)
+
+* C#: pin MessagePack to 2.5.315 for GHSA-95v3-p2pg-pj49 by @knutwannheden in [#10609](https://github.com/openrewrite/rewrite/pull/10609)
+* Reduce redundant C# generic arity integration tests by @knutwannheden in [#10610](https://github.com/openrewrite/rewrite/pull/10610)
+* Keep flow sequences valid when `MergeYaml` inserts scalars by @timtebeek in [#10616](https://github.com/openrewrite/rewrite/pull/10616)
+* Add Gradle wrapper scripts for 9.10.0-20261222030626+0000 and 10.0.0-20261222015229+0000 by @timtebeek in [#10619](https://github.com/openrewrite/rewrite/pull/10619)
+* Parse WaveMaker's `.wmproject.properties` as XML by @timtebeek in [#10621](https://github.com/openrewrite/rewrite/pull/10621)
+* Keep the whitespace around entities in `Xml.Tag.getValue()` by @timtebeek in [#10622](https://github.com/openrewrite/rewrite/pull/10622)
+* Keep flow sequences valid when `MergeYaml` inserts mappings by @steve-aom-elliott in [#10620](https://github.com/openrewrite/rewrite/pull/10620)
+* Decode lone references and keep CDATA literal in `Xml.Tag.getValue()` by @steve-aom-elliott in [#10626](https://github.com/openrewrite/rewrite/pull/10626)
+* Keep entities escaped when recipes edit a tag value by @steve-aom-elliott in [#10627](https://github.com/openrewrite/rewrite/pull/10627)
+* CLI CVE gate by @jkschneider in [#10630](https://github.com/openrewrite/rewrite/pull/10630)
+* Maven dependency traits shaped like GradleDependency by @jkschneider in [#10539](https://github.com/openrewrite/rewrite/pull/10539)
+* Keep the top-level content of HTML and JSP pages in Document.roots by @timtebeek in [#10521](https://github.com/openrewrite/rewrite/pull/10521)
+* C#: match literal patterns against literals received over RPC by @macsux in [#10632](https://github.com/openrewrite/rewrite/pull/10632)
+* C#: match a pattern's absent list against an empty one by @macsux in [#10633](https://github.com/openrewrite/rewrite/pull/10633)
+* C#: type-attribute template results that contain a variadic capture by @macsux in [#10634](https://github.com/openrewrite/rewrite/pull/10634)
+* C#: drop a namespace alias when `ChangeType` moves its type to another namespace by @macsux in [#10635](https://github.com/openrewrite/rewrite/pull/10635)
+* Remove 13 unused private methods by @mod-agent-chat-pr-and-committer[bot] in [#10638](https://github.com/openrewrite/rewrite/pull/10638)
+
+#### [rewrite-all 1.79.0](https://github.com/openrewrite/rewrite-all/releases/tag/v1.79.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#59](https://github.com/openrewrite/rewrite-all/pull/59)
+
+#### [rewrite-apache 2.83.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.83.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#228](https://github.com/openrewrite/rewrite-apache/pull/228)
+
+#### [rewrite-cucumber-jvm 2.69.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.69.0)
+
+* Expect migration of `cucumber.options` values with whitespace around escaped characters by @greg-at-moderne in [#98](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/98)
+* Remove trailing whitespace by @greg-at-moderne in [#99](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/99)
+
+#### [rewrite-gitlab 0.74.0](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.74.0)
+
+* Add `FindStage` to find a stage by exact name by @timtebeek in [#70](https://github.com/openrewrite/rewrite-gitlab/pull/70)
+* Match GitLab CI files consistently with `IsGitLabCiFile` by @timtebeek in [#71](https://github.com/openrewrite/rewrite-gitlab/pull/71)
+* Run the template recipes in `defaults()` of their tests by @timtebeek in [#73](https://github.com/openrewrite/rewrite-gitlab/pull/73)
+
+#### [rewrite-hibernate 2.76.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.76.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#136](https://github.com/openrewrite/rewrite-hibernate/pull/136)
+
+#### [rewrite-jackson 1.80.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.80.0)
+
+* Close the gaps in the Jackson 1 (Codehaus) to Jackson 2 migration by @mtthwcmpbll in [#218](https://github.com/openrewrite/rewrite-jackson/pull/218)
+
+#### [rewrite-java-dependencies 1.113.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.113.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#259](https://github.com/openrewrite/rewrite-java-dependencies/pull/259)
+
+#### [rewrite-jenkins 0.87.0](https://github.com/openrewrite/rewrite-jenkins/releases/tag/v0.87.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#131](https://github.com/openrewrite/rewrite-jenkins/pull/131)
+
+#### [rewrite-joda 0.61.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.61.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#45](https://github.com/openrewrite/rewrite-joda/pull/45)
+
+#### [rewrite-mainframe 3.52.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.52.0)
+
+* Update Prethink context by @timtebeek in [#304](https://github.com/moderneinc/rewrite-mainframe/pull/304)
+
+#### [rewrite-micrometer 0.80.0](https://github.com/openrewrite/rewrite-micrometer/releases/tag/v0.80.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#55](https://github.com/openrewrite/rewrite-micrometer/pull/55)
+
+#### [rewrite-micronaut 2.88.0](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.88.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#177](https://github.com/openrewrite/rewrite-micronaut/pull/177)
+
+#### [rewrite-migrate-gradle 0.46.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.46.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#79](https://github.com/openrewrite/rewrite-migrate-gradle/pull/79)
+
+#### [rewrite-migrate-java 3.95.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.95.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#1548](https://github.com/openrewrite/rewrite-migrate-java/pull/1548)
+* Migrate JSTL dependencies and taglib URIs with Jakarta EE by @timtebeek in [#1549](https://github.com/openrewrite/rewrite-migrate-java/pull/1549)
+
+#### [rewrite-netty 0.62.0](https://github.com/openrewrite/rewrite-netty/releases/tag/v0.62.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#31](https://github.com/openrewrite/rewrite-netty/pull/31)
+
+#### [rewrite-okhttp 0.74.0](https://github.com/openrewrite/rewrite-okhttp/releases/tag/v0.74.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#40](https://github.com/openrewrite/rewrite-okhttp/pull/40)
+
+#### [rewrite-quarkus 2.85.0](https://github.com/openrewrite/rewrite-quarkus/releases/tag/v2.85.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#137](https://github.com/openrewrite/rewrite-quarkus/pull/137)
+
+#### [rewrite-rewrite 0.84.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.84.0)
+
+* Enable auto-merge on deprecation phase-out PRs by @timtebeek in [#176](https://github.com/openrewrite/rewrite-rewrite/pull/176)
+* Remove unused dependencies by @timtebeek in [#175](https://github.com/openrewrite/rewrite-rewrite/pull/175)
+* Roll out `InlineMethods` from `phase-out-deprecations` by @timtebeek in [#177](https://github.com/openrewrite/rewrite-rewrite/pull/177)
+
+#### [rewrite-spring 6.90.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.90.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#1385](https://github.com/openrewrite/rewrite-spring/pull/1385)
+
+#### [rewrite-spring-to-quarkus 0.62.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.62.0)
+
+* Expect Jackson 3 to come from the Quarkus extension instead of an explicit dependency by @timtebeek in [#125](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/125)
+
+#### [rewrite-static-analysis 2.94.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.94.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#1342](https://github.com/openrewrite/rewrite-static-analysis/pull/1342)
+
+#### [rewrite-templating 1.94.0](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.94.0)
+
+* Remove unused reflection helper by @mod-agent-chat-pr-and-committer[bot] in [#214](https://github.com/openrewrite/rewrite-templating/pull/214)
+
+#### [rewrite-testing-frameworks 3.98.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.98.0)
+
+* Remove trailing whitespace by @greg-at-moderne in [#1405](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1405)
+
+#### [rewrite-third-party 0.98.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.98.0)
+
+* Enable auto-merge on inline recipe refresh PRs by @timtebeek in [#161](https://github.com/openrewrite/rewrite-third-party/pull/161)
+
 ## [rewrite-recipe-bom 3.88.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.88.0)
 
 Released on December 22, 2026, with OpenRewrite 8.140.0.
