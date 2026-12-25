@@ -8,6 +8,100 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.90.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.90.0)
+
+Released on December 24, 2026, with OpenRewrite 8.142.0.
+
+#### [rewrite 8.142.0](https://github.com/openrewrite/rewrite/releases/tag/v8.142.0)
+
+* Read a Maven property's uses again after earlier recipes changed the pom by @jkschneider in [#10669](https://github.com/openrewrite/rewrite/pull/10669)
+* Remove resolution rule pins a BOM already covers in RemoveRedundantDependencyVersions by @jkschneider in [#10670](https://github.com/openrewrite/rewrite/pull/10670)
+* Use versions without backpatches in rewrite-maven tests by @jkschneider in [#10671](https://github.com/openrewrite/rewrite/pull/10671)
+* Raise a shared Maven property when an earlier recipe took the blocking dependency off it by @knutwannheden in [#10673](https://github.com/openrewrite/rewrite/pull/10673)
+* Match a Maven dependency after its parent stops managing its scope by @knutwannheden in [#10674](https://github.com/openrewrite/rewrite/pull/10674)
+* Resolve Gradle dependencies from repositories without TLS by @knutwannheden in [#10675](https://github.com/openrewrite/rewrite/pull/10675)
+
+#### [rewrite 8.141.2](https://github.com/openrewrite/rewrite/releases/tag/v8.141.2)
+
+* Re-resolve edited Gradle markers with Gradle's own resolver by @jkschneider in [#10637](https://github.com/openrewrite/rewrite/pull/10637)
+* JavaScript: share dependency declaration files across packages' type programs by @knutwannheden in [#10651](https://github.com/openrewrite/rewrite/pull/10651)
+* JavaScript: parse HTML in `XmlParser` the way Java does by @timtebeek in [#10646](https://github.com/openrewrite/rewrite/pull/10646)
+* Check re-resolved Gradle markers against real Gradle, and fix what it found by @jkschneider in [#10659](https://github.com/openrewrite/rewrite/pull/10659)
+* Skip Gradle constraints already satisfied by an earlier recipe by @bmuschko in [#10625](https://github.com/openrewrite/rewrite/pull/10625)
+* MavenProperty and MavenParent traits, and fix modules' models after a parent edit by @jkschneider in [#10662](https://github.com/openrewrite/rewrite/pull/10662)
+* Fix Gradle recipes failing on projects that depend on themselves by @shanman190 in [#10661](https://github.com/openrewrite/rewrite/pull/10661)
+* Update the GradleProject marker when dependencies are declared outside the build file by @jkschneider in [#10664](https://github.com/openrewrite/rewrite/pull/10664)
+* Leave a shared Maven version property alone when another dependency isn't published at the new version by @jkschneider in [#10666](https://github.com/openrewrite/rewrite/pull/10666)
+* Check versions that add text to a shared Gradle variable before upgrading it by @jkschneider in [#10665](https://github.com/openrewrite/rewrite/pull/10665)
+
+#### [rewrite 8.141.1](https://github.com/openrewrite/rewrite/releases/tag/v8.141.1)
+
+* C#: plan .NET project upgrades by their desired end state by @macsux in [#10645](https://github.com/openrewrite/rewrite/pull/10645)
+* JavaScript: regenerate npm locks as npm 11.21.3 and 12.2.3 by @steve-aom-elliott in [#10459](https://github.com/openrewrite/rewrite/pull/10459)
+* JavaScript: name another package's classes without their bodies in dependency type tables by @knutwannheden in [#10644](https://github.com/openrewrite/rewrite/pull/10644)
+* C#: test round trip of partial constructor and event declarations by @macsux in [#10652](https://github.com/openrewrite/rewrite/pull/10652)
+* Keep comments and blank lines between a YAML directive and the document start by @timtebeek in [#10650](https://github.com/openrewrite/rewrite/pull/10650)
+* C# upgrade plan: read dependencies as a restore does; mark conflicts once by @macsux in [#10649](https://github.com/openrewrite/rewrite/pull/10649)
+* C#: install packages.config packages where the project's HintPaths point by @macsux in [#10653](https://github.com/openrewrite/rewrite/pull/10653)
+* C#: test pattern matching on a tree after a real RPC round trip by @macsux in [#10654](https://github.com/openrewrite/rewrite/pull/10654)
+* Drop the select in `InlineMethodCalls` when the replacement is statically imported by @timtebeek in [#10657](https://github.com/openrewrite/rewrite/pull/10657)
+* Keep flow mappings valid when `MergeYaml` adds keys by @steve-aom-elliott in [#10647](https://github.com/openrewrite/rewrite/pull/10647)
+* JavaScript: drop the jsdiff dependency by @shanman190 in [#10658](https://github.com/openrewrite/rewrite/pull/10658)
+
+#### [rewrite-apache 2.84.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.84.0)
+
+* Rename the Cassandra driver BOM before the drivers it manages by @steve-aom-elliott in [#230](https://github.com/openrewrite/rewrite-apache/pull/230)
+* Keep characters escaped in migrated POM values by @steve-aom-elliott in [#229](https://github.com/openrewrite/rewrite-apache/pull/229)
+
+#### [rewrite-cucumber-jvm 2.70.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.70.0)
+
+* Drop outdated whitespace note from `optionsValue` javadoc by @steve-aom-elliott in [#100](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/100)
+
+#### [rewrite-jackson 1.81.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.81.0)
+
+* Rename the Jackson BOM before the dependencies it manages by @steve-aom-elliott in [#237](https://github.com/openrewrite/rewrite-jackson/pull/237)
+* Give `jackson-annotations` its own version when moving off Codehaus Jackson by @knutwannheden in [#238](https://github.com/openrewrite/rewrite-jackson/pull/238)
+
+#### [rewrite-mainframe 3.52.1](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.52.1)
+
+* Resolve JCL procedures and INCLUDE groups through the job's JCLLIB libraries by @shanman190 in [#303](https://github.com/moderneinc/rewrite-mainframe/pull/303)
+
+#### [rewrite-maven-plugin 6.100.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.100.0)
+
+* Support version ranges in the typetable goals by @timtebeek in [#1245](https://github.com/openrewrite/rewrite-maven-plugin/pull/1245)
+* Prefer releases over pre-releases in typetable version ranges by @timtebeek in [#1246](https://github.com/openrewrite/rewrite-maven-plugin/pull/1246)
+
+#### [rewrite-micronaut 2.89.0](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.89.0)
+
+* Declare the Micronaut platform in the test for a session dependency without a version by @timtebeek in [#178](https://github.com/openrewrite/rewrite-micronaut/pull/178)
+
+#### [rewrite-migrate-java 3.96.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.96.0)
+
+* Keep characters escaped when editing JVM arguments in POMs by @steve-aom-elliott in [#1551](https://github.com/openrewrite/rewrite-migrate-java/pull/1551)
+* Keep characters escaped in more recipes that edit POMs by @timtebeek in [#1552](https://github.com/openrewrite/rewrite-migrate-java/pull/1552)
+
+#### [rewrite-rewrite 0.85.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.85.0)
+
+* List every artifact a generated `InlineMethodCalls` step needs by @timtebeek in [#178](https://github.com/openrewrite/rewrite-rewrite/pull/178)
+* List artifacts of argument supertypes for `InlineMethodCalls` steps by @timtebeek in [#179](https://github.com/openrewrite/rewrite-rewrite/pull/179)
+* List artifacts of nested argument supertypes for `InlineMethodCalls` steps by @timtebeek in [#180](https://github.com/openrewrite/rewrite-rewrite/pull/180)
+* Leave out `InlineMethods` changes that break or only move to other deprecated API by @timtebeek in [#181](https://github.com/openrewrite/rewrite-rewrite/pull/181)
+* Test undeclared dependencies with an artifact that release trains don't build by @timtebeek in [#182](https://github.com/openrewrite/rewrite-rewrite/pull/182)
+
+#### [rewrite-spring 6.91.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.91.0)
+
+* Check the main type table in review-recipe-pr by @timtebeek in [#1386](https://github.com/openrewrite/rewrite-spring/pull/1386)
+* Move Springfox jars used by `NormalizeSpringfoxPathSelectorsRegexToAnt` to the main type table by @MBoegers in [#1387](https://github.com/openrewrite/rewrite-spring/pull/1387)
+* Expect a version on the renamed MySQL driver when Spring Boot does not manage it by @timtebeek in [#1388](https://github.com/openrewrite/rewrite-spring/pull/1388)
+
+#### [rewrite-spring-to-quarkus 0.63.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.63.0)
+
+* Keep characters escaped when renaming `java.version` references by @steve-aom-elliott in [#126](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/126)
+
+#### [rewrite-third-party 0.99.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.99.0)
+
+* Automatically format Java code by @mod-agent-chat-pr-and-committer[bot] in [#163](https://github.com/openrewrite/rewrite-third-party/pull/163)
+
 ## [rewrite-recipe-bom 3.89.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.89.0)
 
 Released on December 23, 2026, with OpenRewrite 8.141.0.
