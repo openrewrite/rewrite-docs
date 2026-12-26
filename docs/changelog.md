@@ -8,6 +8,155 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.92.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.92.0)
+
+Released on December 26, 2026, with OpenRewrite 8.144.0.
+
+#### [rewrite 8.144.0](https://github.com/openrewrite/rewrite/releases/tag/v8.144.0)
+
+* Only pick Maven Wrapper versions that have the chosen distribution by @timtebeek in [#10696](https://github.com/openrewrite/rewrite/pull/10696)
+* Keep resolved POMs out of the ChangeParentPom accumulator by @knutwannheden in [#10591](https://github.com/openrewrite/rewrite/pull/10591)
+* Append imported BOMs instead of sorting them by name by @knutwannheden in [#10697](https://github.com/openrewrite/rewrite/pull/10697)
+* Docker: read the image of a `FROM` with the defaults of its build arguments by @knutwannheden in [#10698](https://github.com/openrewrite/rewrite/pull/10698)
+* Docker: parse an `ARG` with an empty default by @knutwannheden in [#10699](https://github.com/openrewrite/rewrite/pull/10699)
+* Docker: leave an image whose default does not match alone in `ChangeFrom` by @knutwannheden in [#10700](https://github.com/openrewrite/rewrite/pull/10700)
+* Document that `AnnotationMatcher` does not consider default values by @timtebeek in [#10701](https://github.com/openrewrite/rewrite/pull/10701)
+* Docker: change the default of the `ARG` that gives an image in `ChangeFrom` by @knutwannheden in [#10702](https://github.com/openrewrite/rewrite/pull/10702)
+* Docker: keep the variable in `ChangeImageVisitor` when text is added after it by @knutwannheden in [#10703](https://github.com/openrewrite/rewrite/pull/10703)
+
+## [rewrite-recipe-bom 3.91.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.91.0)
+
+Released on December 25, 2026, with OpenRewrite 8.143.0.
+
+#### [rewrite 8.143.0](https://github.com/openrewrite/rewrite/releases/tag/v8.143.0)
+
+* Remove redundant versions pinned in subprojects and allprojects blocks by @jkschneider in [#10688](https://github.com/openrewrite/rewrite/pull/10688)
+* Keep characters escaped when `ChangeParentPom` retains properties by @steve-aom-elliott in [#10685](https://github.com/openrewrite/rewrite/pull/10685)
+* Line up sequence entries added by `MergeYaml` with their siblings by @steve-aom-elliott in [#10689](https://github.com/openrewrite/rewrite/pull/10689)
+* Keep block sequences valid when `MergeYaml` inserts a flow sequence by @steve-aom-elliott in [#10684](https://github.com/openrewrite/rewrite/pull/10684)
+* Download Gradle's artifacts to disk instead of holding them in memory by @jkschneider in [#10693](https://github.com/openrewrite/rewrite/pull/10693)
+* Gradle: add dependencies only at the top level, in the block's quotes by @knutwannheden in [#10694](https://github.com/openrewrite/rewrite/pull/10694)
+* Recognize the Maven Wrapper 3.4.0 jar in `UpdateMavenWrapperTest` by @timtebeek in [#10695](https://github.com/openrewrite/rewrite/pull/10695)
+
+#### [rewrite 8.142.2](https://github.com/openrewrite/rewrite/releases/tag/v8.142.2)
+
+* Resolve a published library's classpath with the bundled Gradle resolver by @jkschneider in [#10687](https://github.com/openrewrite/rewrite/pull/10687)
+* Consolidated `VersionSelector` for both Maven and Gradle that understands JFrog Curation by @jkschneider in [#10686](https://github.com/openrewrite/rewrite/pull/10686)
+
+#### [rewrite 8.142.1](https://github.com/openrewrite/rewrite/releases/tag/v8.142.1)
+
+* Use a wildcard for type variables in `MethodMatcher.methodPattern` by @timtebeek in [#10677](https://github.com/openrewrite/rewrite/pull/10677)
+* Tolerate spacing and missing parameter names in `InlineMethodCalls` by @timtebeek in [#10676](https://github.com/openrewrite/rewrite/pull/10676)
+* Check every annotation argument in single-value `AnnotationMatcher` patterns by @timtebeek in [#10678](https://github.com/openrewrite/rewrite/pull/10678)
+* Skip `InlineMethodCalls` replacements that refer to renamed parameters by @timtebeek in [#10679](https://github.com/openrewrite/rewrite/pull/10679)
+* Parse poms that leave out their parent's coordinates by @jkschneider in [#10680](https://github.com/openrewrite/rewrite/pull/10680)
+* Use parent inference when relativePath is missing by @jkschneider in [#10672](https://github.com/openrewrite/rewrite/pull/10672)
+* Use the POM cache again when resolving Gradle markers, and don't lock across repositories by @jkschneider in [#10681](https://github.com/openrewrite/rewrite/pull/10681)
+* JavaScript: add onlyIfDeclaring to UpgradeDependencyVersions by @bmuschko in [#10663](https://github.com/openrewrite/rewrite/pull/10663)
+* Bundle the Gradle resolver classes that only Windows loads by @steve-aom-elliott in [#10660](https://github.com/openrewrite/rewrite/pull/10660)
+* Show a Gradle project's published coordinate in dependency reports by @jkschneider in [#10683](https://github.com/openrewrite/rewrite/pull/10683)
+
+#### [rewrite-apache 2.85.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.85.0)
+
+* Replace deprecated Commons Lang, Pool and Codec methods by @timtebeek in [#232](https://github.com/openrewrite/rewrite-apache/pull/232)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#231](https://github.com/openrewrite/rewrite-apache/pull/231)
+* Only replace `borrowObject(long)` as of Commons Pool 2.13 by @timtebeek in [#234](https://github.com/openrewrite/rewrite-apache/pull/234)
+* Use Markdown documentation comments in recipe tests by @timtebeek in [#235](https://github.com/openrewrite/rewrite-apache/pull/235)
+* Expect added Gradle dependencies in the block's own quotes by @timtebeek in [#236](https://github.com/openrewrite/rewrite-apache/pull/236)
+
+#### [rewrite-github-actions 3.84.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.84.0)
+
+* Update known action SHAs by @timtebeek in [#254](https://github.com/openrewrite/rewrite-github-actions/pull/254)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#253](https://github.com/openrewrite/rewrite-github-actions/pull/253)
+
+#### [rewrite-gitlab 0.76.0](https://github.com/openrewrite/rewrite-gitlab/releases/tag/v0.76.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#75](https://github.com/openrewrite/rewrite-gitlab/pull/75)
+
+#### [rewrite-jackson 1.82.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.82.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#239](https://github.com/openrewrite/rewrite-jackson/pull/239)
+* Expect added Gradle dependencies in the block's own quotes by @timtebeek in [#240](https://github.com/openrewrite/rewrite-jackson/pull/240)
+
+#### [rewrite-java-dependencies 1.115.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.115.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#262](https://github.com/openrewrite/rewrite-java-dependencies/pull/262)
+
+#### [rewrite-joda 0.63.0](https://github.com/openrewrite/rewrite-joda/releases/tag/v0.63.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#46](https://github.com/openrewrite/rewrite-joda/pull/46)
+
+#### [rewrite-logging-frameworks 3.85.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.85.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#365](https://github.com/openrewrite/rewrite-logging-frameworks/pull/365)
+
+#### [rewrite-mainframe 3.54.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.54.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#306](https://github.com/moderneinc/rewrite-mainframe/pull/306)
+
+#### [rewrite-maven-plugin 6.101.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.101.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1248](https://github.com/openrewrite/rewrite-maven-plugin/pull/1248)
+
+#### [rewrite-micronaut 2.90.0](https://github.com/openrewrite/rewrite-micronaut/releases/tag/v2.90.0)
+
+* Keep the Gradle marker's Micronaut platform in step with `micronautVersion` by @knutwannheden in [#180](https://github.com/openrewrite/rewrite-micronaut/pull/180)
+* Use rewrite's shared VersionSelector by @jkschneider in [#182](https://github.com/openrewrite/rewrite-micronaut/pull/182)
+* Expect added Gradle dependencies in the block's own quotes by @timtebeek in [#183](https://github.com/openrewrite/rewrite-micronaut/pull/183)
+
+#### [rewrite-migrate-gradle 0.48.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.48.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#80](https://github.com/openrewrite/rewrite-migrate-gradle/pull/80)
+* Use rewrite's shared VersionSelector by @jkschneider in [#82](https://github.com/openrewrite/rewrite-migrate-gradle/pull/82)
+
+#### [rewrite-migrate-java 3.97.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.97.0)
+
+* Do not use `var` when a diamond argument can't take the declared type arguments by @timtebeek in [#1555](https://github.com/openrewrite/rewrite-migrate-java/pull/1555)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1554](https://github.com/openrewrite/rewrite-migrate-java/pull/1554)
+* Convert `package.html` to `package-info.java` by @timtebeek in [#1553](https://github.com/openrewrite/rewrite-migrate-java/pull/1553)
+* Expect added Gradle dependencies in the block's own quotes by @timtebeek in [#1556](https://github.com/openrewrite/rewrite-migrate-java/pull/1556)
+
+#### [rewrite-prethink 1.57.0](https://github.com/openrewrite/rewrite-prethink/releases/tag/v1.57.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#56](https://github.com/openrewrite/rewrite-prethink/pull/56)
+
+#### [rewrite-rewrite 0.86.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.86.0)
+
+* Leave out ambiguous `InlineMethodCalls` steps and strip blank lines from replacements by @timtebeek in [#183](https://github.com/openrewrite/rewrite-rewrite/pull/183)
+* Only call `doesNotExist()` where a `RewriteTest` instance is available by @timtebeek in [#185](https://github.com/openrewrite/rewrite-rewrite/pull/185)
+* Keep a shared test spec in place when nested tests would inherit more than its recipe by @timtebeek in [#184](https://github.com/openrewrite/rewrite-rewrite/pull/184)
+
+#### [rewrite-spring 6.92.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.92.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1389](https://github.com/openrewrite/rewrite-spring/pull/1389)
+* Match plain `@Autowired` in `NoAutowiredOnConstructor`, and expect added Gradle dependencies in the block's own quotes by @timtebeek in [#1390](https://github.com/openrewrite/rewrite-spring/pull/1390)
+
+#### [rewrite-spring-to-quarkus 0.64.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.64.0)
+
+* Expect added Gradle dependencies in the block's own quotes by @timtebeek in [#128](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/128)
+
+#### [rewrite-static-analysis 2.96.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.96.0)
+
+* Skip C# sources in `RemoveUnusedLocalVariables` and `AnnotateNullableMethods` by @timtebeek in [#1343](https://github.com/openrewrite/rewrite-static-analysis/pull/1343)
+* Keep private fields of classes that suppress unused warnings by @timtebeek in [#1344](https://github.com/openrewrite/rewrite-static-analysis/pull/1344)
+* Keep casts on calls whose declared method is missing by @timtebeek in [#1346](https://github.com/openrewrite/rewrite-static-analysis/pull/1346)
+* Group no-change tests in a nested `NoChange` class by @timtebeek in [#1347](https://github.com/openrewrite/rewrite-static-analysis/pull/1347)
+* Preserve Object equals dispatch in EqualsAvoidsNull by @jkschneider in [#1326](https://github.com/openrewrite/rewrite-static-analysis/pull/1326)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1345](https://github.com/openrewrite/rewrite-static-analysis/pull/1345)
+
+#### [rewrite-templating 1.96.0](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.96.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#216](https://github.com/openrewrite/rewrite-templating/pull/216)
+
+#### [rewrite-testing-frameworks 3.100.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.100.0)
+
+* Only use `hasToString` when the expected value is a `String` by @timtebeek in [#1406](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1406)
+* Apply OpenRewrite recipe best practices by @timtebeek in [#1407](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1407)
+
+#### [rewrite-third-party 0.100.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.100.0)
+
+* Apply OpenRewrite recipe best practices by @timtebeek in [#164](https://github.com/openrewrite/rewrite-third-party/pull/164)
+
 ## [rewrite-recipe-bom 3.90.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.90.0)
 
 Released on December 24, 2026, with OpenRewrite 8.142.0.
