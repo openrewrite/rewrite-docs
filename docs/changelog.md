@@ -8,6 +8,16 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.93.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.93.0)
+
+Released on December 27, 2026, with OpenRewrite 8.145.0.
+
+#### [rewrite 8.145.0](https://github.com/openrewrite/rewrite/releases/tag/v8.145.0)
+
+* Look up HTTP response headers in any case by @knutwannheden in [#10708](https://github.com/openrewrite/rewrite/pull/10708)
+* Add `AddBomImport` for Spring dependency management in Gradle by @knutwannheden in [#10710](https://github.com/openrewrite/rewrite/pull/10710)
+* Keep the trailing zero of an unquoted version in a declarative recipe by @knutwannheden in [#10709](https://github.com/openrewrite/rewrite/pull/10709)
+
 ## [rewrite-recipe-bom 3.92.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.92.0)
 
 Released on December 26, 2026, with OpenRewrite 8.144.0.
