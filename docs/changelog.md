@@ -8,6 +8,85 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.94.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.94.0)
+
+Released on December 28, 2026, with OpenRewrite 8.146.0.
+
+#### [rewrite 8.146.0](https://github.com/openrewrite/rewrite/releases/tag/v8.146.0)
+
+* Describe dependency insight matches as a tree of what brings them in by @jkschneider in [#10712](https://github.com/openrewrite/rewrite/pull/10712)
+* Name the configuration in the search result of Gradle `ModuleHasDependency` by @jkschneider in [#10713](https://github.com/openrewrite/rewrite/pull/10713)
+* Describe Docker, Android and JavaScript findings in plain sentences by @jkschneider in [#10715](https://github.com/openrewrite/rewrite/pull/10715)
+* Resolve Maven dependencies without writing temporary files by @jkschneider in [#10717](https://github.com/openrewrite/rewrite/pull/10717)
+* Report Docker images that are about to reach end of life by @jkschneider in [#10716](https://github.com/openrewrite/rewrite/pull/10716)
+* Plan dependency upgrades across recipes by @jkschneider in [#10714](https://github.com/openrewrite/rewrite/pull/10714)
+
+#### [rewrite-apache 2.88.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.88.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#238](https://github.com/openrewrite/rewrite-apache/pull/238)
+
+#### [rewrite-cucumber-jvm 2.74.0](https://github.com/openrewrite/rewrite-cucumber-jvm/releases/tag/v2.74.0)
+
+* Expect dependency insight coordinates in backticks by @jkschneider in [#102](https://github.com/openrewrite/rewrite-cucumber-jvm/pull/102)
+
+#### [rewrite-github-actions 3.87.0](https://github.com/openrewrite/rewrite-github-actions/releases/tag/v3.87.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#255](https://github.com/openrewrite/rewrite-github-actions/pull/255)
+* Don't mark workflows that have nothing wrong with them by @jkschneider in [#256](https://github.com/openrewrite/rewrite-github-actions/pull/256)
+* Fix what six workflow checks match by @jkschneider in [#257](https://github.com/openrewrite/rewrite-github-actions/pull/257)
+
+#### [rewrite-jackson 1.85.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.85.0)
+
+* Describe what is left to migrate in plain sentences by @jkschneider in [#242](https://github.com/openrewrite/rewrite-jackson/pull/242)
+* Correct the advice on `DomElementJsonDeserializer` and mapper features by @jkschneider in [#243](https://github.com/openrewrite/rewrite-jackson/pull/243)
+
+#### [rewrite-java-dependencies 1.118.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.118.0)
+
+* Expect dependency insight to describe matches as a tree by @jkschneider in [#264](https://github.com/openrewrite/rewrite-java-dependencies/pull/264)
+* Write the search-result descriptions as plain sentences by @jkschneider in [#266](https://github.com/openrewrite/rewrite-java-dependencies/pull/266)
+* Expect a Maven Central mirror ahead of the plugin portal in `gradleNoDefaultRepos` by @timtebeek in [#267](https://github.com/openrewrite/rewrite-java-dependencies/pull/267)
+
+#### [rewrite-mainframe 3.57.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.57.0)
+
+* Automatically format Java code by @mod-agent-chat-pr-and-committer[bot] in [#305](https://github.com/moderneinc/rewrite-mainframe/pull/305)
+
+#### [rewrite-migrate-gradle 0.51.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.51.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#85](https://github.com/openrewrite/rewrite-migrate-gradle/pull/85)
+
+#### [rewrite-migrate-java 3.100.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.100.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#1560](https://github.com/openrewrite/rewrite-migrate-java/pull/1560)
+
+#### [rewrite-rewrite 0.89.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.89.0)
+
+* Describe recipe findings in plain sentences by @jkschneider in [#187](https://github.com/openrewrite/rewrite-rewrite/pull/187)
+* Only advise against recipe quality checks that a test turns off by @jkschneider in [#188](https://github.com/openrewrite/rewrite-rewrite/pull/188)
+
+#### [rewrite-spring 6.95.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.95.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#1393](https://github.com/openrewrite/rewrite-spring/pull/1393)
+* Resolve `@ConfigurationProperties` prefixes from constants of other classes by @jkschneider in [#1394](https://github.com/openrewrite/rewrite-spring/pull/1394)
+
+#### [rewrite-spring-to-quarkus 0.67.0](https://github.com/openrewrite/rewrite-spring-to-quarkus/releases/tag/v0.67.0)
+
+* Describe what is left to migrate in plain sentences by @jkschneider in [#129](https://github.com/openrewrite/rewrite-spring-to-quarkus/pull/129)
+
+#### [rewrite-static-analysis 2.99.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.99.0)
+
+* Describe static analysis findings in plain sentences by @jkschneider in [#1350](https://github.com/openrewrite/rewrite-static-analysis/pull/1350)
+* Only mark `equals` calls that can't be true in `SillyEqualsCheck` by @jkschneider in [#1351](https://github.com/openrewrite/rewrite-static-analysis/pull/1351)
+
+#### [rewrite-testing-frameworks 3.103.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.103.0)
+
+* Write the search-result descriptions as plain sentences by @jkschneider in [#1410](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1410)
+* Migrate more JUnit 3 classes and correct the Truth `assert_()` description by @jkschneider in [#1411](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1411)
+
+#### [rewrite-third-party 0.103.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.103.0)
+
+* Describe what is left of AWS SDK v1 in plain sentences by @jkschneider in [#166](https://github.com/openrewrite/rewrite-third-party/pull/166)
+* Only mark AWS client calls that have an overload with a request object by @jkschneider in [#167](https://github.com/openrewrite/rewrite-third-party/pull/167)
+
 ## [rewrite-recipe-bom 3.93.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.93.0)
 
 Released on December 27, 2026, with OpenRewrite 8.145.0.
