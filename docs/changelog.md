@@ -8,6 +8,68 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.95.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.95.0)
+
+Released on December 29, 2026, with OpenRewrite 8.147.0.
+
+#### [rewrite 8.147.0](https://github.com/openrewrite/rewrite/releases/tag/v8.147.0)
+
+* Read the submodules of a parallel Gradle 9 build in tests by @jkschneider in [#10732](https://github.com/openrewrite/rewrite/pull/10732)
+* Remove the OWASP dependency-check plugin by @timtebeek in [#10730](https://github.com/openrewrite/rewrite/pull/10730)
+* Upgrade semver and the sample npm recipe install to fix reported vulnerabilities by @timtebeek in [#10727](https://github.com/openrewrite/rewrite/pull/10727)
+* Parse JSP and HTML with unclosed elements, and JSP inside start tags by @jkschneider in [#10734](https://github.com/openrewrite/rewrite/pull/10734)
+* Deprecate `getDirectResolvedShallow`, which does the same as `getDirectResolved` by @jkschneider in [#10736](https://github.com/openrewrite/rewrite/pull/10736)
+
+#### [rewrite 8.146.1](https://github.com/openrewrite/rewrite/releases/tag/v8.146.1)
+
+* Fix parsing Java 8/11, Protobuf and HTML on machines with a Turkish locale by @fatihuzuntas in [#10668](https://github.com/openrewrite/rewrite/pull/10668)
+* Keep the JSP directives of older LSTs when an edited page is saved by @timtebeek in [#10718](https://github.com/openrewrite/rewrite/pull/10718)
+* Harden GradleBestPractices recipes by @timtebeek in [#10692](https://github.com/openrewrite/rewrite/pull/10692)
+* Visit each Gradle configuration once when looking up what extends it by @jkschneider in [#10720](https://github.com/openrewrite/rewrite/pull/10720)
+* Match Gradle dependencies in a JVM test suite by the suite's configuration by @timtebeek in [#10719](https://github.com/openrewrite/rewrite/pull/10719)
+* Fix repeated metadata requests and a crash in the bundled Gradle resolver by @jkschneider in [#10725](https://github.com/openrewrite/rewrite/pull/10725)
+* Move the Maven `DependencyPlan` to the internal package by @jkschneider in [#10726](https://github.com/openrewrite/rewrite/pull/10726)
+* Load the Gradle `DependencyPlan` from the parent class loader by @jkschneider in [#10723](https://github.com/openrewrite/rewrite/pull/10723)
+
+#### [rewrite-hibernate 2.82.0](https://github.com/openrewrite/rewrite-hibernate/releases/tag/v2.82.0)
+
+* Fix gaps in the migration from Hibernate 4 to 5.6 by @jkschneider in [#138](https://github.com/openrewrite/rewrite-hibernate/pull/138)
+
+#### [rewrite-jackson 1.86.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.86.0)
+
+* Remove imports of `JavaTimeModule` and other built-in modules that only Javadoc uses by @jkschneider in [#244](https://github.com/openrewrite/rewrite-jackson/pull/244)
+* Look through the classpath only for files that use Jackson 1's JAX-RS or JAXB types by @jkschneider in [#245](https://github.com/openrewrite/rewrite-jackson/pull/245)
+
+#### [rewrite-java-dependencies 1.119.0](https://github.com/openrewrite/rewrite-java-dependencies/releases/tag/v1.119.0)
+
+* Keep dependencies that their provider does not fully replace in `RemoveRedundantDependencies` by @timtebeek in [#268](https://github.com/openrewrite/rewrite-java-dependencies/pull/268)
+* Leave the `buildscript` classpath alone in `RemoveRedundantDependencies` by @timtebeek in [#261](https://github.com/openrewrite/rewrite-java-dependencies/pull/261)
+
+#### [rewrite-mainframe 3.58.0](https://github.com/moderneinc/rewrite-mainframe/releases/tag/v3.58.0)
+
+* Revert automatic Java formatting by @mod-agent-chat-pr-and-committer[bot] in [#307](https://github.com/moderneinc/rewrite-mainframe/pull/307)
+
+#### [rewrite-maven-plugin 6.105.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.105.0)
+
+* Remove the OWASP dependency-check plugin by @timtebeek in [#1249](https://github.com/openrewrite/rewrite-maven-plugin/pull/1249)
+
+#### [rewrite-migrate-java 3.101.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.101.0)
+
+* Fix gaps in the Java 17 and Jakarta EE 10 migrations by @jkschneider in [#1561](https://github.com/openrewrite/rewrite-migrate-java/pull/1561)
+
+#### [rewrite-spring 6.96.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.96.0)
+
+* Migrate `MeterRegistryCustomizer` and remove a stale `assertj.version` when upgrading Spring Boot by @jkschneider in [#1396](https://github.com/openrewrite/rewrite-spring/pull/1396)
+* Fix gaps in the migration from Spring Framework 4 to 6 by @jkschneider in [#1397](https://github.com/openrewrite/rewrite-spring/pull/1397)
+
+#### [rewrite-templating 1.100.0](https://github.com/openrewrite/rewrite-templating/releases/tag/v1.100.0)
+
+* Remove the OWASP dependency-check plugin by @timtebeek in [#218](https://github.com/openrewrite/rewrite-templating/pull/218)
+
+#### [rewrite-third-party 0.104.0](https://github.com/openrewrite/rewrite-third-party/releases/tag/v0.104.0)
+
+* Revert automatic Java formatting by @mod-agent-chat-pr-and-committer[bot] in [#168](https://github.com/openrewrite/rewrite-third-party/pull/168)
+
 ## [rewrite-recipe-bom 3.94.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.94.0)
 
 Released on December 28, 2026, with OpenRewrite 8.146.0.
