@@ -8,6 +8,165 @@ Each release of the [rewrite-recipe-bom](https://github.com/openrewrite/rewrite-
 These are the release notes of the modules that changed in each release over the past year, taken from their GitHub releases.
 For the current version of each module, see the [latest versions of every OpenRewrite module](https://docs.moderne.io/user-documentation/recipes/lists/latest-versions-of-every-openrewrite-module).
 
+## [rewrite-recipe-bom 3.97.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.97.0)
+
+Released on December 31, 2026, with OpenRewrite 8.149.0.
+
+#### [rewrite 8.149.0](https://github.com/openrewrite/rewrite/releases/tag/v8.149.0)
+
+* Type the code of a C# template for the values it captures by @knutwannheden in [#10782](https://github.com/openrewrite/rewrite/pull/10782)
+* `RemoveObjectsIsNull`: keep side effects, statements and the null literal by @jkschneider in [#10783](https://github.com/openrewrite/rewrite/pull/10783)
+* C#: keep types correct when a node is renamed, formatted or made by a template by @knutwannheden in [#10791](https://github.com/openrewrite/rewrite/pull/10791)
+* C#: give names of the edited file their types in a template by @knutwannheden in [#10794](https://github.com/openrewrite/rewrite/pull/10794)
+
+#### [rewrite 8.148.1](https://github.com/openrewrite/rewrite/releases/tag/v8.148.1)
+
+* C#: match patterns by symbol instead of by simple name by @knutwannheden in [#10755](https://github.com/openrewrite/rewrite/pull/10755)
+* C#: check by default that a recipe test's sources compile by @knutwannheden in [#10756](https://github.com/openrewrite/rewrite/pull/10756)
+* C#: fix type helpers for keyword types and nested declarations by @knutwannheden in [#10758](https://github.com/openrewrite/rewrite/pull/10758)
+* C#: match methods only by type in MethodMatcher by @knutwannheden in [#10759](https://github.com/openrewrite/rewrite/pull/10759)
+* C#: keep comments and directives when a template replaces code by @knutwannheden in [#10761](https://github.com/openrewrite/rewrite/pull/10761)
+* C#: rewrite code even if a template loses a comment by @knutwannheden in [#10762](https://github.com/openrewrite/rewrite/pull/10762)
+* JavaScript: keep a lock file that no dependency edit affects by @bmuschko in [#10733](https://github.com/openrewrite/rewrite/pull/10733)
+* C#: AddUsing skips a namespace the project imports into every file by @knutwannheden in [#9813](https://github.com/openrewrite/rewrite/pull/9813)
+* C#: add a new using above the first `#if` in a file with `#if` blocks by @knutwannheden in [#9784](https://github.com/openrewrite/rewrite/pull/9784)
+* Preserve POM SCM in Maven best practices by @mod-agent-chat-pr-and-committer[bot] in [#10746](https://github.com/openrewrite/rewrite/pull/10746)
+* JavaScript: let npm dependency recipes from two artifacts run together by @knutwannheden in [#10763](https://github.com/openrewrite/rewrite/pull/10763)
+* C#: add a using below the global usings of a file by @knutwannheden in [#10766](https://github.com/openrewrite/rewrite/pull/10766)
+* Resolve the types a C# template writes in the file it is applied to by @knutwannheden in [#10765](https://github.com/openrewrite/rewrite/pull/10765)
+* Keep HTML pages with template syntax in a malformed start tag as text by @knutwannheden in [#10764](https://github.com/openrewrite/rewrite/pull/10764)
+* C#: let Apply(this) take a cursor, and deprecate Apply(Cursor) by @knutwannheden in [#10767](https://github.com/openrewrite/rewrite/pull/10767)
+* C#: add no using for an extension method the file doesn't call by @knutwannheden in [#10768](https://github.com/openrewrite/rewrite/pull/10768)
+* C#: let a template be applied at the compilation unit by @knutwannheden in [#10769](https://github.com/openrewrite/rewrite/pull/10769)
+* C#: don't take an #if in a comment or a string for a directive by @knutwannheden in [#10770](https://github.com/openrewrite/rewrite/pull/10770)
+* Match a target-typed `new` with a C# constructor pattern by @knutwannheden in [#10773](https://github.com/openrewrite/rewrite/pull/10773)
+* Go: fix recipe packages failing to install by @shanman190 in [#10774](https://github.com/openrewrite/rewrite/pull/10774)
+* Name C# members of number types after themselves, not the interface they implement by @knutwannheden in [#10775](https://github.com/openrewrite/rewrite/pull/10775)
+* Type `var`, variables declared in expressions, type parameters and `default(T)` in C# by @knutwannheden in [#10776](https://github.com/openrewrite/rewrite/pull/10776)
+* Parse every part of a C# pattern by @knutwannheden in [#10777](https://github.com/openrewrite/rewrite/pull/10777)
+* Check every type of the C# trees that tests parse by @knutwannheden in [#10779](https://github.com/openrewrite/rewrite/pull/10779)
+* Parse a C# file that its project lists in another case by @knutwannheden in [#10781](https://github.com/openrewrite/rewrite/pull/10781)
+* Type C# query variables, method group values and unbound generic types by @knutwannheden in [#10780](https://github.com/openrewrite/rewrite/pull/10780)
+
+#### [rewrite-apache 2.91.0](https://github.com/openrewrite/rewrite-apache/releases/tag/v2.91.0)
+
+* Replace deprecated Commons VFS methods by @sullis in [#240](https://github.com/openrewrite/rewrite-apache/pull/240)
+* Replace deprecated Commons Compress APIs by @sullis in [#239](https://github.com/openrewrite/rewrite-apache/pull/239)
+* Ask for one test class per main file in the recipe review skill by @timtebeek in [#244](https://github.com/openrewrite/rewrite-apache/pull/244)
+* Point coding agents at the recipe review skill by @timtebeek in [#251](https://github.com/openrewrite/rewrite-apache/pull/251)
+* Replace only the method or arguments in four recipes that rebuilt the receiver by @timtebeek in [#243](https://github.com/openrewrite/rewrite-apache/pull/243)
+* Test each Commons CSV and DBCP recipe in its own class by @timtebeek in [#247](https://github.com/openrewrite/rewrite-apache/pull/247)
+* Test classic HttpClient recipes in their own classes by @timtebeek in [#245](https://github.com/openrewrite/rewrite-apache/pull/245)
+* Replace deprecated Commons Configuration 2 methods by @sullis in [#241](https://github.com/openrewrite/rewrite-apache/pull/241)
+* Test async HttpClient 5 recipes in their own classes by @timtebeek in [#249](https://github.com/openrewrite/rewrite-apache/pull/249)
+* Test Commons Configuration recipes in their own classes by @timtebeek in [#246](https://github.com/openrewrite/rewrite-apache/pull/246)
+* Test each Plexus cipher recipe in its own class by @timtebeek in [#250](https://github.com/openrewrite/rewrite-apache/pull/250)
+* Test `MigrateCharsets` and `RepositoryUsesPdfBox2` in their own classes by @timtebeek in [#248](https://github.com/openrewrite/rewrite-apache/pull/248)
+* Remove Commons CSV and DBCP composite tests that repeat the recipe tests by @timtebeek in [#252](https://github.com/openrewrite/rewrite-apache/pull/252)
+* Fix `MigrateRequestConfig` and `UsernamePasswordCredentials` breaking code or dropping settings by @timtebeek in [#253](https://github.com/openrewrite/rewrite-apache/pull/253)
+* Migrate Plexus dispatcher subclasses that rely on removed constructors by @timtebeek in [#254](https://github.com/openrewrite/rewrite-apache/pull/254)
+* Fix stale types and repeated changes in the Commons Configuration migration by @timtebeek in [#255](https://github.com/openrewrite/rewrite-apache/pull/255)
+* Use `Charset.forName` for charsets without a `StandardCharsets` constant by @timtebeek in [#256](https://github.com/openrewrite/rewrite-apache/pull/256)
+* Fix bugs in the async HttpClient 5 recipes by @timtebeek in [#257](https://github.com/openrewrite/rewrite-apache/pull/257)
+* Test the null-safe StringUtils recipes one method at a time by @jkschneider in [#260](https://github.com/openrewrite/rewrite-apache/pull/260)
+
+#### [rewrite-jackson 1.88.0](https://github.com/openrewrite/rewrite-jackson/releases/tag/v1.88.0)
+
+* Remove initializer blocks emptied of module registrations by @sullis in [#247](https://github.com/openrewrite/rewrite-jackson/pull/247)
+* Keep line breaks and comments when migrating Jackson 1 mapper feature settings by @timtebeek in [#248](https://github.com/openrewrite/rewrite-jackson/pull/248)
+
+#### [rewrite-logging-frameworks 3.91.0](https://github.com/openrewrite/rewrite-logging-frameworks/releases/tag/v3.91.0)
+
+* Pass only the arguments to the template in ParameterizedLoggingToLambdaSuppliers by @timtebeek in [#366](https://github.com/openrewrite/rewrite-logging-frameworks/pull/366)
+* Keep the exception and leave other level fields alone in the JBoss Logging recipes by @jkschneider in [#368](https://github.com/openrewrite/rewrite-logging-frameworks/pull/368)
+* Keep the logged text where an array, a placeholder or a null field stands in the way by @jkschneider in [#369](https://github.com/openrewrite/rewrite-logging-frameworks/pull/369)
+
+#### [rewrite-maven-plugin 6.107.0](https://github.com/openrewrite/rewrite-maven-plugin/releases/tag/v6.107.0)
+
+* Remove code left over from the Moderne CLI integration by @timtebeek in [#1250](https://github.com/openrewrite/rewrite-maven-plugin/pull/1250)
+
+#### [rewrite-migrate-java 3.103.0](https://github.com/openrewrite/rewrite-migrate-java/releases/tag/v3.103.0)
+
+* Keep leading whitespace when every line of a text block has it by @jkschneider in [#1563](https://github.com/openrewrite/rewrite-migrate-java/pull/1563)
+* Keep the cast where Predicate.not(..) would not compile by @jkschneider in [#1564](https://github.com/openrewrite/rewrite-migrate-java/pull/1564)
+
+#### [rewrite-rewrite 0.92.0](https://github.com/openrewrite/rewrite-rewrite/releases/tag/v0.92.0)
+
+* Refresh inline steps for deprecated OpenRewrite methods by @timtebeek in [#189](https://github.com/openrewrite/rewrite-rewrite/pull/189)
+* Find recipes without their own test class by @timtebeek in [#190](https://github.com/openrewrite/rewrite-rewrite/pull/190)
+
+#### [rewrite-spring 6.98.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.98.0)
+
+* Ask for the narrowest `JavaTemplate` coordinate in review-recipe-pr by @timtebeek in [#1399](https://github.com/openrewrite/rewrite-spring/pull/1399)
+* Simplify `Duration` units after migrating millisecond arguments by @timtebeek in [#1400](https://github.com/openrewrite/rewrite-spring/pull/1400)
+* Keep line breaks and comments when replacing method calls by @timtebeek in [#1401](https://github.com/openrewrite/rewrite-spring/pull/1401)
+
+#### [rewrite-static-analysis 2.102.0](https://github.com/openrewrite/rewrite-static-analysis/releases/tag/v2.102.0)
+
+* Remove the deprecated two-argument `RemoveUnusedLocalVariables` constructor by @timtebeek in [#1352](https://github.com/openrewrite/rewrite-static-analysis/pull/1352)
+* Simplify `Duration` units when a variable is multiplied by a unit conversion by @timtebeek in [#1354](https://github.com/openrewrite/rewrite-static-analysis/pull/1354)
+* Add recipe to replace charset names with `StandardCharsets` constants by @timtebeek in [#1353](https://github.com/openrewrite/rewrite-static-analysis/pull/1353)
+* Keep the order of additions when `PreferIncrementOperator` writes `+=` by @jkschneider in [#1355](https://github.com/openrewrite/rewrite-static-analysis/pull/1355)
+* Keep `long` literals whole in `SimplifyForLoopBoundaryComparison` by @jkschneider in [#1356](https://github.com/openrewrite/rewrite-static-analysis/pull/1356)
+* Keep concatenations in `ChainStringBuilderAppendCalls` where appending the parts gives another result by @jkschneider in [#1357](https://github.com/openrewrite/rewrite-static-analysis/pull/1357)
+* Move an increment ahead of the updates that use its variable in `ForLoopIncrementInUpdate` by @jkschneider in [#1358](https://github.com/openrewrite/rewrite-static-analysis/pull/1358)
+* Keep the block of an unwrapped `try` in `CatchClauseOnlyRethrows` where its names are used later by @jkschneider in [#1359](https://github.com/openrewrite/rewrite-static-analysis/pull/1359)
+* Do not move a declaration below its use in `DefaultComesLast` by @jkschneider in [#1360](https://github.com/openrewrite/rewrite-static-analysis/pull/1360)
+* Keep `c & c` where dropping the operation changes the type by @jkschneider in [#1361](https://github.com/openrewrite/rewrite-static-analysis/pull/1361)
+* Do not combine assignments where the value changes by @jkschneider in [#1362](https://github.com/openrewrite/rewrite-static-analysis/pull/1362)
+* Keep conditions that may throw in `EmptyBlock` and `AllBranchesIdentical` by @jkschneider in [#1363](https://github.com/openrewrite/rewrite-static-analysis/pull/1363)
+* Keep casts that unbox in `InstanceOfPatternMatch` where they decide what runs by @jkschneider in [#1364](https://github.com/openrewrite/rewrite-static-analysis/pull/1364)
+* Do not combine catches across a subclass with another body in `CombineSemanticallyEqualCatchBlocks` by @jkschneider in [#1365](https://github.com/openrewrite/rewrite-static-analysis/pull/1365)
+
+#### [rewrite-testing-frameworks 3.106.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.106.0)
+
+* Migrate Java `assert` statements in tests to AssertJ by @sullis in [#1412](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1412)
+* Keep line breaks and comments when replacing chained assertion and Awaitility calls by @timtebeek in [#1414](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1414)
+* Keep AssertJ number assertions whose result the shorter form would change by @jkschneider in [#1416](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1416)
+* Keep one of two nulls in AssertEqualsNullToAssertNull by @jkschneider in [#1417](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1417)
+* Keep assertions on a literal whose message has side effects by @jkschneider in [#1418](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1418)
+
+## [rewrite-recipe-bom 3.96.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.96.0)
+
+Released on December 30, 2026, with OpenRewrite 8.148.0.
+
+#### [rewrite 8.148.0](https://github.com/openrewrite/rewrite/releases/tag/v8.148.0)
+
+* Put the space before JavaScript parameters on the outermost element, so `AutoFormat` settles by @knutwannheden in [#10737](https://github.com/openrewrite/rewrite/pull/10737)
+* Keep the classifier and extension when a Gradle dependency gets its own version by @knutwannheden in [#10738](https://github.com/openrewrite/rewrite/pull/10738)
+* Keep intentional declarations in Gradle `RemoveRedundantDependencyVersions` by @timtebeek in [#10739](https://github.com/openrewrite/rewrite/pull/10739)
+* Keep a Groovy dependency visible to later recipes after it gets its own version by @knutwannheden in [#10740](https://github.com/openrewrite/rewrite/pull/10740)
+* Keep strict and dynamic Gradle versions that a platform manages by @timtebeek in [#10744](https://github.com/openrewrite/rewrite/pull/10744)
+* Keep direct dependencies in Gradle `RemoveRedundantDependencyVersions` by @timtebeek in [#10742](https://github.com/openrewrite/rewrite/pull/10742)
+* Add Gradle wrapper scripts for 9.10.0-milestone-3 by @timtebeek in [#10747](https://github.com/openrewrite/rewrite/pull/10747)
+* C#: test multi-dimensional and own-type attribution under null-conditional access by @macsux in [#10436](https://github.com/openrewrite/rewrite/pull/10436)
+* List each Go module once in the resolved dependencies by @shanman190 in [#10728](https://github.com/openrewrite/rewrite/pull/10728)
+* Migrate only the Apache Maven dependency plugin sources goal by @mod-agent-chat-pr-and-committer[bot] in [#10745](https://github.com/openrewrite/rewrite/pull/10745)
+* Refresh the Go vendor directory when Go sources change by @shanman190 in [#10754](https://github.com/openrewrite/rewrite/pull/10754)
+* Move rewrite-csharp to .NET 11; bump Roslyn 5.13.0, MSBuild 18.13.1, NuGet 8.0.1 by @macsux in [#10656](https://github.com/openrewrite/rewrite/pull/10656)
+* C#: attribute lambdas and anonymous methods with their target delegate or expression type by @macsux in [#10752](https://github.com/openrewrite/rewrite/pull/10752)
+* C#: an `is null` pattern no longer matches an `== null` that calls a user-defined operator by @macsux in [#10751](https://github.com/openrewrite/rewrite/pull/10751)
+* Start from each declaration's own version in Gradle `UpgradeDependencyVersion` by @timtebeek in [#10748](https://github.com/openrewrite/rewrite/pull/10748)
+* Carry recipe option validations from RPC servers back to the host by @shanman190 in [#10045](https://github.com/openrewrite/rewrite/pull/10045)
+
+#### [rewrite-migrate-gradle 0.53.0](https://github.com/openrewrite/rewrite-migrate-gradle/releases/tag/v0.53.0)
+
+* Harden GradleBestPractices recipes by @timtebeek in [#83](https://github.com/openrewrite/rewrite-migrate-gradle/pull/83)
+* Use string interpolation instead of concatenation in Gradle dependencies by @timtebeek in [#86](https://github.com/openrewrite/rewrite-migrate-gradle/pull/86)
+* Keep the version when converting Gradle dependencies to string notation by @timtebeek in [#87](https://github.com/openrewrite/rewrite-migrate-gradle/pull/87)
+
+#### [rewrite-netty 0.69.0](https://github.com/openrewrite/rewrite-netty/releases/tag/v0.69.0)
+
+* Migrate Netty QUIC and HTTP/3 off the incubator artifacts in `UpgradeNetty_4_1_to_4_2` by @timtebeek in [#33](https://github.com/openrewrite/rewrite-netty/pull/33)
+
+#### [rewrite-spring 6.97.0](https://github.com/openrewrite/rewrite-spring/releases/tag/v6.97.0)
+
+* Skip XML without a root element in `MigrateCommonsMultipartResolver` by @shanman190 in [#1398](https://github.com/openrewrite/rewrite-spring/pull/1398)
+
+#### [rewrite-testing-frameworks 3.105.0](https://github.com/openrewrite/rewrite-testing-frameworks/releases/tag/v3.105.0)
+
+* Simplify AssertJ equality assertions that carry a description by @sullis in [#1413](https://github.com/openrewrite/rewrite-testing-frameworks/pull/1413)
+
 ## [rewrite-recipe-bom 3.95.0](https://github.com/openrewrite/rewrite-recipe-bom/releases/tag/v3.95.0)
 
 Released on December 29, 2026, with OpenRewrite 8.147.0.
